@@ -68,6 +68,121 @@ const PATCHES: Record<string, CollectionPatch> = {
       },
     },
   },
+  /**
+   * The real club register (30.11, client), in place of the prototype's
+   * nine samples. The eleven clubs came from clubs.ibsu.edu.ge — the
+   * university's separate clubs portal, which ibsu.edu.ge's Student life
+   * page links out to — by `tools/import-clubs.ts`. Every field the portal
+   * gives a club is here: its name, category, description, logo, president,
+   * email, charter and registration form, and the page it came from.
+   *
+   * The prototype's card fields stay. `meets` and `members` are optional
+   * now, because the portal has neither and a made-up number is worse than
+   * none; the card leaves out what is empty. `icon` and `accent` still dress
+   * the card — the icon shows only where a club has no logo.
+   */
+  clubs: {
+    label: "Clubs",
+    description:
+      "The club cards on /student/life — one record per student club, in the order shown. The count of clubs and of categories at the top of the page is counted from these, so adding or archiving a club moves it. The first eleven came from the clubs portal, clubs.ibsu.edu.ge; its English pages were never translated, so the English here was written for this site.",
+    order: [
+      "id",
+      "name",
+      "category",
+      "body",
+      "logo",
+      "president",
+      "email",
+      "registrationUrl",
+      "charterUrl",
+      "meets",
+      "members",
+      "icon",
+      "accent",
+      "sourceUrl",
+    ],
+    fields: {
+      id: {
+        label: "Slug",
+        help: "A short Latin name for the record, e.g. hiking. Not shown on the site.",
+      },
+      category: {
+        help: "The label over the name — Sports, Educational, Entertainment, Art. The page counts how many different ones there are.",
+      },
+      body: { label: "Description" },
+      meets: {
+        required: false,
+        help: "When the club meets, e.g. Tue & Thu, 18:00. Optional: left empty, the card does not mention it.",
+      },
+      members: {
+        required: false,
+        nullable: true,
+        help: "Optional: left empty, the card does not show a member count.",
+      },
+      accent: { label: "Colour", help: "The card's accent: the category label, and the border on hover." },
+      icon: {
+        help: "Drawn only when the club has no logo.",
+        options: [
+          { value: "business", label: "Business" },
+          { value: "civic", label: "Civic" },
+          { value: "debate", label: "Debate" },
+          { value: "drama", label: "Drama / theatre" },
+          { value: "eco", label: "Eco" },
+          { value: "games", label: "Games" },
+          { value: "hike", label: "Hiking / outdoors" },
+          { value: "language", label: "Language" },
+          { value: "media", label: "Media" },
+          { value: "music", label: "Music / dance" },
+          { value: "sport", label: "Sport" },
+          { value: "tech", label: "Tech" },
+          { value: "volunteer", label: "Volunteer" },
+        ],
+      },
+    },
+    add: {
+      "": [
+        {
+          name: "logo",
+          label: "Logo",
+          kind: "image",
+          nullable: true,
+          help: "Shown at the top of the card in place of the icon.",
+        },
+        {
+          name: "president",
+          label: "President",
+          kind: "text",
+          localized: true,
+          listColumn: true,
+          help: "The student who leads the club.",
+        },
+        {
+          name: "email",
+          label: "Email",
+          kind: "email",
+          help: "Where to write to the club — usually its president's university address.",
+        },
+        {
+          name: "registrationUrl",
+          label: "Registration form",
+          kind: "url",
+          help: "The form a student fills in to join. The card's Join button opens it.",
+        },
+        {
+          name: "charterUrl",
+          label: "Charter",
+          kind: "url",
+          help: "The club's charter (დებულება), wherever it is published.",
+        },
+        {
+          name: "sourceUrl",
+          label: "Clubs portal page",
+          kind: "url",
+          help: "The club's page on clubs.ibsu.edu.ge, where this record was imported from. Not shown on the site.",
+        },
+      ],
+    },
+  },
   staffProfiles: {
     /**
      * Named for what an editor comes here looking for. "Staff profiles"
