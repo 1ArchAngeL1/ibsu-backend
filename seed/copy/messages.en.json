@@ -1133,16 +1133,6 @@
         "news": "News",
         "journal": "Student journal"
       },
-      "headings": {
-        "about": "About the school",
-        "programmes": "Programs offered",
-        "life": "Academic & student life",
-        "careers": "Career & employment",
-        "international": "International & exchange",
-        "faculty": "Academic staff",
-        "news": "News from the school",
-        "journal": "Student journal"
-      },
       "find": "The school's aim",
       "graduatesGo": "Where graduates go",
       "levels": {
@@ -1235,6 +1225,15 @@
               "International business summer schools"
             ],
             "callout": "Every concentration is offered in a fully English-taught stream, so an exchange semester abroad costs you no time toward your degree."
+          },
+          "headings": {
+            "about": "About the school",
+            "programmes": "Programs offered",
+            "life": "Academic and social activities",
+            "careers": "Career & employment",
+            "international": "International and exchange programs",
+            "faculty": "Academic staff",
+            "news": "News from the school"
           }
         },
         "law": {
@@ -1302,6 +1301,15 @@
               "Summer schools in European law"
             ],
             "callout": "Georgia’s EU-accession path makes EU law a living subject here — taught by faculty who advise on the harmonisation of Georgian legislation."
+          },
+          "headings": {
+            "about": "About the school",
+            "programmes": "Programs offered",
+            "life": "Academic and social activities",
+            "careers": "Career & employment",
+            "international": "International and exchange programs",
+            "faculty": "Academic staff",
+            "news": "News from the school"
           }
         },
         "eduhum": {
@@ -1378,6 +1386,16 @@
             "title": "The student journal",
             "card": "Read the latest edition and the full archive online, meet the creative sister publication <em>Dreamscape</em>, and find out how to get published.",
             "go": "Open the journal"
+          },
+          "headings": {
+            "about": "About the school",
+            "programmes": "Programs offered",
+            "life": "Academic and social activities",
+            "careers": "Career & employment",
+            "international": "International and exchange programs",
+            "faculty": "Academic staff",
+            "news": "News from the school",
+            "journal": "Student journal"
           }
         },
         "computing": {
@@ -1444,6 +1462,15 @@
               "Research collaborations & co-supervision"
             ],
             "callout": "Because all graduate computing study is in English, the school’s master and PhD students publish, intern and exchange internationally without a language barrier."
+          },
+          "headings": {
+            "about": "About the school",
+            "programmes": "Programs offered",
+            "life": "Academic and social activities",
+            "careers": "Career & employment",
+            "international": "International and exchange programs",
+            "faculty": "Academic staff",
+            "news": "News from the school"
           }
         },
         "medicine": {
@@ -1510,6 +1537,15 @@
               "Dedicated international student office"
             ],
             "callout": "The MD program is built to international standards so that graduates can pursue licensing examinations and residency outside Georgia, not only within it."
+          },
+          "headings": {
+            "about": "About the school",
+            "programmes": "Programs offered",
+            "life": "Academic and social activities",
+            "careers": "Career & employment",
+            "international": "International and exchange programs",
+            "faculty": "Academic staff",
+            "news": "News from the school"
           }
         }
       },
