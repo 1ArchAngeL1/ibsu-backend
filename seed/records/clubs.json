@@ -1,236 +1,387 @@
 [
   {
-    "key": "debate",
-    "order": 0,
+    "key": "equality",
     "data": {
-      "id": "debate",
-      "category": {
-        "en": "Academic",
-        "ka": "აკადემიური"
-      },
+      "id": "equality",
       "name": {
-        "en": "Debate Club",
-        "ka": "სადებატო კლუბი"
+        "ka": "თანასწორობის კლუბი",
+        "en": "Equality Club"
+      },
+      "category": {
+        "ka": "საგანმანათლებლო",
+        "en": "Educational"
       },
       "body": {
-        "en": "British Parliamentary debate, public-speaking workshops and inter-university tournaments — in English and Georgian.",
-        "ka": "ბრიტანული საპარლამენტო დებატები, საჯარო გამოსვლის ვორქშოფები და საუნივერსიტეტთაშორისო ტურნირები — ინგლისურად და ქართულად."
+        "ka": "კლუბი აერთიანებს სტუდენტებს, რომელთაც სურთ თანასწორობის, ინკლუზიურობისა და ადამიანის უფლებების შესახებ ცნობიერების ამაღლება. კლუბის ფარგლებში იმართება დისკუსიები, სემინარები და სოციალური პროექტები.",
+        "en": "For students who want to raise awareness of equality, inclusion and human rights. The club runs discussions, seminars and social projects."
       },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/equality.webp",
+      "president": {
+        "ka": "გიორგი ხუციშვილი",
+        "en": "Giorgi Khutsishvili"
+      },
+      "email": "23303292@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdggpwDiWrnatRRDud6eWL5sB0YbJ1_Z8c4EE-UYTZcztUFEA/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1W-9VA21Qq54D_6IVibXnY6FFXSPhnDaY/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
       "meets": {
-        "en": "Tue & Thu, 18:00",
-        "ka": "სამ და ხუთ, 18:00"
+        "ka": "",
+        "en": ""
       },
-      "members": 45,
-      "accent": "#e0357e",
-      "icon": "debate"
-    }
-  },
-  {
-    "key": "language",
-    "order": 1,
-    "data": {
-      "id": "language",
-      "category": {
-        "en": "Language",
-        "ka": "ენა"
-      },
-      "name": {
-        "en": "Language Club",
-        "ka": "ენების კლუბი"
-      },
-      "body": {
-        "en": "Conversation evenings across the Language Center’s ten languages, film nights and a Georgian-for-newcomers table.",
-        "ka": "სასაუბრო საღამოები ენების ცენტრის ათ ენაზე, ფილმების ღამეები და ქართულის მაგიდა ახალბედებისთვის."
-      },
-      "meets": {
-        "en": "Wed, 17:00",
-        "ka": "ოთხ, 17:00"
-      },
-      "members": 60,
-      "accent": "#1e62b3",
-      "icon": "language"
-    }
-  },
-  {
-    "key": "business",
-    "order": 2,
-    "data": {
-      "id": "business",
-      "category": {
-        "en": "Professional",
-        "ka": "პროფესიული"
-      },
-      "name": {
-        "en": "Business Club",
-        "ka": "ბიზნეს კლუბი"
-      },
-      "body": {
-        "en": "Case competitions, company visits and a student-led startup pitch night with mentors from the TEC.",
-        "ka": "ქეის-კონკურსები, კომპანიების ვიზიტები და სტუდენტური სტარტაპ-ფიჩინგის ღამე TEC-ის მენტორებით."
-      },
-      "meets": {
-        "en": "Mon, 18:30",
-        "ka": "ორშ, 18:30"
-      },
-      "members": 52,
-      "accent": "#caa000",
-      "icon": "business"
-    }
-  },
-  {
-    "key": "tech",
-    "order": 3,
-    "data": {
-      "id": "tech",
-      "category": {
-        "en": "Technology",
-        "ka": "ტექნოლოგია"
-      },
-      "name": {
-        "en": "IT & Robotics",
-        "ka": "IT და რობოტექნიკა"
-      },
-      "body": {
-        "en": "Hackathons, an Arduino & robotics lab, and weekend coding sprints building real projects.",
-        "ka": "ჰაკათონები, Arduino და რობოტექნიკის ლაბორატორია და შაბათ-კვირის კოდინგ-სპრინტები რეალური პროექტებით."
-      },
-      "meets": {
-        "en": "Fri, 16:00",
-        "ka": "პარ, 16:00"
-      },
-      "members": 38,
-      "accent": "#0f8a86",
-      "icon": "tech"
-    }
-  },
-  {
-    "key": "drama",
-    "order": 4,
-    "data": {
-      "id": "drama",
-      "category": {
-        "en": "Creative",
-        "ka": "შემოქმედებითი"
-      },
-      "name": {
-        "en": "Drama & Film",
-        "ka": "დრამა და ფილმი"
-      },
-      "body": {
-        "en": "Stage productions, a short-film unit and improv workshops — performed at the Aula each semester.",
-        "ka": "სცენური დადგმები, მოკლემეტრაჟიანი ფილმების ჯგუფი და იმპროვიზაციის ვორქშოფები — აულაში ყოველ სემესტრს."
-      },
-      "meets": {
-        "en": "Thu, 18:00",
-        "ka": "ხუთ, 18:00"
-      },
-      "members": 30,
-      "accent": "#f15f2e",
-      "icon": "drama"
-    }
-  },
-  {
-    "key": "volunteers",
-    "order": 5,
-    "data": {
-      "id": "volunteers",
-      "category": {
-        "en": "Community",
-        "ka": "საზოგადოება"
-      },
-      "name": {
-        "en": "Volunteers Club",
-        "ka": "მოხალისეთა კლუბი"
-      },
-      "body": {
-        "en": "Charity drives, the Street Art project and outreach in local schools — service that counts toward the IBSU award.",
-        "ka": "საქველმოქმედო აქციები, Street Art პროექტი და გასვლები ადგილობრივ სკოლებში — საქმიანობა, რომელიც IBSU-ს ჯილდოში ითვლება."
-      },
-      "meets": {
-        "en": "Rolling",
-        "ka": "მუდმივი"
-      },
-      "members": 80,
-      "accent": "#1e9e6a",
-      "icon": "volunteer"
-    }
-  },
-  {
-    "key": "media",
-    "order": 6,
-    "data": {
-      "id": "media",
-      "category": {
-        "en": "Media",
-        "ka": "მედია"
-      },
-      "name": {
-        "en": "Media & Journalism",
-        "ka": "მედია და ჟურნალისტიკა"
-      },
-      "body": {
-        "en": "The student newsroom — reporting, podcasting and the campus radio show, in partnership with the IBSU Media Center.",
-        "ka": "სტუდენტური ნიუსრუმი — რეპორტაჟი, პოდკასტი და კამპუსის რადიოშოუ IBSU-ს მედია ცენტრთან ერთად."
-      },
-      "meets": {
-        "en": "Wed, 16:00",
-        "ka": "ოთხ, 16:00"
-      },
-      "members": 34,
+      "members": null,
+      "icon": "civic",
       "accent": "#7c4dca",
-      "icon": "media"
-    }
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/61"
+    },
+    "order": 0
   },
   {
-    "key": "mun",
-    "order": 7,
+    "key": "theatre",
     "data": {
-      "id": "mun",
-      "category": {
-        "en": "Civic",
-        "ka": "სამოქალაქო"
-      },
+      "id": "theatre",
       "name": {
-        "en": "Model UN & IR",
-        "ka": "Model UN და IR"
+        "ka": "თეატრალური დასი",
+        "en": "Theatre Troupe"
+      },
+      "category": {
+        "ka": "ხელოვნება",
+        "en": "Art"
       },
       "body": {
-        "en": "Model United Nations delegations, diplomacy simulations and policy debates for international-relations students.",
-        "ka": "გაეროს მოდელის დელეგაციები, დიპლომატიის სიმულაციები და პოლიტიკის დებატები საერთაშორისო ურთიერთობების სტუდენტებისთვის."
+        "ka": "თუ გაინტერესებთ სცენა, სამსახიობო ოსტატობა და დრამატურგია, თეატრალური დასი საუკეთესო სივრცეა საკუთარი ნიჭის გამოვლენისა და წარმოდგენებში მონაწილეობის მისაღებად.",
+        "en": "If the stage, acting and playwriting interest you, the theatre troupe is the best place to show your talent and take part in performances."
       },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/theatre.webp",
+      "president": {
+        "ka": "ბარბარე ვადაჭკორია",
+        "en": "Barbare Vadachkoria"
+      },
+      "email": "b_vadachkoria@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScOSXIL8GJ5cPKF2Jr_dlv5UVGoLS3UIDy-DO-buonPzTVXYA/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1_119SuS1kcfSwxIpFPs_HJXo5RzcKn-b/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
       "meets": {
-        "en": "Tue, 17:30",
-        "ka": "სამ, 17:30"
+        "ka": "",
+        "en": ""
       },
-      "members": 40,
-      "accent": "#c11f66",
-      "icon": "civic"
-    }
+      "members": null,
+      "icon": "drama",
+      "accent": "#e0357e",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/62"
+    },
+    "order": 1
   },
   {
-    "key": "eco",
-    "order": 8,
+    "key": "intellectual-games",
     "data": {
-      "id": "eco",
-      "category": {
-        "en": "Wellbeing",
-        "ka": "კეთილდღეობა"
-      },
+      "id": "intellectual-games",
       "name": {
-        "en": "Eco & Wellbeing",
-        "ka": "ეკო და კეთილდღეობა"
+        "ka": "ინტელექტუალური თამაშების კლუბი",
+        "en": "Intellectual Games Club"
+      },
+      "category": {
+        "ka": "საგანმანათლებლო",
+        "en": "Educational"
       },
       "body": {
-        "en": "Campus greening, recycling drives, mindfulness sessions and a peer-support circle run with the counselling office.",
-        "ka": "კამპუსის გამწვანება, გადამუშავების აქციები, mindfulness სესიები და თანატოლთა მხარდაჭერის წრე საკონსულტაციო ოფისთან ერთად."
+        "ka": "კლუბი გთავაზობთ შანსს გამოსცადოთ თქვენი ცოდნა, ლოგიკა და გუნდური აზროვნება. რეგულარულად ეწყობა „რა? სად? როდის?“, ვიქტორინები და შიდა საუნივერსიტეტო ტურნირები.",
+        "en": "A chance to test your knowledge, logic and teamwork. The club regularly holds “What? Where? When?”, quizzes and internal university tournaments."
       },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/intellectual-games.webp",
+      "president": {
+        "ka": "ალექსანდრე ქიტუაშვილი",
+        "en": "Aleksandre Kituashvili"
+      },
+      "email": "23202143@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdWDhZObtkSLVZ1Ot7E3uhnxn85EHje-eWa7cx5uEaAN5rjjw/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1RCYM3loZ0TcHgFmg729VByNajLf5Uog8/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
       "meets": {
-        "en": "Mon, 17:00",
-        "ka": "ორშ, 17:00"
+        "ka": "",
+        "en": ""
       },
-      "members": 28,
+      "members": null,
+      "icon": "games",
+      "accent": "#1e62b3",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/63"
+    },
+    "order": 2
+  },
+  {
+    "key": "basketball",
+    "data": {
+      "id": "basketball",
+      "name": {
+        "ka": "კალათბურთის კლუბი",
+        "en": "Basketball Club"
+      },
+      "category": {
+        "ka": "სპორტული",
+        "en": "Sports"
+      },
+      "body": {
+        "ka": "სპორტული ენერგიის, ჯანსაღი ცხოვრების წესისა და გუნდურობის მოყვარულთათვის. კლუბი მართავს ვარჯიშებსა და ამხანაგურ/უნივერსიტეტთაშორის მატჩებს.",
+        "en": "For lovers of sporting energy, a healthy lifestyle and teamwork. The club runs training sessions and friendly and inter-university matches."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/basketball.webp",
+      "president": {
+        "ka": "ანრი აბულაძე",
+        "en": "Anri Abuladze"
+      },
+      "email": "23202248@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfnPzbrHXOR-N_4KCDiIefcpgjrBYECtmaKIEW1VpKTsmddjQ/viewform",
+      "charterUrl": "https://docs.google.com/document/d/10ZaVJfVxqv81myFpELwzNAhnVvVCVtbI/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "sport",
+      "accent": "#f15f2e",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/64"
+    },
+    "order": 3
+  },
+  {
+    "key": "esports",
+    "data": {
+      "id": "esports",
+      "name": {
+        "ka": "კიბერსპორტის კლუბი",
+        "en": "Esports Club"
+      },
+      "category": {
+        "ka": "სპორტული",
+        "en": "Sports"
+      },
+      "body": {
+        "ka": "გაერთიანება გეიმერებისთვის! კლუბი ორგანიზებას უწევს შიდა და გარე ჩემპიონატებს პოპულარულ ვიდეოთამაშებში, ქმნის გუნდებს და ავითარებს ტაქტიკურ აზროვნებას.",
+        "en": "A community for gamers! The club organises internal and external championships in popular video games, builds teams and develops tactical thinking."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/esports.webp",
+      "president": {
+        "ka": "ნიკოლოზ სოსელია",
+        "en": "Nikoloz Soselia"
+      },
+      "email": "23101104@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSctEF1Ejd9fyvHBnubAf3d4-avFTPDPwHhkbzgVmjypVLUzEA/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1ogV56iJ2PF35gBtJA1yCddYxh1wgfqa5/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "games",
+      "accent": "#0f8a86",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/65"
+    },
+    "order": 4
+  },
+  {
+    "key": "hiking",
+    "data": {
+      "id": "hiking",
+      "name": {
+        "ka": "ლაშქრობის კლუბი",
+        "en": "Hiking Club"
+      },
+      "category": {
+        "ka": "გასართობი",
+        "en": "Entertainment"
+      },
+      "body": {
+        "ka": "ბუნების, მოგზაურობისა და თავგადასავლების მოყვარულთა კლუბი. ეწყობა გასვლითი ტურები, საფეხმავლო მარშრუტები და კემპინგები საქართველოს სხვადასხვა კუთხეში.",
+        "en": "A club for lovers of nature, travel and adventure. It organises field trips, hiking routes and camping across Georgia."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/hiking.webp",
+      "president": {
+        "ka": "ნიკუშა ჩიხრაძე",
+        "en": "Nikusha Chikhradze"
+      },
+      "email": "nchikhradze@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd37-Fw7ZTRq4z32v4TafuQRtCcaBHL8YwvOSYYjqIr8YG_-Q/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1l2fbaSJ3pm8-B4aqyAOoBzVmAzcLC1JV/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "hike",
       "accent": "#0a6e2e",
-      "icon": "eco"
-    }
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/66"
+    },
+    "order": 5
+  },
+  {
+    "key": "music",
+    "data": {
+      "id": "music",
+      "name": {
+        "ka": "მუსიკის კლუბი",
+        "en": "Music Club"
+      },
+      "category": {
+        "ka": "ხელოვნება",
+        "en": "Art"
+      },
+      "body": {
+        "ka": "თუ უკრავთ, მღერით ან უბრალოდ გიყვართ მუსიკა, კლუბი გთავაზობთ სივრცეს ჯემ-სესიებისთვის, ბენდების შესაქმნელად და საუნივერსიტეტო ღონისძიებებზე გამოსასვლელად.",
+        "en": "If you play, sing or simply love music, the club offers a space for jam sessions, forming bands and performing at university events."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/music.webp",
+      "president": {
+        "ka": "გიორგი ბუზალაძე",
+        "en": "Giorgi Buzaladze"
+      },
+      "email": "g_buzaladze@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf3o0D4ubmJamF_UMDYvrMElINYXU-VDUdfMPzUfyk-Zu06Pw/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1ee3BLSdfKKAHae5LVUOQRq7GX1LVrqeD/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "music",
+      "accent": "#c11f66",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/67"
+    },
+    "order": 6
+  },
+  {
+    "key": "mafia",
+    "data": {
+      "id": "mafia",
+      "name": {
+        "ka": "მაფიის კლუბი",
+        "en": "Mafia Club"
+      },
+      "category": {
+        "ka": "გასართობი",
+        "en": "Entertainment"
+      },
+      "body": {
+        "ka": "ფსიქოლოგიური და როლური თამაშების მოყვარულთა კრებულება. იდეალური ადგილია არგუმენტირებული მსჯელობის, ლოგიკის, დეტექტიური უნარებისა და ახალი მეგობრების შესაძენად.",
+        "en": "A gathering for fans of psychological and role-playing games. The ideal place to practise reasoned argument, logic and detective skills, and to make new friends."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/mafia.webp",
+      "president": {
+        "ka": "დაჩი კაკალაშვილი",
+        "en": "Dachi Kakalashvili"
+      },
+      "email": "22300484@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSer9hbsPKypkq5huWwxPwJZ9utJ8KXgwS-YtRjmAeS2fHYgww/viewform",
+      "charterUrl": "https://drive.google.com/file/d/1HE2Fc-JcgNYfmCUdVO12aLxmcDpjamPp/view?usp=drive_link",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "games",
+      "accent": "#3d3d4e",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/68"
+    },
+    "order": 7
+  },
+  {
+    "key": "football",
+    "data": {
+      "id": "football",
+      "name": {
+        "ka": "ფეხბურთის კლუბი",
+        "en": "Football Club"
+      },
+      "category": {
+        "ka": "სპორტული",
+        "en": "Sports"
+      },
+      "body": {
+        "ka": "ყველაზე პოპულარული სპორტის გარშემო გაერთიანებული სტუდენტები. კლუბი ატარებს რეგულარულ სავარჯიშო სესიებს და იღებს მონაწილეობას ტურნირებში.",
+        "en": "Students united around the most popular sport. The club holds regular training sessions and takes part in tournaments."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/football.webp",
+      "president": {
+        "ka": "გიორგი ხაჭაპურიძე",
+        "en": "Giorgi Khachapuridze"
+      },
+      "email": "22303262@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeA7-nR2MRTHgmEQxtkEfC-w5WSzy_T1uMOrvQ1nunis9tN_g/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1P-_doawGpe65dOFco6YonuZhZU0ydODV/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "sport",
+      "accent": "#1e9e6a",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/69"
+    },
+    "order": 8
+  },
+  {
+    "key": "volleyball",
+    "data": {
+      "id": "volleyball",
+      "name": {
+        "ka": "ფრენბურთის კლუბი",
+        "en": "Volleyball Club"
+      },
+      "category": {
+        "ka": "სპორტული",
+        "en": "Sports"
+      },
+      "body": {
+        "ka": "აერთიანებს ფრენბურთის მოყვარულებს. კლუბის მიზანია ჯანსაღი აქტივობა, გუნდური შეთამაშება და საუნივერსიტეტო ჩემპიონატებში ასპარეზობა.",
+        "en": "Brings together volleyball lovers. The club's aim is healthy activity, team play and competing in university championships."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/volleyball.webp",
+      "president": {
+        "ka": "გიორგი ხარამაშვილი",
+        "en": "Giorgi Kharamashvili"
+      },
+      "email": "giorgikharamashvili@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScki1GYazS7Ba_IbKMlNEZIdFpf67y2gbgr3N6HmBkywH2Brg/viewform",
+      "charterUrl": "https://docs.google.com/document/d/1BsvP0NBVgn3QY8iL1wmZU11Y74evVVNY/edit?usp=drive_link&ouid=105246742270557282736&rtpof=true&sd=true",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "sport",
+      "accent": "#caa000",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/70"
+    },
+    "order": 9
+  },
+  {
+    "key": "dance",
+    "data": {
+      "id": "dance",
+      "name": {
+        "ka": "ცეკვის კლუბი",
+        "en": "Dance Club"
+      },
+      "category": {
+        "ka": "ხელოვნება",
+        "en": "Art"
+      },
+      "body": {
+        "ka": "სივრცე ქართული და თანამედროვე ცეკვის მოყვარულთათვის. კლუბში ისწავლება სხვადასხვა სტილის ცეკვები და მზადდება ქორეოგრაფიული ნომრები უნივერსიტეტის ღონისძიებებისთვის.",
+        "en": "A space for lovers of Georgian and contemporary dance. The club teaches a range of styles and prepares choreographed numbers for university events."
+      },
+      "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/clubs/dance.webp",
+      "president": {
+        "ka": "დიმა ზაქარაია",
+        "en": "Dima Zakaraia"
+      },
+      "email": "d_zaqaraia@ibsu.edu.ge",
+      "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLScdhZlgs3NcLKiAg1ZPcQ3fG33yT-6YKb_e6B-yAnvV7bFSjg/viewform",
+      "charterUrl": "",
+      "meets": {
+        "ka": "",
+        "en": ""
+      },
+      "members": null,
+      "icon": "music",
+      "accent": "#b5308f",
+      "sourceUrl": "https://clubs.ibsu.edu.ge/ka/club/71"
+    },
+    "order": 10
   }
 ]
