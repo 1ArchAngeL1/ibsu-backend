@@ -132,7 +132,7 @@ function slugOf(title: string, id: number): string {
  */
 const STOP = new Set(
   [
-    "და", "the", "of", "in", "and", "ibsu", "შზსუ", "იბსუ", "club",
+    "და", "the", "of", "in", "and", "ibsu", "ibsu-", "შზსუ", "შზსუ-", "იბსუ", "იბსუ-", "club",
     "კლუბი", "კლუბე", "აქტივ", "შეხვე", "ღონის", "სტუდე", "ტურნი", "საჯარ", "ლექცი",
     "გაიმა", "ჩატარ", "პირვე", "მეორე", "შიდას", "საუნი", "უნივე",
   ].map((w) => w.slice(0, 5)),
@@ -228,13 +228,31 @@ async function main(): Promise<void> {
     existing.filter((p) => p.source?.collection === SOURCE).map((p) => [p.source!.key!, p]),
   );
   const others = existing.filter((p) => p.source?.collection !== SOURCE);
-  const duplicates: string[] = [];
-  const toImport = news.filter((n) => {
-    const date = n.date ? new Date(`${n.date}T12:00:00Z`) : null;
-    const twin = others.find((p) => sameStory({ title: n.title, date }, { title: p.title.ka, date: p.publishedAt }));
-    if (twin) duplicates.push(`  ${n.date}  ${n.title.slice(0, 60)}\n      = /posts/${twin.slug}`);
-    return !twin;
-  });
+  /*
+   * Each portal item's likeliest twin among the posts, then each post kept
+   * for the one portal item nearest to it in time: two portal items about
+   * two lectures a fortnight apart must not both disappear into one post.
+   */
+  const dateOf = (n: Entry) => (n.date ? new Date(`${n.date}T12:00:00Z`) : null);
+  const gap = (a: Date | null, b: Date | null) => (a && b ? Math.abs(a.getTime() - b.getTime()) : Infinity);
+  const claims = new Map<string, { item: Entry; gap: number }>();
+  for (const n of news) {
+    const date = dateOf(n);
+    const twins = others
+      .filter((p) => sameStory({ title: n.title, date }, { title: p.title.ka, date: p.publishedAt }))
+      .sort((a, b) => gap(date, a.publishedAt) - gap(date, b.publishedAt));
+    const twin = twins[0];
+    if (!twin) continue;
+    const held = claims.get(twin.slug);
+    if (!held || gap(date, twin.publishedAt) < held.gap) {
+      claims.set(twin.slug, { item: n, gap: gap(date, twin.publishedAt) });
+    }
+  }
+  const twinOf = new Map([...claims].map(([slug, c]) => [c.item.sourceId, slug]));
+  const duplicates = news
+    .filter((n) => twinOf.has(n.sourceId))
+    .map((n) => `  ${n.date}  ${n.title.slice(0, 60)}\n      = /posts/${twinOf.get(n.sourceId)}`);
+  const toImport = news.filter((n) => !twinOf.has(n.sourceId));
   console.log(`\nnews: ${news.length} with content, ${duplicates.length} already posts, ${toImport.length} to import`);
   if (duplicates.length) console.log(duplicates.join("\n"));
 
