@@ -764,6 +764,29 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   {
     /*
+     * The photographs on the /schools page's rows (2.12, client: the ones
+     * ibsu.edu.ge's own /schools/ page uses). They were paths written into
+     * the row component; a picture is content, so it is here. Not the
+     * school pages' header photos — those are School hero photographs.
+     */
+    name: "schoolCardImages",
+    label: "School photographs on /schools",
+    group: "Academics",
+    kind: "singleton",
+    description:
+      "The photograph on each school's row of the /schools page. The big photograph at the top of a school's own page is a separate setting, School hero photographs.",
+    titleField: "business",
+    tags: ["schools"],
+    routes: ["/schools"],
+    fields: SCHOOL_OPTIONS.map((school) => ({
+      name: school.value,
+      label: school.label,
+      kind: "image" as const,
+      required: true,
+    })),
+  },
+  {
+    /*
      * ibsu.edu.ge's law-school page carries a "საერთაშორისო ასოციაციების
      * წევრობა" section under its exchange paragraph — the associations the
      * school belongs to, each with its logo, a paragraph and its website
