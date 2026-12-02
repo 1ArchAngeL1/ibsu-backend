@@ -155,7 +155,9 @@ function sameStory(a: { title: string; date: Date | null }, b: { title: string; 
   const y = words(b.title);
   if (x.size === 0 || y.size === 0) return false;
   const shared = [...x].filter((w) => y.has(w)).length;
-  return shared / Math.min(x.size, y.size) >= 0.6;
+  // against the longer title: one shared word ("ბიზნეს") must not make a
+  // two-word portal title the same story as a long headline that has it
+  return shared / Math.max(x.size, y.size) >= 0.5;
 }
 
 /* ---------------------------------------------------- the two records */
