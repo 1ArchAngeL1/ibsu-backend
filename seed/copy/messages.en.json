@@ -2846,7 +2846,9 @@
         "charter": "Charter",
         "join": "Join",
         "more": "See more",
-        "close": "Close"
+        "close": "Close",
+        "start": "Start a club",
+        "all": "All"
       },
       "news": {
         "heading": "News"
