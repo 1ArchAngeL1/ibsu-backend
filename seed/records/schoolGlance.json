@@ -10,11 +10,8 @@
             "ka": "პროგრამები",
             "en": "Programs"
           },
-          "value": {
-            "ka": "10",
-            "en": "10"
-          },
-          "auto": null
+          "value": null,
+          "auto": "levels"
         },
         {
           "label": {
@@ -48,11 +45,8 @@
             "ka": "პროგრამები",
             "en": "Programs"
           },
-          "value": {
-            "ka": "13",
-            "en": "13"
-          },
-          "auto": null
+          "value": null,
+          "auto": "levels"
         },
         {
           "label": {
@@ -86,11 +80,8 @@
             "ka": "პროგრამები",
             "en": "Programs"
           },
-          "value": {
-            "ka": "3",
-            "en": "3"
-          },
-          "auto": null
+          "value": null,
+          "auto": "levels"
         },
         {
           "label": {
@@ -124,11 +115,8 @@
             "ka": "პროგრამები",
             "en": "Programs"
           },
-          "value": {
-            "ka": "6",
-            "en": "6"
-          },
-          "auto": null
+          "value": null,
+          "auto": "levels"
         },
         {
           "label": {
@@ -162,11 +150,8 @@
             "ka": "პროგრამები",
             "en": "Programs"
           },
-          "value": {
-            "ka": "1",
-            "en": "1"
-          },
-          "auto": null
+          "value": null,
+          "auto": "levels"
         },
         {
           "label": {

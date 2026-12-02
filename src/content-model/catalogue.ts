@@ -731,10 +731,15 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
             kind: "select",
             nullable: true,
             options: [
-              { value: "programmes", label: "Number of programmes" },
+              {
+                value: "levels",
+                label: "Sum of the /schools page counts",
+                // the counts on the school's row on /schools (2.12, client)
+              },
+              { value: "programmes", label: "Number of programmes in the catalogue" },
               { value: "languages", label: "Teaching languages" },
             ],
-            help: "Keeps the line in step with the programme catalogue, and ignores whatever is typed above. Leave it unset to write the value yourself.",
+            help: "Fills the line in by itself and ignores whatever is typed above. \"Sum of the /schools page counts\" adds up the bachelor's, master's, doctoral (and other) numbers on this school's row of the /schools page — edit those, in Page copy → schools, and this follows. Leave it unset to write the value yourself.",
           },
         ],
       },
