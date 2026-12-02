@@ -44,6 +44,13 @@ const RECORDS = path.join(BACKEND, "seed", "records");
 const args = process.argv.slice(2);
 const dry = args.includes("--dry");
 const seedOnly = args.includes("--seed");
+/**
+ * A folder of the portal's pictures fetched elsewhere, by their portal file
+ * names. The portal refuses the VM after a few hundred downloads (403) while
+ * answering a laptop; the stragglers are fetched there, copied over, and
+ * read from here instead of the network.
+ */
+const imagesFrom = args.find((a) => a.startsWith("--images-from="))?.slice("--images-from=".length);
 
 /** The bucket's public base; the same one the clubs' logos went to. */
 const PUBLIC_BASE =
@@ -281,12 +288,21 @@ async function main(): Promise<void> {
       }
       if (dry) continue;
       try {
-        const res = await fetch(src, {
-          headers: { "user-agent": "Mozilla/5.0 (ibsu-site migration)" },
-          signal: AbortSignal.timeout(30000),
-        });
-        if (!res.ok || !(res.headers.get("content-type") ?? "").startsWith("image/")) throw new Error(`HTTP ${res.status}`);
-        const image = sharp(Buffer.from(await res.arrayBuffer()), { failOn: "error" }).rotate();
+        const local = imagesFrom
+          ? path.join(imagesFrom, decodeURIComponent(new URL(src).pathname.split("/").pop() ?? ""))
+          : null;
+        let original: Buffer;
+        if (local && fs.existsSync(local)) {
+          original = fs.readFileSync(local);
+        } else {
+          const res = await fetch(src, {
+            headers: { "user-agent": "Mozilla/5.0 (ibsu-site migration)" },
+            signal: AbortSignal.timeout(30000),
+          });
+          if (!res.ok || !(res.headers.get("content-type") ?? "").startsWith("image/")) throw new Error(`HTTP ${res.status}`);
+          original = Buffer.from(await res.arrayBuffer());
+        }
+        const image = sharp(original, { failOn: "error" }).rotate();
         const webp = await image.resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 84 }).toBuffer();
         const info = await sharp(webp).metadata();
         const { client, bucket: name } = bucket!;
