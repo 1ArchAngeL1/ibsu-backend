@@ -2849,9 +2849,7 @@
         "close": "Close"
       },
       "news": {
-        "heading": "News",
-        "more": "All news",
-        "less": "Show fewer"
+        "heading": "News"
       }
     },
     "studentBlog": {
