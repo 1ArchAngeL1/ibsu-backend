@@ -1,0 +1,37 @@
+{
+  "_note": "The clubs office's own page, from the portal's ჩვენ შესახებ (/ka/page/2), გუნდი (/ka/team) and კონტაქტი (/ka/contact), read 2.12.2026. The Georgian is the portal's with its spelling mistakes put right; the English is ours. Contacts are the კონტაქტი page's: the about page printed two others (ext. 149 and an older address), which the team and contact pages no longer carry. Photos are the portal's, copied to the bucket by tools/import-clubs-portal.ts.",
+  "intro": {
+    "ka": "შავი ზღვის საერთაშორისო უნივერსიტეტის ერთ-ერთ დადებით მხარეს, აკადემიურ ცხოვრებასთან ერთად, აქტიური სოციალური ცხოვრება წარმოადგენს. სწორედ ამიტომ, უნივერსიტეტში ფუნქციონირებს კლუბებისა და საზოგადოებების ოფისი, რომელსაც გურამ აბაშიძე ხელმძღვანელობს.\n\nკლუბების უმრავლესობა საგანმანათლებლო ხასიათისაა და ეხმარება სტუდენტებს, პროფესიულად განვითარდნენ და შეიძინონ ცოდნა და უნარ-ჩვევები, რომლებიც მომავალში კარიერულ წინსვლაში დაეხმარებათ. არსებობს ისეთი კლუბებიც, რომელთა მიზანია გართობა და კომუნიკაციის დამყარება სტუდენტებსა და ლექტორებს შორის.\n\nკლუბები ორგანიზებული სტრუქტურით გამოირჩევიან. ყველა კლუბს ჰყავს პრეზიდენტი, ვიცე-პრეზიდენტი, მრჩეველი ადმინისტრაციიდან, ხაზინაზე პასუხისმგებელი პირი, მინიმუმ 10 წევრი და, რაც მთავარია, სპეციალური გეგმა, მიზანი და მისია.\n\nსტუდენტების სოციალური ცხოვრება ძალიან აქტიურადაა განვითარებული და კვირაში მინიმუმ 4–5 ღონისძიება ტარდება. ზოგიერთი მათგანი საჯარო ლექციის ფორმატში მიმდინარეობს, სადაც კლუბები იწვევენ ცნობილ და წარმატებულ ადამიანებს, რომლებიც სტუდენტებს თავიანთ გამოცდილებას უზიარებენ; ასევე იმართება არაფორმალური, გასართობი და ტრენინგის ფორმატის ღონისძიებები.\n\nუნივერსიტეტის სტუდენტების უმრავლესობა მინიმუმ ერთ კლუბში მაინც არის გაწევრიანებული. კლუბების ოფისი მოუწოდებს ყველა სტუდენტს, აქტიურად ჩაერთონ ამ აქტივობებში და აკადემიურ ცხოვრებასთან ერთად სოციალური ცხოვრებაც გაიმრავალფეროვნონ.",
+    "en": "Alongside academic life, one of the strengths of International Black Sea University is an active social life. That is why the university has an Office of Clubs and Societies, led by Guram Abashidze.\n\nMost of the clubs are educational: they help students grow professionally and gain the knowledge and skills that will help their careers. Others exist for fun, and to bring students and lecturers together.\n\nThe clubs are organised. Every club has a president, a vice president, an advisor from the administration, a treasurer, at least ten members and, above all, a plan, an aim and a mission.\n\nStudent social life is busy: at least four or five events take place every week. Some are public lectures, where clubs invite well-known and successful people to share their experience with students; others are informal, entertainment or training events.\n\nMost IBSU students belong to at least one club. The clubs office encourages every student to take part, and to give their social life the same variety as their studies."
+  },
+  "team": [
+    {
+      "name": { "ka": "გურამ აბაშიძე", "en": "Guram Abashidze" },
+      "role": {
+        "ka": "სტუდენტთა ექსტრაკურიკულური აქტივობების მართვის სამსახურის უფროსი",
+        "en": "Head of the Office of Student Extracurricular Activities"
+      },
+      "email": "guram.abashidze@ibsu.edu.ge",
+      "phones": ["+995 32 2 59 50 05 (174)", "+995 597 98 02 88"],
+      "photo": "https://clubs.ibsu.edu.ge/home/productImg/20-GURAM-ABASHIDZE-IBSU-IMAGE-2.jpg"
+    },
+    {
+      "name": { "ka": "დავით ცირამუა", "en": "Davit Tsiramua" },
+      "role": {
+        "ka": "სტუდენტთა და კურსდამთავრებულთა განვითარების დეპარტამენტის ხელმძღვანელი",
+        "en": "Head of the Student and Alumni Development Department"
+      },
+      "email": "david.tsiramua@ibsu.edu.ge",
+      "phones": ["+995 32 2 59 50 05 (110)"],
+      "photo": "https://clubs.ibsu.edu.ge/home/productImg/115-publika.ge-dsc-4196-1.jpg"
+    }
+  ],
+  "emails": [
+    {
+      "label": { "ka": "ექსტრაკურიკულური აქტივობების სამსახურის უფროსი", "en": "Head of the extracurricular office" },
+      "email": "guram.abashidze@ibsu.edu.ge"
+    },
+    { "label": { "ka": "კლუბების ელ-ფოსტა", "en": "Clubs email" }, "email": "ecs@ibsu.edu.ge" }
+  ],
+  "phones": ["+995 32 2 59 50 05 (174)", "+995 597 98 02 88"]
+}

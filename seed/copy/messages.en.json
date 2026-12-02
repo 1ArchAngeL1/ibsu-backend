@@ -5330,6 +5330,42 @@
     "internationalProjects": {
       "title": "Current projects",
       "description": "The Erasmus+ projects IBSU runs with its partners — VirtuallyEDU 2.0, VIRTUALLYEDU and ISCEM."
+    },
+    "studentClubs": {
+      "nav": {
+        "label": "Student clubs office",
+        "about": "About the office",
+        "projects": "Projects",
+        "join": "Join a club",
+        "start": "Start a club",
+        "activity": "Activity application",
+        "goods": "Goods request"
+      },
+      "about": {
+        "title": "Student clubs office",
+        "description": "The Office of Student Extracurricular Activities — what it does, who runs it and how to reach it.",
+        "team": "Team",
+        "contact": "Contact",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email"
+      },
+      "projects": {
+        "title": "Projects",
+        "description": "Projects run by the student clubs office.",
+        "empty": "No projects yet.",
+        "all": "All projects"
+      },
+      "forms": {
+        "required": "This field is required",
+        "invalid": "Please check this field",
+        "remove": "Remove",
+        "choose": "Choose",
+        "sending": "Sending…",
+        "failed": "Sending failed. Please try again shortly.",
+        "limit": "Too many applications from here. Please try again in a few minutes.",
+        "note": "required fields"
+      }
     }
   }
 }

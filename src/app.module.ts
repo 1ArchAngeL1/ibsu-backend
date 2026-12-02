@@ -17,6 +17,7 @@ import { MediaModule } from "./media/media.module";
 import { RevisionsModule } from "./revisions/revisions.module";
 import { PublishModule } from "./publish/publish.module";
 import { SiteModule } from "./site/site.module";
+import { FormsModule } from "./forms/forms.module";
 
 @Module({
   imports: [
@@ -45,6 +46,7 @@ import { SiteModule } from "./site/site.module";
     RevisionsModule,
     PublishModule,
     SiteModule,
+    FormsModule,
   ],
   providers: [
     { provide: APP_GUARD, useClass: ThrottlerGuard },

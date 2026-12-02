@@ -764,6 +764,99 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   {
     /*
+     * clubs.ibsu.edu.ge, the separate clubs portal, folded into the main site
+     * (2.12, client). Its news became posts (tools/import-clubs-portal.ts);
+     * these are the two kinds of page that are not news.
+     */
+    name: "clubsOffice",
+    label: "Clubs office",
+    group: "Student life",
+    kind: "singleton",
+    description:
+      "/student/clubs/about — the Office of Student Extracurricular Activities: what it does, its team and how to reach it. Carried over from the clubs portal's About, Team and Contact pages.",
+    titleField: "intro",
+    tags: ["clubs"],
+    routes: ["/student/clubs/about"],
+    fields: [
+      { name: "intro", label: "About the office", kind: "richtext", localized: true, required: true },
+      {
+        name: "team",
+        label: "Team",
+        kind: "array",
+        help: "One card per person, in this order.",
+        fields: [
+          { name: "name", label: "Name", kind: "text", localized: true, required: true },
+          { name: "role", label: "Role", kind: "text", localized: true },
+          { name: "email", label: "Email", kind: "email", nullable: true },
+          {
+            name: "phones",
+            label: "Phone numbers",
+            kind: "array",
+            of: { name: "phone", label: "Phone", kind: "text" },
+            help: "An extension in brackets after the switchboard number, as printed: +995 32 2 59 50 05 (174).",
+          },
+          { name: "photo", label: "Photo", kind: "image", nullable: true },
+        ],
+      },
+      {
+        name: "emails",
+        label: "Email addresses",
+        kind: "array",
+        help: "The contact block's addresses, each with what it is for.",
+        fields: [
+          { name: "label", label: "What it is for", kind: "text", localized: true },
+          { name: "email", label: "Email", kind: "email", required: true },
+        ],
+      },
+      {
+        name: "phones",
+        label: "Phone numbers",
+        kind: "array",
+        of: { name: "phone", label: "Phone", kind: "text" },
+      },
+    ],
+  },
+  {
+    name: "clubProjects",
+    label: "Club projects",
+    group: "Student life",
+    kind: "list",
+    description:
+      "/student/clubs/projects — the projects the clubs office hosted (model UN, youth summits, trainings), newest first. Carried over from the clubs portal's Projects; its test entries were left behind.",
+    titleField: "title",
+    keyField: "id",
+    sortField: "date",
+    sortDirection: "desc",
+    tags: ["clubs"],
+    routes: ["/student/clubs/projects", "/student/clubs/projects/[id]"],
+    fields: [
+      {
+        name: "id",
+        label: "ID",
+        kind: "text",
+        required: true,
+        help: "The project's address: /student/clubs/projects/<id>. Letters, digits and dashes.",
+      },
+      { name: "title", label: "Title", kind: "text", localized: true, required: true, listColumn: true },
+      { name: "date", label: "Date", kind: "date", listColumn: true },
+      { name: "cover", label: "Cover", kind: "image", nullable: true },
+      { name: "body", label: "Text", kind: "richtext", localized: true },
+      {
+        name: "gallery",
+        label: "Photographs",
+        kind: "array",
+        of: { name: "photo", label: "Photo", kind: "image" },
+      },
+      {
+        name: "source",
+        label: "Imported from",
+        kind: "text",
+        help: "The page on clubs.ibsu.edu.ge this came from.",
+      },
+    ],
+  },
+  {
+    /*
      * The photographs on the /schools page's rows (2.12, client: the ones
      * ibsu.edu.ge's own /schools/ page uses). They were paths written into
      * the row component; a picture is content, so it is here. Not the
