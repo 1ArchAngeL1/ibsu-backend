@@ -2842,10 +2842,11 @@
         "body": [
           "Clubs are run by students, for students — with a faculty advisor and a small budget from Student Affairs. Find one that fits, or charter a new one."
         ],
-        "members": "{count, plural, one {# member} other {# members}}",
         "president": "President",
         "charter": "Charter",
-        "join": "Join"
+        "join": "Join",
+        "more": "See more",
+        "close": "Close"
       },
       "news": {
         "heading": "News",
