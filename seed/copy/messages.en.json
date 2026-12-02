@@ -2872,6 +2872,11 @@
           }
         ],
         "email": "Email Student Affairs"
+      },
+      "news": {
+        "heading": "News",
+        "more": "All news",
+        "less": "Show fewer"
       }
     },
     "studentBlog": {
