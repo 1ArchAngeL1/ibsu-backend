@@ -764,37 +764,6 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   {
     /*
-     * The photo cards that open /student/life, as ibsu.edu.ge's own
-     * /students-life/ page opens with them (2.12, client): student clubs,
-     * which led to the clubs portal and now to its pages here, and sports.
-     */
-    name: "studentLifeCards",
-    label: "Student life cards",
-    group: "Student life",
-    kind: "list",
-    description:
-      "The large photo cards at the top of /student/life, in this order: each a photograph, a title and where it leads. The old site had two — student clubs and sports activities.",
-    titleField: "title",
-    keyField: "id",
-    sortable: true,
-    tags: ["clubs"],
-    routes: ["/student/life"],
-    fields: [
-      { name: "id", label: "ID", kind: "text", required: true },
-      { name: "title", label: "Title", kind: "text", localized: true, required: true, listColumn: true },
-      { name: "image", label: "Photograph", kind: "image", required: true },
-      {
-        name: "href",
-        label: "Link",
-        kind: "text",
-        required: true,
-        listColumn: true,
-        help: "A page of this site (/student/clubs/about) or a full address (https://sport.ibsu.edu.ge), which opens in a new tab.",
-      },
-    ],
-  },
-  {
-    /*
      * clubs.ibsu.edu.ge, the separate clubs portal, folded into the main site
      * (2.12, client). Its news became posts (tools/import-clubs-portal.ts);
      * these are the two kinds of page that are not news.
