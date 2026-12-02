@@ -1,0 +1,39 @@
+[
+  {
+    "key": "law",
+    "order": 0,
+    "data": {
+      "school": "law",
+      "intro": {
+        "ka": "შავი ზღვის საერთაშორისო უნივერსიტეტის სამართლისა და სახელმწიფო მმართველობის სკოლა არის [The Network of Institutes and Schools of Public Administration in Central and Eastern Europe (NISPAcee)](https://www.nispa.org/) და [European Law Faculties Association (ELFA)](https://elfa-edu.org/) წევრი.",
+        "en": "The School of Law and Public Governance of International Black Sea University is a member of [The Network of Institutes and Schools of Public Administration in Central and Eastern Europe (NISPAcee)](https://www.nispa.org/) and the [European Law Faculties Association (ELFA)](https://elfa-edu.org/)."
+      },
+      "associations": [
+        {
+          "name": {
+            "ka": "European Law Faculties Association (ELFA)",
+            "en": "European Law Faculties Association (ELFA)"
+          },
+          "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/04/logo-elfa.jpg",
+          "body": {
+            "ka": "ELFA დაარსდა 1995 წელს და აერთიანებს ევროპული სამართლის სკოლებს. ასოციაციის მთავარი მიზანი იურიდიული განათლების განვითარება და მისი ხელშეწყობაა. ELFA კოორდინაციას უწევს ევროპაში იურიდიული განათლების რეფორმებს, ევროპული უნივერსიტეტების თანამშრომლობას და ერთობლივ საგანმანათლებლო პროგრამებზე მუშაობას. ELFA რეგულარულად გამოსცემს საერთაშორისო რეცენზირებად სამეცნიერო ჟურნალს European Journal of Legal Education (EJLE).",
+            "en": "Founded in 1995, ELFA brings together Europe's law schools. Its main aim is to develop and promote legal education: it coordinates the reform of legal education in Europe, cooperation between European universities and work on joint study programmes. ELFA regularly publishes an international peer-reviewed journal, the European Journal of Legal Education (EJLE)."
+          },
+          "url": "https://elfa-edu.org"
+        },
+        {
+          "name": {
+            "ka": "The Network of Institutes and Schools of Public Administration in Central and Eastern Europe (NISPAcee)",
+            "en": "The Network of Institutes and Schools of Public Administration in Central and Eastern Europe (NISPAcee)"
+          },
+          "logo": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/04/nispacee.jpg",
+          "body": {
+            "ka": "NISPAcee არის ცენტრალური და აღმოსავლეთ ევროპის ინსტიტუტების წარმომადგენლობითი ორგანიზაცია და ჩართულია საჯარო მართვისა და ადმინისტრირების სფეროში განათლების, ტრენინგების, კვლევისა და პროფესიონალთა ქსელის ჩამოყალიბების საქმეში. 2008 წლიდან მოყოლებული ქსელი გამოსცემს ჟურნალს – The NISPAcee Journal of Public Administration and Policy, რომელიც ინდექსირებულია ისეთ აკადემიურ ბაზაში, როგორიცაა: ელსევიერი, ებსკო, კლარივატ ანალიტიკა, სიმაგო და სხვა.",
+            "en": "NISPAcee is the representative organisation of the institutes of Central and Eastern Europe, working in education, training, research and building a network of professionals in public management and administration. Since 2008 the network has published The NISPAcee Journal of Public Administration and Policy, indexed in academic databases such as Elsevier, EBSCO, Clarivate Analytics and SCImago."
+          },
+          "url": "https://www.nispa.org/page.php?sid=2137"
+        }
+      ]
+    }
+  }
+]

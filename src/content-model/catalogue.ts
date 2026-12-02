@@ -758,6 +758,71 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
     ],
   },
   {
+    /*
+     * ibsu.edu.ge's law-school page carries a "საერთაშორისო ასოციაციების
+     * წევრობა" section under its exchange paragraph — the associations the
+     * school belongs to, each with its logo, a paragraph and its website
+     * (2.12, client). A logo is a picture an editor has to be able to
+     * change, which copy keys cannot hold, so the section is a record per
+     * school; its heading stays with the school's other headings, in the
+     * page copy. A school with no record, or none of whose associations has
+     * a name, shows no section.
+     */
+    name: "schoolMemberships",
+    label: "School memberships",
+    group: "Academics",
+    kind: "list",
+    description:
+      "The \"international associations membership\" section of a school page, under its international and exchange section: a short introduction, then one card per association with its logo, a paragraph and a link to its website. One record per school; a school without one shows no section. The section's heading is the school's page copy (headings.memberships), with its other headings.",
+    titleField: "school",
+    keyField: "school",
+    tags: ["schools"],
+    routes: ["/schools/[school]"],
+    fields: [
+      {
+        name: "school",
+        label: "School",
+        kind: "select",
+        required: true,
+        options: SCHOOL_OPTIONS,
+        listColumn: true,
+      },
+      {
+        name: "intro",
+        label: "Introduction",
+        kind: "richtext",
+        localized: true,
+        nullable: true,
+        help: "The paragraph above the cards. Optional.",
+      },
+      {
+        name: "associations",
+        label: "Associations",
+        kind: "array",
+        help: "One card each, in this order.",
+        fields: [
+          {
+            name: "name",
+            label: "Name",
+            kind: "text",
+            localized: true,
+            required: true,
+            help: "The card's title, e.g. European Law Faculties Association (ELFA).",
+          },
+          { name: "logo", label: "Logo", kind: "image", nullable: true },
+          { name: "body", label: "Description", kind: "richtext", localized: true, nullable: true },
+          {
+            name: "url",
+            label: "Website",
+            kind: "url",
+            nullable: true,
+            help: "Opens in a new tab. Left empty, the card has no link.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     name: "navigator",
     // What the old site's menu calls it (IBSU ნავიგატორი), so the sidebar
     // mirroring that menu and this screen do not disagree on its name.
