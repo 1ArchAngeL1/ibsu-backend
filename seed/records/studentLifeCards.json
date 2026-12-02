@@ -1,0 +1,22 @@
+[
+  {
+    "key": "clubs",
+    "order": 0,
+    "data": {
+      "id": "clubs",
+      "title": { "ka": "სტუდენტური კლუბები", "en": "Student clubs" },
+      "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/IMG_3326111.webp",
+      "href": "/student/clubs/about"
+    }
+  },
+  {
+    "key": "sport",
+    "order": 1,
+    "data": {
+      "id": "sport",
+      "title": { "ka": "სპორტული აქტივობები", "en": "Sports activities" },
+      "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/IMG_3071111.webp",
+      "href": "https://sport.ibsu.edu.ge/"
+    }
+  }
+]
