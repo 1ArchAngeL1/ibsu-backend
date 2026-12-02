@@ -1068,8 +1068,8 @@
           "title": "School of Business",
           "body": "The oldest and largest school at IBSU — undergraduate concentrations, master tracks and a doctorate, taught in Georgian and English.",
           "levels": {
-            "bachelor": "6",
-            "master": "3",
+            "bachelor": "12",
+            "master": "5",
             "doctoral": "1"
           }
         },
@@ -1085,7 +1085,7 @@
           "title": "School of Education, Humanities & Social Sciences",
           "body": "Education science, humanities, psychology and journalism — including the student newsroom of the Media Centre.",
           "levels": {
-            "bachelor": "6",
+            "bachelor": "8",
             "master": "4",
             "doctoral": "2",
             "teaching": "1"
@@ -1095,7 +1095,7 @@
           "title": "School of Computer Science & Architecture",
           "body": "Computing and architecture, from first degrees through to a doctorate in computer science.",
           "levels": {
-            "bachelor": "3",
+            "bachelor": "5",
             "master": "2",
             "doctoral": "1"
           }
