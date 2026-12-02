@@ -2847,32 +2847,6 @@
         "charter": "Charter",
         "join": "Join"
       },
-      "start": {
-        "heading": "Found your own club",
-        "pill": "Student Affairs",
-        "body": [
-          "Got an idea that isn’t on the list? Four short steps and a faculty advisor are all it takes to charter a new club."
-        ],
-        "steps": [
-          {
-            "title": "Gather a group",
-            "body": "Find at least five founding members and a faculty advisor who’ll back the club."
-          },
-          {
-            "title": "Write a charter",
-            "body": "A one-page mission, goals and meeting plan submitted to Student Affairs."
-          },
-          {
-            "title": "Get approved",
-            "body": "The Student Affairs office reviews charters monthly and assigns a room."
-          },
-          {
-            "title": "Launch",
-            "body": "Receive a starting budget, a page on the student portal and your first event slot."
-          }
-        ],
-        "email": "Email Student Affairs"
-      },
       "news": {
         "heading": "News",
         "more": "All news",
