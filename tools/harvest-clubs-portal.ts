@@ -53,6 +53,7 @@ async function get(url: string): Promise<string | null> {
 const ENTITIES: Record<string, string> = {
   amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ",
   ldquo: "“", rdquo: "”", bdquo: "„", lsquo: "‘", rsquo: "’", ndash: "–", mdash: "—", hellip: "…",
+  times: "×", laquo: "«", raquo: "»", shy: "",
 };
 function decode(text: string): string {
   return text

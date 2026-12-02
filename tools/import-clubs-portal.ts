@@ -123,12 +123,25 @@ function slugOf(title: string, id: number): string {
 
 /* ----------------------------------------------------- same story test */
 
-const STOP = new Set(["და", "the", "of", "in", "ibsu", "შზსუ", "ibsu-ში", "შზსუ-ში", "ibsu-ს", "შზსუ-ს"]);
+/**
+ * Words that say nothing about which story it is: the university's name,
+ * and the words every club item carries ("club", "activity", "meeting",
+ * "event", "student", "tournament", "public lecture"). Without them,
+ * "ISIC კლუბის აქტივობა" matched "საქველმოქმედო კლუბის აქტივობა".
+ * Compared on their first five letters, as `words` cuts them.
+ */
+const STOP = new Set(
+  [
+    "და", "the", "of", "in", "and", "ibsu", "შზსუ", "იბსუ", "club",
+    "კლუბი", "კლუბე", "აქტივ", "შეხვე", "ღონის", "სტუდე", "ტურნი", "საჯარ", "ლექცი",
+    "გაიმა", "ჩატარ", "პირვე", "მეორე", "შიდას", "საუნი", "უნივე",
+  ].map((w) => w.slice(0, 5)),
+);
 function words(title: string): Set<string> {
   return new Set(
     title
       .toLowerCase()
-      .replace(/[„“”"'«».,:;!?()–—-]/g, " ")
+      .replace(/[„“”"'«».,:;!?()–—\-/×&]/g, " ")
       .split(/\s+/)
       // Georgian words take case endings; their first five letters are the word
       .map((w) => w.slice(0, 5))
