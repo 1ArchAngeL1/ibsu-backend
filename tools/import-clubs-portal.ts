@@ -388,7 +388,15 @@ async function main(): Promise<void> {
       sticky: false,
       allowComments: false,
       authorName: "IBSU",
-      source: { collection: SOURCE, key: String(n.sourceId), label: "Clubs portal", data: { url: n.sourceUrl } },
+      // `importedAt` is when this tool last wrote the post: an editor's save
+      // after it moves `updatedAt` past it, which is how a re-run knows to
+      // keep its hands off
+      source: {
+        collection: SOURCE,
+        key: String(n.sourceId),
+        label: "Clubs portal",
+        data: { url: n.sourceUrl, importedAt: now.toISOString() },
+      },
     };
     const mine = ours.get(String(n.sourceId));
     if (dry) {
@@ -400,9 +408,14 @@ async function main(): Promise<void> {
       created++;
       continue;
     }
-    // changed by an editor since the import: theirs now
-    const full = (await Posts.findOne({ slug: mine.slug }).lean()) as { createdAt?: Date; updatedAt?: Date } | null;
-    if (full?.createdAt && full.updatedAt && full.updatedAt.getTime() - full.createdAt.getTime() > 5000) {
+    // changed by an editor since this tool last wrote it: theirs now
+    const full = (await Posts.findOne({ slug: mine.slug }).lean()) as {
+      createdAt?: Date;
+      updatedAt?: Date;
+      source?: { data?: { importedAt?: string } };
+    } | null;
+    const written = full?.source?.data?.importedAt ? new Date(full.source.data.importedAt) : full?.createdAt;
+    if (written && full?.updatedAt && full.updatedAt.getTime() - written.getTime() > 5000) {
       kept++;
       continue;
     }
