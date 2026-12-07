@@ -227,6 +227,7 @@
     "media": "Media Centre",
     "career": "Career planning",
     "exchange": "Exchange programs",
+    "doubleDegree": "Double degree programmes",
     "admission": "Admission (international)",
     "mobility": "Mobility",
     "alumni": "Alumni relations",
@@ -5341,6 +5342,13 @@
     "internationalProjects": {
       "title": "Current projects",
       "description": "The Erasmus+ projects IBSU runs with its partners — VirtuallyEDU 2.0, VIRTUALLYEDU and ISCEM."
+    },
+    "internationalDoubleDegree": {
+      "title": "Double degree programmes",
+      "description": "Double degree programmes with IBSU's partner universities in Germany, Portugal and France — two diplomas from one course of study.",
+      "lede": "Study at IBSU and at a partner university abroad, and graduate with two degrees — one from each university.",
+      "visit": "University website",
+      "contact": "Questions? Write to us at <email>iro@ibsu.edu.ge</email>"
     },
     "studentClubs": {
       "nav": {

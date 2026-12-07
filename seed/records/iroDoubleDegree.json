@@ -1,0 +1,86 @@
+[
+  {
+    "key": "zwickau",
+    "order": 0,
+    "data": {
+      "id": "zwickau",
+      "country": {
+        "ka": "გერმანია",
+        "en": "Germany"
+      },
+      "code": "DE",
+      "partner": "University of Applied Sciences Zwickau",
+      "site": "https://www.whz.de/english/",
+      "programme": {
+        "ka": "მაგისტრატურა · მენეჯმენტი და ინფორმაციული ტექნოლოგიები",
+        "en": "Master's · Management and Information Technologies"
+      },
+      "body": [
+        {
+          "ka": "შავი ზღვის საერთაშორისო უნივერსიტეტი სტუდენტებს, მენეჯმენტისა და ინფორმაციული ტექნოლოგიების სამაგისტრო პროგრამის მიმართულებით, სთავაზობს ორმაგი ხარისხის (Double Degree) პროგრამას University of Applied Sciences Zwickau-სთან ერთად.",
+          "en": "International Black Sea University (IBSU) offers students enrolled in its Master’s Program in Management and Information Technologies the opportunity to participate in a Double Degree Program in cooperation with the University of Applied Sciences Zwickau (Germany)."
+        },
+        {
+          "ka": "IBSU სტუდენტებს აძლევს შესაძლებლობას მენეჯმენტისა და ინფორმაციული ტექნოლოგიების სამაგისტრო პროგრამაზე სწავლის პერიოდში გაემგზავრონ გერმანიაში და წარმატებით დასრულების შემდეგ მიიღონ ორი დიპლომი როგორც შავი ზღვის საერთაშორისო უნივერსიტეტისგან, ისე University of Applied Sciences Zwickau-სგან.",
+          "en": "The program provides IBSU students with the opportunity to study in Germany during their Master’s studies and, upon successful completion of the program, earn two degrees: one awarded by International Black Sea University and the other by the University of Applied Sciences Zwickau."
+        }
+      ]
+    }
+  },
+  {
+    "key": "braganca",
+    "order": 1,
+    "data": {
+      "id": "braganca",
+      "country": {
+        "ka": "პორტუგალია",
+        "en": "Portugal"
+      },
+      "code": "PT",
+      "partner": "Polytechnic Institute of Bragança (IPB)",
+      "site": "https://unipb.pt/pt",
+      "programme": {
+        "ka": "ბაკალავრიატი · კომპიუტერული მეცნიერება და ხელოვნური ინტელექტი",
+        "en": "Bachelor's · Computer Science and Artificial Intelligence"
+      },
+      "body": [
+        {
+          "ka": "შავი ზღვის საერთაშორისო უნივერსიტეტი სტუდენტებს, კომპიუტერული მეცნიერებისა და ხელოვნური ინტელექტის საბაკალავრო პროგრამის მიმართულებით, სთავაზობს ორმაგი ხარისხის (Double Degree) პროგრამას Polytechnic Institute of Braganca IPB-სთან ერთად.",
+          "en": "International Black Sea University (IBSU) offers students enrolled in its Bachelor’s Program in Computer Science and Artificial Intelligence the opportunity to participate in a Double Degree Program in cooperation with the Polytechnic Institute of Bragança (IPB), Portugal."
+        },
+        {
+          "ka": "IBSU სტუდენტებს აძლევს შესაძლებლობას კომპიუტერული მეცნიერებისა და ხელოვნური ინტელექტის პროგრამაზე სწავლის პერიოდში გაემგზავრონ პორტუგალიაში და წარმატებით დასრულების შემდეგ მიიღონ ორი დიპლომი როგორც შავი ზღვის საერთაშორისო უნივერსიტეტისგან, ისე Polytechnic Institute of Braganca IPB-სგან.",
+          "en": "The program provides IBSU students with the opportunity to study in Portugal during their Bachelor’s studies and, upon successful completion of the program, earn two degrees: one awarded by International Black Sea University and the other by the Polytechnic Institute of Bragança (IPB)."
+        }
+      ]
+    }
+  },
+  {
+    "key": "lyfe",
+    "order": 2,
+    "data": {
+      "id": "lyfe",
+      "country": {
+        "ka": "საფრანგეთი",
+        "en": "France"
+      },
+      "code": "FR",
+      "partner": "Institut LYFE",
+      "site": "https://en.institutlyfe.com/",
+      "programme": {
+        "ka": "ბაკალავრიატი · ბიზნესის ადმინისტრირება – ტურიზმი",
+        "en": "Bachelor's · Business Administration – Tourism"
+      },
+      "body": [
+        {
+          "ka": "შავი ზღვის საერთაშორისო უნივერსიტეტი სტუდენტებს, ტურიზმის საბაკალავრო პროგრამის მიმართულებით, სთავაზობს ორმაგი ხარისხის (Double Degree) პროგრამას საფრანგეთის Institut LYFE-თან ერთად. Institut LYFE ტურიზმისა და მასპინძლობის სფეროში მსოფლიოს ერთ-ერთი წამყვანი უმაღლესი საგანმანათლებლო დაწესებულებაა.",
+          "en": "International Black Sea University (IBSU) offers students enrolled in its Bachelor’s Program in Tourism the opportunity to participate in a Double Degree Program in cooperation with Institut LYFE, France, one of the world’s leading higher education institutions in the fields of tourism and hospitality."
+        },
+        {
+          "ka": "დაგეგმილი შეთანხმების თანახმად, IBSU-ს ბიზნესის ადმინისტრირება – ტურიზმის ინგლისურენოვანი სამწლიანი საბაკალავრო საგანმანათლებლო პროგრამის სტუდენტებს შესაძლებლობა ექნებათ სწავლა გააგრძელონ Institut LYFE-ში. პროგრამის წარმატებით დასრულების შემთხვევაში, სტუდენტები მიიღებენ ორ დიპლომს, როგორც შავი ზღვის საერთაშორისო უნივერსიტეტისგან (IBSU), ისე Institut LYFE-ისგან, საფრანგეთი.",
+          "en": "Under the planned agreement, students enrolled in IBSU’s three-year, English-taught Bachelor’s Program in Business Administration – Tourism will have the opportunity to continue their studies at Institut LYFE. Upon successful completion of the program, students will receive two degrees: one awarded by International Black Sea University (IBSU) and the other by Institut LYFE, France."
+        }
+      ]
+    }
+  }
+]

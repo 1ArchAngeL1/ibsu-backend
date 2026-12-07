@@ -1042,6 +1042,52 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
       },
     ],
   },
+  {
+    /*
+     * ibsu.edu.ge/iro/double-degree-programs, brought onto the site (7.12,
+     * client): one record per partner university, in the order the page
+     * lists them. The live page is an accordion of countries, each a
+     * partner's name and link and two paragraphs.
+     */
+    name: "iroDoubleDegree",
+    label: "Double degree programmes",
+    group: "International",
+    kind: "list",
+    description:
+      "The partner universities on /international/double-degree, in this order: the country, the university and its website, which IBSU programme it is for, and the text.",
+    titleField: "partner",
+    keyField: "id",
+    sortable: true,
+    tags: ["iro"],
+    routes: ["/international/double-degree"],
+    fields: [
+      { name: "id", label: "ID", kind: "text", required: true },
+      { name: "country", label: "Country", kind: "text", localized: true, required: true, listColumn: true },
+      {
+        name: "code",
+        label: "Country code",
+        kind: "text",
+        required: true,
+        help: "Two letters, as on a number plate: DE, PT, FR. Shown on the card's badge.",
+      },
+      { name: "partner", label: "University", kind: "text", required: true, listColumn: true },
+      { name: "site", label: "University website", kind: "url" },
+      {
+        name: "programme",
+        label: "IBSU programme",
+        kind: "text",
+        localized: true,
+        required: true,
+        help: "Which of our programmes it is for, e.g. \"Master's · Management and Information Technologies\".",
+      },
+      {
+        name: "body",
+        label: "Text",
+        kind: "array",
+        of: { name: "item", label: "Paragraph", kind: "textarea", localized: true },
+      },
+    ],
+  },
 ];
 
 function patch(collection: CollectionDef): CollectionDef {
