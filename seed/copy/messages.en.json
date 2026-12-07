@@ -2850,6 +2850,17 @@
         "start": "Start a club",
         "all": "All"
       },
+      "contact": {
+        "heading": "Contact",
+        "name": "Mariam Gelashvili",
+        "role": "Sports and Cultural Activities Specialist",
+        "email": "studentlife@ibsu.edu.ge",
+        "phone": "032 280 00 64",
+        "ext": "161",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone",
+        "extLabel": "ext."
+      },
       "news": {
         "heading": "News"
       }
