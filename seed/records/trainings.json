@@ -167,7 +167,133 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/zGbSHUxUF2uDdmdZ9"
+      "register": "https://forms.gle/zGbSHUxUF2uDdmdZ9",
+      "page": {
+        "ka": [
+          {
+            "p": "კურსის მიზანია მონაწილეებმა შეიძინონ ბიზნეს ეთიკისა და პროფესიული კომუნიკაციის პრაქტიკული ცოდნა და უნარები, რაც დაეხმარებათ ეფექტურად წარმართონ ურთიერთობები და მიღებული ცოდნა გამოიყენონ რეალურ სამუშაო გარემოში."
+          },
+          {
+            "p": "პროგრამა განკუთვნილია მეწარმეებისთვის, მენეჯერებისთვის, სტუდენტებისთვის და ყველა იმ ადამიანისთვის, ვისაც ყოველდღიურად უწევს კომუნიკაცია სხვადასხვა ტიპის ადამიანებთან და სურთ გააძლიეროს საკუთარი გავლენა და პროფესიული იმიჯი."
+          },
+          {
+            "h": "კურსის დეტალები"
+          },
+          {
+            "p": "**დაწყების თარიღი:** 3 ივნისი, 2026;"
+          },
+          {
+            "p": "**დღეები:** ოთხშაბათი / პარასკევი;"
+          },
+          {
+            "p": "**დრო:** 19:00 (ხანგრძლივობა: 2 საათი);"
+          },
+          {
+            "p": "**ხანგრძლივობა:** 10 შეხვედრა (5 კვირა);"
+          },
+          {
+            "p": "**ფორმატი:** ჰიბრიდული."
+          },
+          {
+            "h": "ტრენერი"
+          },
+          {
+            "p": "**ნანა გოგოხია** – ბიზნეს კომუნიკაციისა და პიროვნული განვითარების ტრენერი."
+          },
+          {
+            "h": "სასწავლო პროგრამა"
+          },
+          {
+            "p": "კურსი მოიცავს შემდეგ თემებს:"
+          },
+          {
+            "ul": [
+              "ბიზნეს ეტიკეტის საფუძვლები",
+              "პროფესიული ქცევის სტანდარტები",
+              "პირველი შთაბეჭდილების მართვა",
+              "ვერბალური და არავერბალური კომუნიკაცია",
+              "ეფექტური მოსმენის ტექნიკები",
+              "საქმიანი წერილობითი კომუნიკაცია",
+              "შეხვედრებისა და მოლაპარაკებების მართვა",
+              "კონფლიქტების მართვა და გადაჭრა",
+              "ასერტული კომუნიკაცია",
+              "ემოციური ინტელექტი ბიზნესში",
+              "გუნდური კომუნიკაცია",
+              "ლიდერული იმიჯის შექმნა",
+              "გავლენის მოხდენის ტექნიკები",
+              "პროფესიული იმიჯი და პიროვნული ბრენდინგი"
+            ]
+          },
+          {
+            "h": "სერტიფიკატი"
+          },
+          {
+            "p": "კურსის დასრულების შემდეგ გაიცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
+          }
+        ],
+        "en": [
+          {
+            "p": "The course gives participants practical knowledge and skills in business ethics and professional communication, helping them manage working relationships effectively and apply what they learn in a real working environment."
+          },
+          {
+            "p": "The programme is designed for entrepreneurs, managers, students and anyone who communicates every day with many different kinds of people and wants to strengthen their influence and professional image."
+          },
+          {
+            "h": "Course details"
+          },
+          {
+            "p": "**Start date:** 3 June 2026;"
+          },
+          {
+            "p": "**Days:** Wednesday / Friday;"
+          },
+          {
+            "p": "**Time:** 19:00 (2 hours);"
+          },
+          {
+            "p": "**Length:** 10 meetings (5 weeks);"
+          },
+          {
+            "p": "**Format:** hybrid."
+          },
+          {
+            "h": "Trainer"
+          },
+          {
+            "p": "**Nana Gogokhia** – trainer in business communication and personal development."
+          },
+          {
+            "h": "Curriculum"
+          },
+          {
+            "p": "The course covers the following topics:"
+          },
+          {
+            "ul": [
+              "Fundamentals of business etiquette",
+              "Standards of professional conduct",
+              "Managing first impressions",
+              "Verbal and non-verbal communication",
+              "Effective listening techniques",
+              "Business writing",
+              "Running meetings and negotiations",
+              "Conflict management and resolution",
+              "Assertive communication",
+              "Emotional intelligence in business",
+              "Team communication",
+              "Building a leadership image",
+              "Techniques of influence",
+              "Professional image and personal branding"
+            ]
+          },
+          {
+            "h": "Certificate"
+          },
+          {
+            "p": "On completing the course you will receive a bilingual certificate from International Black Sea University."
+          }
+        ]
+      }
     }
   },
   {
@@ -366,7 +492,167 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/TPwcgyVwjX9XfAfV9"
+      "register": "https://forms.gle/TPwcgyVwjX9XfAfV9",
+      "page": {
+        "ka": [
+          {
+            "h": "საერთაშორისო გადაზიდვები, ლოგისტიკა და საბაჟო ოპერაციები"
+          },
+          {
+            "h": "პროფესიული ტრენინგ-კურსი"
+          },
+          {
+            "p": "კურსი მიზნად ისახავს მონაწილეებს გააცნოს საერთაშორისო გადაზიდვებისა და ლოგისტიკის ძირითადი პრინციპები, ასევე საბაჟო ოპერაციების მართვის პრაქტიკული ასპექტები. პროგრამა მოიცავს საერთაშორისო ვაჭრობის მნიშვნელოვან მიმართულებებს, საბაჟო კანონმდებლობასა და თანამედროვე რეგულაციებს, რაც აუცილებელია გლობალურ ბაზარზე ეფექტური ოპერირებისთვის."
+          },
+          {
+            "h": "კურსის დეტალები"
+          },
+          {
+            "p": "**დაწყების თარიღი:** 18 მაისი, 2026"
+          },
+          {
+            "p": "**დღეები:** ორშაბათი / ოთხშაბათი / პარასკევი"
+          },
+          {
+            "p": "**დრო:** 19:00 (ხანგრძლივობა: 2 საათი)"
+          },
+          {
+            "p": "**ხანგრძლივობა:** 20 შეხვედრა (10 კვირა)"
+          },
+          {
+            "p": "**ფორმატი:** დისტანციური"
+          },
+          {
+            "h": "ტრენერები"
+          },
+          {
+            "p": "**ირინე მელაშვილი** – საერთაშორისო ავია სატვირთო გადაზიდვების კომპანიის Cargostar-IM დამფუძნებელი და მმართველი დირექტორი"
+          },
+          {
+            "p": "**ნათია ზოიძე** – შემოსავლების სამსახურის საბაჟო დეპარტამენტის რისკების მართვის სამმართველოს წამყვანი ანალიტიკოსი"
+          },
+          {
+            "p": "**მარიამ ელგანდაშვილი** – კომპანია „გიანთის“ ლოგისტიკის გაყიდვების საოპერაციო დეპარტამენტის ხელმძღვანელი"
+          },
+          {
+            "h": "სასწავლო პროგრამა"
+          },
+          {
+            "p": "კურსი მოიცავს შემდეგ თემებს:"
+          },
+          {
+            "ul": [
+              "ლოგისტიკა და სასაწყობე მეურნეობა",
+              "საბაჟო და არასაბაჟო საწყობები",
+              "დროებითი შენახვის საწყობები",
+              "საერთაშორისო გადაზიდვების პრინციპები და ტრანსპორტის სახეები",
+              "კომბინირებული გადაზიდვები",
+              "ტვირთის კლასიფიკაცია, კოდები და აბრევიატურები",
+              "გაბარიტული და არაგაბარიტული ტვირთი",
+              "საზღვაო, სახმელეთო და ავია გადაზიდვები",
+              "დოკუმენტაცია (მათ შორის TIR CARNET)",
+              "სახიფათო ტვირთების რეგულაციები",
+              "ცოცხალი ცხოველების ტრანსპორტირება (LAR)",
+              "ექსპორტი და იმპორტი",
+              "კარიდან კარამდე ტრანსპორტირება",
+              "ტრანზიტული ტვირთის მართვა",
+              "სატვირთო ტერმინალის ფუნქციები",
+              "ლოგისტიკური მარკეტინგი",
+              "საბაჟო გაფორმება და საერთაშორისო სასაქონლო კოდები",
+              "პასუხისმგებლობა, ვალდებულებები და დაზღვევა",
+              "საბაჟო რეგულაციები",
+              "ASYCUDA / eCustoms სისტემაში მუშაობა",
+              "საფოსტო გზავნილების საბაჟო რეგულაციები",
+              "დეკლარაციის ფორმა #4-ის შევსება და გაგზავნა (RS.GE)"
+            ]
+          },
+          {
+            "h": "სერტიფიკატი"
+          },
+          {
+            "p": "კურსის დასრულების შემდეგ გაიცემა შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი"
+          }
+        ],
+        "en": [
+          {
+            "h": "International Transportation, Logistics and Customs Operations"
+          },
+          {
+            "h": "Professional training course"
+          },
+          {
+            "p": "The course introduces participants to the core principles of international transportation and logistics, and to the practical side of managing customs operations. The programme covers the key areas of international trade, customs legislation and current regulations that are essential to operating effectively on the global market."
+          },
+          {
+            "h": "Course details"
+          },
+          {
+            "p": "**Start date:** 18 May 2026"
+          },
+          {
+            "p": "**Days:** Monday / Wednesday / Friday"
+          },
+          {
+            "p": "**Time:** 19:00 (2 hours)"
+          },
+          {
+            "p": "**Length:** 20 meetings (10 weeks)"
+          },
+          {
+            "p": "**Format:** online"
+          },
+          {
+            "h": "Trainers"
+          },
+          {
+            "p": "**Irine Melashvili** – Founder and Managing Director of Cargostar-IM, an international air freight company"
+          },
+          {
+            "p": "**Natia Zoidze** – Leading Analyst, Risk Management Division, Customs Department of the Revenue Service"
+          },
+          {
+            "p": "**Mariam Elgandashvili** – Head of the Logistics Sales Operations Department at Gianti"
+          },
+          {
+            "h": "Curriculum"
+          },
+          {
+            "p": "The course covers the following topics:"
+          },
+          {
+            "ul": [
+              "Logistics and warehousing",
+              "Customs and non-customs warehouses",
+              "Temporary storage warehouses",
+              "Principles of international transportation and modes of transport",
+              "Combined transportation",
+              "Cargo classification, codes and abbreviations",
+              "Standard and oversized cargo",
+              "Sea, land and air freight",
+              "Documentation (including TIR CARNET)",
+              "Dangerous goods regulations",
+              "Transport of live animals (LAR)",
+              "Export and import",
+              "Door-to-door transportation",
+              "Transit cargo management",
+              "Cargo terminal functions",
+              "Logistics marketing",
+              "Customs clearance and international commodity codes",
+              "Liability, obligations and insurance",
+              "Customs regulations",
+              "Working in ASYCUDA / eCustoms",
+              "Customs regulations for postal items",
+              "Filling in and submitting declaration form #4 (RS.GE)"
+            ]
+          },
+          {
+            "h": "Certificate"
+          },
+          {
+            "p": "On completing the course you will receive a bilingual certificate from International Black Sea University."
+          }
+        ]
+      }
     }
   },
   {
@@ -581,7 +867,153 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/RVt2bGkmbF4qcepe9"
+      "register": "https://forms.gle/RVt2bGkmbF4qcepe9",
+      "page": {
+        "ka": [
+          {
+            "h": "საერთაშორისო გადაზიდვები, ლოგისტიკა და საბაჟო ოპერაციების ტრენინგ – კურსი"
+          },
+          {
+            "p": "კურსი მიზნად ისახავს მონაწილეებს სრულყოფილად გააცნოს საერთაშორისო გადაზიდვებისა და ლოგისტიკის ძირითადი პრინციპები, ასევე საბაჟო ოპერაციების მართვის პროცედურები. კურსის განმავლობაში მონაწილეები გაეცნობიან საერთაშორისო ვაჭრობის ასპექტებს, საბაჟო კანონმდებლობასა და მიმდინარე რეგულაციებს, რომლებიც აუცილებელია ეფექტური ბიზნეს-ოპერაციებისთვის გლობალურ ბაზარზე."
+          },
+          {
+            "ul": [
+              "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი.",
+              "შავი ზღვის საერთაშორისო უნივერსიტეტის სტუდენტებისთვის და კურსდამთავრებულთათვის მოქმედებს 20% ფასდაკლება."
+            ]
+          },
+          {
+            "h": "ტრენინგ-კურს გაუძღვებიან"
+          },
+          {
+            "p": "ირინე მელაშვილი – საერთაშორისო ავია სატვირთო გადაზიდვების კომპანიის Cargostar-IM“-ს დამფუძნებელი და მმართველი დირექტორი."
+          },
+          {
+            "p": "ნათია ზოიძე – შემოსავლების სამსახურის საბაჟო დეპარტამენტის რისკების მართვის სამმართველოს წამყვანი ანალიტიკოსი."
+          },
+          {
+            "p": "**მარიამ ელგანდაშვილი** – კომპანია „გიანთის” ლოგისტიკის გაყიდვების საოპერაციო დეპარტამენტის ხელმძღვანელი."
+          },
+          {
+            "p": "კურსის განრიგი:"
+          },
+          {
+            "p": "დაწყების თარიღი 5 მაისი 2025"
+          },
+          {
+            "p": "დღე ორშაბათი/პარასკევი"
+          },
+          {
+            "p": "საათი 19:00 – (ხანგრძლივობა 2 სთ)"
+          },
+          {
+            "p": "20 შეხვედრა, 10 კვირას"
+          },
+          {
+            "p": "კურსი ჩატარდება დისტანციურად."
+          },
+          {
+            "h": "თემატიკა"
+          },
+          {
+            "ul": [
+              "ლოჯისტიკა – სასაწყობე მეურნეობა; საბაჟო საწყობი; არასაბაჟო",
+              "დროებითი შენახვის საწყობი; ტვირთის დასაწყობების და დეკლარირების საკითხები",
+              "საერთაშორისო გადაზიდვები: ზოგადი პრინციპები, ტრანსპორტის სახეები",
+              "კომბინირებული გადაზიდვები",
+              "ტვირთის ცნება. ტვირთის კატეგორია. კოდები და აბრევიატურა",
+              "გაბარიტული და არაგაბარიტული ტვირთი",
+              "ტვირთის გადაზიდვა საზღვაო ტრანსპორტით; დოკუმენტაცია",
+              "ტვირთის გადაზიდვა სახმელეთო ტრანსპორტით; რეგულაციები",
+              "დოკუმენტაცია TIR CARNET",
+              "ავიაგადაზიდვები: ავიაკომპანიები, ხომალდის სახეები, Loading",
+              "charts;დოკუმენტაცია",
+              "სახიფათო ტვირთების რეგულაცია",
+              "ცოცხალი ცხოველების რეგულაციები- LAR",
+              "ექსპორტი",
+              "იმპორტი",
+              "კარიდან კარამდე ტრანსპორტირება",
+              "ტრანზიტული ტვირთის მომსახურება",
+              "სატვირთო ტერმინალი: ფუნქციები და ვალდებულებები",
+              "მარკეტინგი",
+              "ტვირთის საბაჟო გაფორმება.საერთაშორისო სასაქონლო კოდები, პასუხისმგებლობა და ვალდებულებები; დაზღვევა.",
+              "ზოგადი საბაჟო რეგულაციები",
+              "ASYCUDA – eCustoms – ში დეკლარაციის და შიდა გადაადგილების – აღრიცხვის მოწმობის, შევსების წესი, რეგისტრაცია და შეფასება",
+              "საფოსტო გზავნილების საბაჟო რეგულაციები",
+              "დამატებით შეისწავლით საფოსტო გზავნილებისთვის, საბაჟო დეკლარაციი ფორმა #4-ის შევსების და გადაგზავნის წესს (შემოსავლების სამსახურის ვებგვერდიდან RS.GE)."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "h": "International Transportation, Logistics and Customs Operations Training Course"
+          },
+          {
+            "p": "The goal of the course is to give students a thorough understanding of the fundamentals of international shipping, logistics, and customs operations management practices. Aspects of international trade, customs laws, and contemporary regulations that are critical to successful corporate operations in the global marketplace will be covered in the course."
+          },
+          {
+            "ul": [
+              "Upon completion of the course, you will be awarded a bilingual certificate from the International Black Sea University.",
+              "A 20% discount is available for students and graduates of the International Black Sea University."
+            ]
+          },
+          {
+            "h": "The training course will be led by"
+          },
+          {
+            "p": "**Irine Melashvili** – Founder and Managing Director of the international air freight company Cargostar-IM."
+          },
+          {
+            "p": "**Natia Zoidze** – Leading Analyst of the Risk Management Division of the Customs Department of the Revenue Service."
+          },
+          {
+            "p": "**Mariam Elgandashvili** – Head of the Sales Operations Department of the Logistics Company “Gianti”."
+          },
+          {
+            "h": "Course Schedule"
+          },
+          {
+            "ul": [
+              "Start Date May 5, 2025",
+              "Day Monday/Friday",
+              "Time 19:00 – (Duration 2 hours)",
+              "20 meetings, 10 weeks",
+              "The course will be conducted remotely."
+            ]
+          },
+          {
+            "h": "Topics"
+          },
+          {
+            "ul": [
+              "Logistics – Warehousing; Customs warehouse; Non-customs",
+              "Temporary storage warehouse; Cargo storage and declaration issues",
+              "International transportation: general principles, types of transport",
+              "Combined transportation",
+              "Concept of cargo. Cargo category. Codes and abbreviations",
+              "Oversized and non-oversized cargo",
+              "Cargo transportation by sea; Documentation",
+              "Cargo transportation by land transport; Regulations",
+              "Documentation TIR CARNET",
+              "Air transport: airlines, types of vessels, Loading",
+              "Charts; Documentation",
+              "Dangerous goods regulation",
+              "Live animals regulations- LAR",
+              "Export",
+              "Import",
+              "Door-to-door transportation",
+              "Transit cargo services",
+              "Cargo terminal: functions and obligations",
+              "Marketing",
+              "Customs clearance of cargo. International commodity codes, responsibilities and obligations; Insurance.",
+              "General customs regulations",
+              "Declaration and internal movement in ASYCUDA – eCustoms – registration certificate, filling procedure, registration and assessment",
+              "Customs regulations for postal items",
+              "In addition, you will study the procedure for filling out and sending customs declaration form #4 for postal items (from the website of the Revenue Service RS.GE)."
+            ]
+          }
+        ]
+      }
     }
   },
   {
@@ -818,7 +1250,157 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/U7FcAw7rx7JUwxGW6"
+      "register": "https://forms.gle/U7FcAw7rx7JUwxGW6",
+      "page": {
+        "ka": [
+          {
+            "p": "MS Excel-ის ცოდნა დამხმარე ინსტრუმენტია ნებისმიერი პროფესიის ადამიანისთვის. სასწავლო კურსის ფარგლებში გაივლით MS Excel პროგრამის საწყის და მაღალი დონის ფუნქციონალებს."
+          },
+          {
+            "p": "კურსის გავლის შემდეგ MS Excel-ში შეძლებთ, მონაცემების დამუშავებას, დეტალური ანგარიშების გენერირებას, სამუშაო ფაილის აგებას, ანალიზს, ვიზუალიზაციას და AI (ხელოვნური ინტელექტი) გამოყენებას."
+          },
+          {
+            "ul": [
+              "შავი ზღვის საერთაშორისო უნივერსიტეტის სტუდენტებისთვის და კურსდამთავრებულთათვის მოქმედებს 20% ფასდაკლება.",
+              "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
+            ]
+          },
+          {
+            "p": "**მენტორი ცოტნე შერმადინი** – IVH ჰოლდინგის ფინანსური დირექტორი, Award ჰოლდინგის ფინანსური ანალიზის დეპარტამენტის უფროსი."
+          },
+          {
+            "h": "კურსის განრიგი"
+          },
+          {
+            "p": "დასაწყისი 24 აპრილი 2025"
+          },
+          {
+            "p": "სამშაბათი / ხუთშაბათი დღე"
+          },
+          {
+            "p": "19:30 – 21:00 საათი"
+          },
+          {
+            "p": "10 შეხვედრა, 5 კვირა"
+          },
+          {
+            "h": "თემატიკა"
+          },
+          {
+            "ul": [
+              "MS EXCEL -ის ინტერფეისი – მიმოხილვა (RIBBON, TOOLBAR, WORKSHEET TABS)",
+              "სვეტების და სტრიქონების ფუნქციონალის მიმოხილვა",
+              "მონაცემების შეყვანა უჯრაში. ფორმატირება. რამდენიმე შიტზე მონაცემის შეყვანა ერთდროულად",
+              "MS EXCEL -ის შიტის დამატების, კოპირების, დამალვის და ცალკე გატანის ფუნქციონალი.",
+              "პასვორდის დადება და მოხსნა MS EXCEL -ის შიტზე და ფაილზე",
+              "ძირითადი სანავიგაციო SHORTCUT-ების მიმოხილვა",
+              "რიცხვითი და თარიღის მონაცემების შეყვანა და ფორმატირება",
+              "სორტირება და ფილტრაცია.",
+              "ცხრილებზე და დიაგრამებზე მუშაობა",
+              "აბსოლუტური და ფარდობითი მისამართები",
+              "სპეციალური ჩასმის პარამეტრები (PASTE SPECIAL)",
+              "SUM, COUNT, AVERAGE, SUBTOTAL.",
+              "LEN, LEFT, RIGHT, MID, CONCATENATE, UPPER, LOWER, PROPER, TRIM.",
+              "REMOVE DUPLICATES, TEXT TO COLUMN, FIND AND REPLACE",
+              "ROUND, ROUNDDOWN, ROUNDUP, RAND, RANDBETWEEN, SUMPRODUCT",
+              "TODAY, YEAR, MONTH, DAY, DATE, NETWORKDAYS.INTL, EOMONTH,",
+              "AND, OR, IF, IFS.",
+              "SUMIFS, COUNTIFS, AVERAGEIFS.",
+              "IFERROR, ERROR-ების მიმოხილვა",
+              "VLOOKUP, HLOOKUP, XLOOKUP",
+              "DATA VALIDATION",
+              "CONDITIONAL FORMATTING",
+              "დინამიკური ცხრილების მუშაობის პრინციპი",
+              "დინამიური ცხრილის ველების სწორად არჩევა",
+              "SUMMARIZE VALUES BY ფუნქციის გამოყენება",
+              "SHOW VALUES AS ფუნქციის გამოყენება",
+              "სლაისერები (SLICER)",
+              "საბაზისო გრაფიკების მიმოხილვა",
+              "მონაცემების ტიპის მიხედვით გრაფიკის ფორმის შერჩევა",
+              "გრაფიკის ჩასმა და დიზაინისმართვა",
+              "MACRO-ები და მათი გამოყენების გაგება",
+              "ძირითადი MACRO-ების ჩაწერა განმეორებადი ამოცანების ავტომატიზაციისთვის",
+              "MACRO-ების მინიჭება ღილაკებზე მარტივი წვდომისთვის",
+              "AI-ს გამოყენება ექსელში მუშაობისას",
+              "კომბინირებული ამოცანების მაგალითების ამოხსნა, განვლილი მასალის საფუძველზე."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "p": "Proficiency in Microsoft Excel is beneficial for individuals in any line of work. You will study both the fundamental and more complex features of Microsoft Excel as part of the training course."
+          },
+          {
+            "p": "After completing the course, you will be able to process data in MS Excel, generate detailed reports, build work files, analyze, visualize and use AI (artificial intelligence)."
+          },
+          {
+            "ul": [
+              "A 20% discount is available for students and graduates of the International Black Sea University.",
+              "After completing the course, you will be awarded a bilingual certificate of the International Black Sea University."
+            ]
+          },
+          {
+            "p": "**Mentor Tsotne Shermadini** – Financial Director of IVH Holding, Head of the Financial Analysis Department of Award Holding."
+          },
+          {
+            "h": "Course Schedule"
+          },
+          {
+            "p": "Starts April 24, 2025"
+          },
+          {
+            "p": "Tuesday / Thursday"
+          },
+          {
+            "p": "19:30 – 21:00"
+          },
+          {
+            "p": "10 meetings, 5 weeks"
+          },
+          {
+            "h": "Topics"
+          },
+          {
+            "ul": [
+              "MS EXCEL interface – overview (RIBBON, TOOLBAR, WORKSHEET TABS)",
+              "Overview of column and row functionality",
+              "Entering data into a cell. Formatting. Entering data on several sheets at the same time",
+              "MS EXCEL sheet adding, copying, hiding and removing a separate sheet functionality.",
+              "Setting and removing a password on an MS EXCEL sheet and file",
+              "Overview of basic navigation SHORTCUTs",
+              "Entering and formatting numeric and date data",
+              "Sorting and filtering.",
+              "Working with tables and charts",
+              "Absolute and relative addresses",
+              "PASTE SPECIAL",
+              "SUM, COUNT, AVERAGE, SUBTOTAL.",
+              "LEN, LEFT, RIGHT, MID, CONCATENATE, UPPER, LOWER, PROPER, TRIM.",
+              "REMOVE DUPLICATES, TEXT TO COLUMN, FIND AND REPLACE",
+              "ROUND, ROUNDDOWN, ROUNDUP, RAND, RANDBETWEEN, SUMPRODUCT",
+              "TODAY, YEAR, MONTH, DAY, DATE, NETWORKDAYS.INTL, EOMONTH,",
+              "AND, OR, IF, IFS.",
+              "SUMIFS, COUNTIFS, AVERAGEIFS.",
+              "IFERROR, ERROR Overview",
+              "VLOOKUP, HLOOKUP, XLOOKUP",
+              "DATA VALIDATION",
+              "CONDITIONAL FORMATTING",
+              "Principle of Dynamic Tables",
+              "Choosing the Right Fields for a Dynamic Table",
+              "Using the SUMMARIZE VALUES BY Function",
+              "Using the SHOW VALUES AS Function",
+              "Slicers (SLICER)",
+              "Overview of Basic Charts",
+              "Choosing a Chart Shape by Data Type",
+              "Inserting a Chart and Managing its Design",
+              "MACROs and Understanding Their Use",
+              "Recording Basic MACROs to Automate Repetitive Tasks",
+              "Assigning MACROs to Buttons for Easy Access",
+              "Using AI in Excel",
+              "Solving Examples of Combined Tasks Based on the Past Material."
+            ]
+          }
+        ]
+      }
     }
   },
   {
@@ -1043,7 +1625,433 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/fZAfKicUoYwoQ1u39"
+      "register": "https://forms.gle/fZAfKicUoYwoQ1u39",
+      "page": {
+        "ka": [
+          {
+            "p": "კურსის ფარგლებში მნიშვნელოვნად გაიუმჯობესებთ პროფესიული ბიზნეს ინგლისურის კორესპონდენციას, მოლაპარაკებების წარმოებას, პრეზენტაციების შედგენას და ბიზნეს ლექსიკონს. განავითარებთ საქმიანი ურთიერთობისთვის საჭირო კითხვის, წერისა და კომუნიკაციის უნარებს."
+          },
+          {
+            "p": "ბიზნეს ინგლისურის ტრენინგ-კურს წარუძღვება ასისტენტ– პროფესორი, ამერიკის მცოდნეობის დოქტორი ქ-ნი მაია ქუთათელაძე. იგი 2002 წლიდან არის ინგლისური ენის ლექტორი სხვადასხვა უნივერსიტეტში, აქვს უცხო ენის ქოუჩად მუშაობის მრავალწლიანი გამოცდილება."
+          },
+          {
+            "h": "კურსის განრიგი"
+          },
+          {
+            "p": "დაწყების თარიღი 5 მარტი"
+          },
+          {
+            "p": "კვირაში 2 დღე ოთხშაბათი / პარასკევი"
+          },
+          {
+            "p": "ხანგრძლოვობა 2 აკადემიური საათი"
+          },
+          {
+            "p": "32 შეხვედრა, 8 კვირა."
+          },
+          {
+            "h": "კურსის აღწერა"
+          },
+          {
+            "p": "კურსი გათვლილია B2 დონის მსმენელზე"
+          },
+          {
+            "p": "კურსის დაწყებამდე გაივლით ინგლისური ენის დონის განმსაზღვრელი ტესტს."
+          },
+          {
+            "h": "კვირა 1"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "ბიზნეს განათლებასთან დაკავშირებით ლექსიკური მარაგის გამდიდრება"
+          },
+          {
+            "p": "კითხვის უნარ-ჩვევების დამუშავება."
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "ფუნქციურ ენაზე მუშაობა – გასაუბრებისთვის რეზიუმეს შექმნა, AI რეზიუმეს შექმნაში, EUROPASS ფორმატის რეზიუმე."
+          },
+          {
+            "h": "კვირა 2"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "ბიზნეს ქეისების განხილვა, სამუშაო აღწერის გამოყენება სამოტივაციო წერილის შექმნის დროს,"
+          },
+          {
+            "p": "სამოტივაციო წერილზე მუშაობა."
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "კითხვის უნარ-ჩვევების გაუმჯობესება – ტექნოლოგიები თანამედროვე სამუშაო გარემოში"
+          },
+          {
+            "p": "ლექსიკური მარაგის გამდიდრება, სარეკომენდაციო წერილის შექმნა."
+          },
+          {
+            "h": "კვირა 3"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "გრამატიკული ცოდნის დახვეწა და შედარება"
+          },
+          {
+            "p": "მოლაპარაკებების უნარ-ჩვევების განვითარება."
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "ბიზნეს ქეისების განხილვა, მემორანდუმის წერა."
+          },
+          {
+            "p": "ლექსიკური და გრამატიკული საკითხების გამეორება."
+          },
+          {
+            "h": "კვირა 4"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "კითხვის უნარ-ჩვევების დამუშავება ბიზნეს პროდუქტების ხარისხთან დაკავშირებით,"
+          },
+          {
+            "p": "დისკუსია, საჩივრის წერილისა და მობოდიშების წერილის წერა"
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "გრამატიკა – პასიური გვარი"
+          },
+          {
+            "p": "სასაუბრო – პრეზენტაციის წარდგენის ხერხები"
+          },
+          {
+            "h": "კვირა 5"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "ბიზნეს ქეისების განხილვა, ინსტრუქციების წერა"
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "განვლილი მასალის გამეორება"
+          },
+          {
+            "p": "ელექტრონული წერილის ბმულობა, ტონი და რეგისტრი."
+          },
+          {
+            "h": "კვირა 6"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "კითხვის უნარ-ჩვევების დამუშავება – პროექტის მართვა"
+          },
+          {
+            "p": "ლექსიკის გამდიდრება – პროექტების მართვასთან დაკავშირებით"
+          },
+          {
+            "p": "ბიზნეს გეგმის დაწერაზე მუშაობა"
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "გრამატიკა – კრიტიკის გამოხატვა"
+          },
+          {
+            "p": "სასაუბრო – კონსტრუქციული კრიტიკის გამოხატვა"
+          },
+          {
+            "p": "შეხვედრის ოქმის წერა"
+          },
+          {
+            "h": "კვირა 7"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "ბიზნეს ქეისების განხილვა, მოხსენების წერა"
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "კითხვის უნარ-ჩვევების დამუშავება – ვირუსული მარკეტინგი"
+          },
+          {
+            "p": "ლექსიკური მარაგის გამდიდრება – მარკეტინგი"
+          },
+          {
+            "p": "სოციალური მედიისთვის ბიზნეს პოსტის / განაცხადის შექმნა, AI გამოყენება."
+          },
+          {
+            "h": "კვირა 8"
+          },
+          {
+            "sub": "ლექცია 1:"
+          },
+          {
+            "p": "გრამატიკა – ინტერაქციული დისკუსია"
+          },
+          {
+            "p": "სასაუბრო – როგორ გავართვათ თავი უარს."
+          },
+          {
+            "p": "უარის წერილის წერის ტექნიკა"
+          },
+          {
+            "sub": "ლექცია 2:"
+          },
+          {
+            "p": "ბიზნეს ქეისების განხილვა, ელექტრონული მეილით ბიზნეს შეთავაზების წერა, გამეორება"
+          },
+          {
+            "h": "კურსის შეჯამება"
+          },
+          {
+            "p": "ხელოვნური ინტელექტის ინსტრუმენტების განხილვა ბიზნეს კომუნიკაციაში."
+          },
+          {
+            "ul": [
+              "შავი ზღვის საერთაშორისო უნივერსიტეტის სტუდენტებისთვის და კურსდამთავრებულთათვის მოქმედებს 20% ფასდაკლება.",
+              "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
+            ]
+          }
+        ],
+        "en": [
+          {
+            "p": "You will greatly enhance your professional business English vocabulary, presentation writing, negotiating, and correspondence skills during the course. You will acquire the communication, writing, and reading abilities required for professional partnerships."
+          },
+          {
+            "p": "The Business English training course will be led by Assistant Professor, Doctor of American Studies Ms. Maia Kutateladze. She has been an English lecturer at various universities since 2002 and has many years of experience as a foreign language coach."
+          },
+          {
+            "h": "Course schedule"
+          },
+          {
+            "p": "Start date March 5"
+          },
+          {
+            "p": "2 days a week Wednesday / Friday"
+          },
+          {
+            "p": "Duration 2 academic hours"
+          },
+          {
+            "p": "32 meetings, 8 weeks."
+          },
+          {
+            "h": "Course description"
+          },
+          {
+            "p": "The course is designed for B2 level students"
+          },
+          {
+            "p": "Before the course begins, you will take an English language level test."
+          },
+          {
+            "h": "Week 1"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Enriching vocabulary related to business education"
+          },
+          {
+            "p": "Developing reading skills."
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Working with functional language – creating a resume for an interview, creating an AI resume, EUROPASS format resume."
+          },
+          {
+            "h": "Week 2"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Discussing business cases, using a job description when creating a cover letter,"
+          },
+          {
+            "p": "Working on a cover letter."
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Improving reading skills – technologies in a modern work environment"
+          },
+          {
+            "p": "Enriching vocabulary, creating a letter of recommendation."
+          },
+          {
+            "h": "Week 3"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Improving and comparing grammar knowledge"
+          },
+          {
+            "p": "Developing negotiation skills."
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Discussing business cases, writing a memorandum."
+          },
+          {
+            "p": "Review of vocabulary and grammar."
+          },
+          {
+            "h": "Week 4"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Reading skills regarding the quality of business products,"
+          },
+          {
+            "p": "Discussion, writing a letter of complaint and apology"
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Grammar – Passive voice"
+          },
+          {
+            "p": "Conversational – Presentation techniques"
+          },
+          {
+            "h": "Week 5"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Discussion of business cases, writing instructions"
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Review of previous material"
+          },
+          {
+            "p": "Email correspondence, tone and register."
+          },
+          {
+            "h": "Week 6"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Reading Skills Development – ​​Project Management"
+          },
+          {
+            "p": "Vocabulary Development – ​​Project Management"
+          },
+          {
+            "p": "Work on Writing a Business Plan"
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Grammar – Expressing Criticism"
+          },
+          {
+            "p": "Conversational – Expressing Constructive Criticism"
+          },
+          {
+            "p": "Writing Meeting Minutes"
+          },
+          {
+            "h": "Week 7"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Discussing Business Cases, Writing a Report"
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Reading Skills Development – ​​Viral Marketing"
+          },
+          {
+            "p": "Vocabulary Development – ​​Marketing"
+          },
+          {
+            "p": "Creating a Business Post/Application for Social Media, Using AI."
+          },
+          {
+            "h": "Week 8"
+          },
+          {
+            "sub": "Lecture 1:"
+          },
+          {
+            "p": "Grammar – Interactive Discussion"
+          },
+          {
+            "p": "Conversational – How to Deal with Rejection."
+          },
+          {
+            "p": "Techniques for writing a rejection letter"
+          },
+          {
+            "sub": "Lecture 2:"
+          },
+          {
+            "p": "Discussion of business cases, writing a business proposal via email, repetition"
+          },
+          {
+            "h": "Course summary"
+          },
+          {
+            "p": "Discussion of artificial intelligence tools in business communication."
+          },
+          {
+            "ul": [
+              "A 20% discount is available for students and graduates of the International Black Sea University.",
+              "After completing the course, you will be given a bilingual certificate of the International Black Sea University."
+            ]
+          }
+        ]
+      }
     }
   },
   {
@@ -1202,7 +2210,215 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/FsvJzDvMA26DDQ3x5"
+      "register": "https://forms.gle/FsvJzDvMA26DDQ3x5",
+      "page": {
+        "ka": [
+          {
+            "p": "The training course in Project Management is designed to provide students with a comprehensive understanding of project management principles, methodologies, and best practices aligned with globally recognized standards. The course aims to equip participants with essential project management knowledge – covering key concepts, terminologies, and methodologies (Waterfall, Hybrid, and Agile), develop practical skills in project initiation, planning, execution, monitoring, and closing, strengthen competency in risk mangement, quality control, stakeholder management and project communications. The course will introduce participants to current and emerging trends in project management."
+          },
+          {
+            "p": "20% discount is available for International Black Sea University students and alumni"
+          },
+          {
+            "p": "Upon completion of the course, you will be issued certificate from International Black Sea University"
+          },
+          {
+            "h": "Learning Outcomes"
+          },
+          {
+            "p": "Upon completion of the course, graduates will have an in-depth understanding of the fundamentals of project management and will be able to apply their knowledge in practical project management scenarios, also to continue education in more specialized project management areas."
+          },
+          {
+            "h": "By the end of the course, participants will"
+          },
+          {
+            "ul": [
+              "Have an understanding of project management fundamentals, including the project lifecycle and different methodologies (Waterfall, Agile, Hybrid);",
+              "Be able to have understanging in the concepts of initiation, plannin, execution, monitoring, and closing of projects, in line with globally recognized project management standards;",
+              "Develop skills in quality management, stakeholder engagement, and project communication, leading to improved collaboration and project success;",
+              "Be familiar with current trends in project management, including digital transformation, AI integration, and evolving industry practices."
+            ]
+          },
+          {
+            "h": "Course Format"
+          },
+          {
+            "p": "12 lectures 2 hours each [lecture and workshop, with real-life project scenarios]"
+          },
+          {
+            "h": "Tuesday: 19:00 – 20:00"
+          },
+          {
+            "h": "Friday: 19:00 – 20:00"
+          },
+          {
+            "p": "Course language: English"
+          },
+          {
+            "p": "Start Date: 25 March, 2025"
+          },
+          {
+            "p": "Requirements: no specific requirements [desirable: at least B2/C1 English]"
+          },
+          {
+            "h": "About the trainer"
+          },
+          {
+            "p": "Tamta Lomtadze is a Senior Manager and Project Management Professional (PMP) with over a decade of experience leading high-impact programs and strategic initiatives within Georgian and international organizations, think tanks, and the civil service. Her areas of expertise"
+          },
+          {
+            "p": "include international affairs, international development, strategic communications, and capacity building. She has successfully designed and delivered complex projects and established strategic partnerships across various sectors."
+          },
+          {
+            "p": "Tamta holds an MSc in International Relations from the University of Glasgow, through the Chevening Scholarship. She has completed several international leadership programs by the College of Europe in Natolin, Fletcher School of Law and Diplomacy, and Rondeli Foundation."
+          },
+          {
+            "p": "Currently, she teaches at Tbilisi State University at the undergraduate level and provides consultancy in project management. Additionally, she delivers lectures on project management in diverse settings and is an active member of the PMI Georgia Chapter."
+          },
+          {
+            "h": "Course Outline"
+          },
+          {
+            "sub": "Lecture 1: Introduction to Project Management"
+          },
+          {
+            "sub": "Lecture 2: Introduction to Agile Project Management"
+          },
+          {
+            "sub": "Lecture 3: Project Planning"
+          },
+          {
+            "sub": "Lecture 4: Project Initiation"
+          },
+          {
+            "sub": "Lecture 5: Project Execution"
+          },
+          {
+            "sub": "Lecture 6: Project Execution II"
+          },
+          {
+            "sub": "Lecture 7: Monitoring and Controlling"
+          },
+          {
+            "sub": "Lecture 8: Project Closing"
+          },
+          {
+            "sub": "Lecture 9: Project Risk Management"
+          },
+          {
+            "sub": "Lecture 10: Project Quality Management"
+          },
+          {
+            "sub": "Lecture 11: Stakeholder Management and Project Communication"
+          },
+          {
+            "sub": "Lecture 12: Current Trends in Project Management"
+          }
+        ],
+        "en": [
+          {
+            "p": "The training course in Project Management is designed to provide students with a comprehensive understanding of project management principles, methodologies, and best practices aligned with globally recognized standards. The course aims to equip participants with essential project management knowledge – covering key concepts, terminologies, and methodologies (Waterfall, Hybrid, and Agile), develop practical skills in project initiation, planning, execution, monitoring, and closing, strengthen competency in risk mangement, quality control, stakeholder management and project communications. The course will introduce participants to current and emerging trends in project management."
+          },
+          {
+            "p": "20% discount is available for International Black Sea University students and alumni"
+          },
+          {
+            "p": "Upon completion of the course, you will be issued certificate from International Black Sea University"
+          },
+          {
+            "h": "Learning Outcomes"
+          },
+          {
+            "p": "Upon completion of the course, graduates will have an in-depth understanding of the fundamentals of project management and will be able to apply their knowledge in practical project management scenarios, also to continue education in more specialized project management areas."
+          },
+          {
+            "h": "By the end of the course, participants will"
+          },
+          {
+            "ul": [
+              "Have an understanding of project management fundamentals, including the project lifecycle and different methodologies (Waterfall, Agile, Hybrid);",
+              "Be able to have understanging in the concepts of initiation, plannin, execution, monitoring, and closing of projects, in line with globally recognized project management standards;",
+              "Develop skills in quality management, stakeholder engagement, and project communication, leading to improved collaboration and project success;",
+              "Be familiar with current trends in project management, including digital transformation, AI integration, and evolving industry practices."
+            ]
+          },
+          {
+            "h": "Course Format"
+          },
+          {
+            "p": "12 lectures 2 hours each [lecture and workshop, with real-life project scenarios]"
+          },
+          {
+            "h": "Tuesday: 19:00 – 20:00"
+          },
+          {
+            "h": "Friday: 19:00 – 20:00"
+          },
+          {
+            "p": "Course language: English"
+          },
+          {
+            "p": "Start Date: 25 March, 2025"
+          },
+          {
+            "p": "Requirements: no specific requirements [desirable: at least B2/C1 English]"
+          },
+          {
+            "h": "About the trainer"
+          },
+          {
+            "p": "Tamta Lomtadze is a Senior Manager and Project Management Professional (PMP) with over a decade of experience leading high-impact programs and strategic initiatives within Georgian and international organizations, think tanks, and the civil service. Her areas of expertise"
+          },
+          {
+            "p": "include international affairs, international development, strategic communications, and capacity building. She has successfully designed and delivered complex projects and established strategic partnerships across various sectors."
+          },
+          {
+            "p": "Tamta holds an MSc in International Relations from the University of Glasgow, through the Chevening Scholarship. She has completed several international leadership programs by the College of Europe in Natolin, Fletcher School of Law and Diplomacy, and Rondeli Foundation."
+          },
+          {
+            "p": "Currently, she teaches at Tbilisi State University at the undergraduate level and provides consultancy in project management. Additionally, she delivers lectures on project management in diverse settings and is an active member of the PMI Georgia Chapter."
+          },
+          {
+            "h": "Course Outline"
+          },
+          {
+            "sub": "Lecture 1: Introduction to Project Management"
+          },
+          {
+            "sub": "Lecture 2: Introduction to Agile Project Management"
+          },
+          {
+            "sub": "Lecture 3: Project Planning"
+          },
+          {
+            "sub": "Lecture 4: Project Initiation"
+          },
+          {
+            "sub": "Lecture 5: Project Execution"
+          },
+          {
+            "sub": "Lecture 6: Project Execution II"
+          },
+          {
+            "sub": "Lecture 7: Monitoring and Controlling"
+          },
+          {
+            "sub": "Lecture 8: Project Closing"
+          },
+          {
+            "sub": "Lecture 9: Project Risk Management"
+          },
+          {
+            "sub": "Lecture 10: Project Quality Management"
+          },
+          {
+            "sub": "Lecture 11: Stakeholder Management and Project Communication"
+          },
+          {
+            "sub": "Lecture 12: Current Trends in Project Management"
+          }
+        ]
+      }
     }
   },
   {
@@ -1415,7 +2631,499 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/S8e1nu2X2PNaqviP8"
+      "register": "https://forms.gle/S8e1nu2X2PNaqviP8",
+      "page": {
+        "ka": [
+          {
+            "p": "კურსის ფარგლებში შეისწავლით: იეროგლიფების მართლწერას, ფონეტიკას, გრამატიკას, ლექსიკას"
+          },
+          {
+            "p": "ჩინური ენის კურსს წარუძღვება სინოლოგი, მთარგმნელი, სოციალურ მეცნიერებათა დოქტორი, ჩინური ენის მოწვეული ლექტორი შავი ზღვის საერთაშორისო უნივერსიტეტში. იგი 2017 წლიდან არის ჩინური ენის ლექტორი როგორც კერძო, ასევე სახელმწიფო უნივერსიტეტში."
+          },
+          {
+            "ul": [
+              "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი.",
+              "შავი ზღვის საერთაშორისო უნივერსიტეტის სტუდენტებისთვის და კურსდამთავრებულთათვის მოქმედებს 20% ფასდაკლება."
+            ]
+          },
+          {
+            "p": "კურსი გათვლილია ნებისმიერ მსურველზე 16 წლიდან"
+          },
+          {
+            "h": "განრიგი"
+          },
+          {
+            "p": "დაწყების თარიღი 3 აპრილი"
+          },
+          {
+            "p": "კვირაში 2 დღე სამშაბათი/ ხუთშაბათი"
+          },
+          {
+            "p": "ხანგრძლივობა 2 აკადემიური საათი"
+          },
+          {
+            "p": "8 კვირა."
+          },
+          {
+            "p": "კურსის აღწერა:"
+          },
+          {
+            "h": "კვირა 1"
+          },
+          {
+            "sub": "ლექცია 1: გამარჯობა你好"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (你，好， 您， 你们， 对不起， 没关系)"
+          },
+          {
+            "p": "ინიციალი, ფინალი და 4 ტონი"
+          },
+          {
+            "p": "ჩინური ფრაზები"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "sub": "ლექცია 2: მადლობა 谢谢你"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (谢谢， 不， 不客气， 再见)"
+          },
+          {
+            "p": "ინიციალი, ფინალი და ნეიტრალური ტონი"
+          },
+          {
+            "p": "ჩინური ფრაზები"
+          },
+          {
+            "h": "კვირა 2"
+          },
+          {
+            "sub": "ლექცია 1: რაგქვია სახელი ? 你叫什么名字？"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი ( 叫， 什么， 名字， 我， 是，老师， 吗，学生， 人， 中国， 美国)"
+          },
+          {
+            "p": "ინიციალები j, q, x და z,c,s , ფინალი I, u,"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "sub": "ლექცია 2: ისჩემი ჩინურისმასწავლებელია 她是我的汉语老师"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი ( 她， 谁， 汉语， 哪， 国， 呢， 他， 同学， 朋友)"
+          },
+          {
+            "p": "ინიციალი zh, ch, sh, r, ფინალი : y და w"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "h": "კვირა 3"
+          },
+          {
+            "sub": "ლექცია 1: მისი ქალიშვილი 20 წლისაა 她女儿今年二十岁"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი ( 家， 有， 口， 女儿， 几， 岁， 了， 今年， 多， 大)‘"
+          },
+          {
+            "p": "სავარჯიშოები"
+          },
+          {
+            "p": "ინიციალი I, u"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "sub": "ლექცია 2: მეშემიძლია ჩინურადსაუბარი 我会说汉语"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი ( 会， 说， 妈妈， 菜， 很， 好吃， 做， 写， 汉字， 怎么， 读)"
+          },
+          {
+            "p": "სავარჯიშოები"
+          },
+          {
+            "p": "ტონები ორმარცვლიან სიტყვაში"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "h": "კვირა 4"
+          },
+          {
+            "sub": "ლექცია 1: რადღეა დღეს ?今天几号?"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (请， 问， 今天， 号， 月， 星期， 昨天 )"
+          },
+          {
+            "p": "შენიშვნები （日期的表达 : 月， 日、号， 星期， 去+ place+to do sth.）"
+          },
+          {
+            "p": "ტონები ორმარცვლიან სიტყვებში"
+          },
+          {
+            "p": "იეროგლიფები"
+          },
+          {
+            "sub": "ლექცია 2: მე მიყვარს ჩაის დალევა 我想喝茶"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (想， 喝， 茶， 吃， 米饭， 商店， 买， 个， 杯子， 多少， 钱， 那)"
+          },
+          {
+            "p": "ტონები ორმარცვლიან სიტყვებში"
+          },
+          {
+            "p": "იეროგლიფები, ერთკომპონენტიანი სიმბოლოები 少， 个"
+          },
+          {
+            "h": "კვირა 5"
+          },
+          {
+            "sub": "ლექცია 1: შენი ვაჟი სად მუშაობს ? 你儿子在哪儿工作？"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (小， 猫， 在， 哪儿， 狗， 椅子， 下面， 工作， 儿子， 医院， 爸爸)"
+          },
+          {
+            "p": "ტონები ორმარცვლიან სიტყვებში"
+          },
+          {
+            "p": "იეროგლიფები, ერთკომპონენტიანი სიმბოლოები 在， 子，工"
+          },
+          {
+            "sub": "ლექცია 2: შემიძლიააქ დავჯდე? 我能坐这儿吗?"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (桌子， 电脑， 后面， 和， 没有， 王方)"
+          },
+          {
+            "p": "სიტყვების გამოთქმა სუფიქსებით – 们， 子，头"
+          },
+          {
+            "p": "ერთკომპონენტიანი სიმბოლოები :上， 下， 本"
+          },
+          {
+            "h": "კვირა 6"
+          },
+          {
+            "sub": "ლექცია 1: თემა: ახლა რა დროა ? 现在几点 ?"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (现在， 分， 点， 中午， 吃饭)"
+          },
+          {
+            "p": "ნეიტრალური ტონის მარცვალი"
+          },
+          {
+            "p": "იეროგლიფები (ერთკომპონენტიანი სიმბოლოები : 午， 电)"
+          },
+          {
+            "sub": "ლექცია 2: როგორი ამინდი იქნება ხვალ? 明天天气怎么样？"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი (我们， 回， 电影， 北京)"
+          },
+          {
+            "p": "სავარჯიშოები"
+          },
+          {
+            "p": "ნეიტრალური ტონის მარცვალი"
+          },
+          {
+            "p": "იეროგლიფები (ერთკომპონენტიანი სიმბოლოები : 午， 电)"
+          },
+          {
+            "h": "კვირა 7"
+          },
+          {
+            "sub": "ლექცია 2: მან შეიძინა საკმაოდ ბევრი ტანსაცმელი 他买了不少衣服"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი（一点儿， 苹果， 看见， 后， 分钟）"
+          },
+          {
+            "p": "ტონები სამმარცვლიან სიტყვებში"
+          },
+          {
+            "p": "ჩინური იეროგლიფები (ერთკომპონენტიანი სიმბოლოები)"
+          },
+          {
+            "h": "კვირა 8"
+          },
+          {
+            "sub": "ლექცია 1: ლექცია 1: მან შეიძინა საკმაოდ ბევრი ტანსაცმელი 他买了不少衣服"
+          },
+          {
+            "p": "ახალი სიტყვები და ტექსტი（一点儿， 苹果， 看见， 后， 分钟）"
+          },
+          {
+            "p": "ტონები სამმარცვლიან სიტყვებში"
+          },
+          {
+            "p": "ჩინური იეროგლიფები (ერთკომპონენტიანი სიმბოლოები)"
+          },
+          {
+            "sub": "ლექცია 2: ზეპირი და წერილობითი გამოცდა"
+          }
+        ],
+        "en": [
+          {
+            "p": "As part of the course, you will study: spelling of hieroglyphs, phonetics, grammar, vocabulary"
+          },
+          {
+            "p": "The Chinese language course will be led by a sinologist, translator, Doctor of Social Sciences, and a visiting lecturer of Chinese at the International Black Sea University. Since 2017, she has been a lecturer of Chinese at both a private and a state universities."
+          },
+          {
+            "ul": [
+              "After completing the course, you will be awarded a bilingual certificate from the International Black Sea University.",
+              "A 20% discount is available for students and graduates of the International Black Sea University."
+            ]
+          },
+          {
+            "p": "The course is designed for anyone aged 16 and over"
+          },
+          {
+            "h": "Schedule"
+          },
+          {
+            "p": "Starting date April 3"
+          },
+          {
+            "p": "2 days a week Tuesday/Thursday"
+          },
+          {
+            "p": "Duration 2 academic hours"
+          },
+          {
+            "p": "8 weeks."
+          },
+          {
+            "h": "Course Description"
+          },
+          {
+            "h": "Week 1"
+          },
+          {
+            "sub": "Lecture 1: Hello 你好"
+          },
+          {
+            "p": "New words and text (你，好，您，你們，对不起，没关系)"
+          },
+          {
+            "p": "Initial, Final and 4 Tones"
+          },
+          {
+            "p": "Chinese Phrases"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "sub": "Lecture 2: Thank you 谢谢你"
+          },
+          {
+            "p": "New words and text (谢谢，不，不客气，再见)"
+          },
+          {
+            "p": "Initial, Final and Neutral Ton"
+          },
+          {
+            "p": "Chinese Phrases"
+          },
+          {
+            "h": "Week 2"
+          },
+          {
+            "sub": "Lecture 1: What is your name? What is your name?"
+          },
+          {
+            "p": "New words and text (叫, 什么, 名字, 我, 是, 老师, 吗, 学生, 人, 中国, 美国)"
+          },
+          {
+            "p": "Initials j, q, x and z,c,s , Final I, u,"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "sub": "Lesson 2: She is my Chinese teacher 她我的汉语老师"
+          },
+          {
+            "p": "New words and text (她, 誰, 汉语, 哪, 国, 呢, 他, 同学生, 朋友)"
+          },
+          {
+            "p": "Initials zh, ch, sh, r, Final : y and w"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "h": "Week 3"
+          },
+          {
+            "sub": "Lesson 1: Her daughter is 20 years old 她女孩之十二岁"
+          },
+          {
+            "p": "New words and text (家, 有, 口, 女孩, 几, 岁, 了, 分生, 多, 大)‘"
+          },
+          {
+            "p": "Exercises"
+          },
+          {
+            "p": "Initial I, u"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "sub": "Lesson 2: I can speak Chinese I will speak Chinese"
+          },
+          {
+            "p": "New words and text ( 会， 說， 妈妈， 菜， 很， 好吃， 做， 写， 汉字， 怎么， 读)"
+          },
+          {
+            "p": "Exercises"
+          },
+          {
+            "p": "Tones in two-syllable words"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "h": "Week 4"
+          },
+          {
+            "sub": "Lesson 1: What day is it today? 今天几号?"
+          },
+          {
+            "p": "New words and text (请， 问， 今日， 号， 月， 星期， 昨天 )"
+          },
+          {
+            "p": "Notes (日期的者 : 月， 日、号， 星期， 去+ place+to do sth.)"
+          },
+          {
+            "p": "Tones in two-syllable words"
+          },
+          {
+            "p": "Hieroglyphs"
+          },
+          {
+            "sub": "Lesson 2: I like to drink tea 怪是喝茶"
+          },
+          {
+            "p": "New words and text (想， 喝， 茶， 吃， 米饭， 商品， 买， 个， 杯子， 少少， 钱， 那)"
+          },
+          {
+            "p": "Tones in two-syllable words"
+          },
+          {
+            "p": "Hieroglyphs, one-component characters 少， 个"
+          },
+          {
+            "h": "Week 5"
+          },
+          {
+            "sub": "Lesson 1: Where does your son work? Where is your son working?"
+          },
+          {
+            "p": "New words and text (小, 猫, 在, 哪儿, 狗, 椅子, 一个, 工作, 六化, 爱爱)"
+          },
+          {
+            "p": "Tones in two-syllable words"
+          },
+          {
+            "p": "Hieroglyphs, single-component symbols 在, 子, 工"
+          },
+          {
+            "sub": "Lesson 2: Can I sit here? 我能坐這儿吗?"
+          },
+          {
+            "p": "New words and text (桌子, 电话, 头, 和, 没有, 王方)"
+          },
+          {
+            "p": "Pronunciation of words with suffixes – 们, 子, 头"
+          },
+          {
+            "p": "Single-component symbols: 上, 下, 本"
+          },
+          {
+            "h": "Week 6"
+          },
+          {
+            "sub": "Lesson 1: Topic: What time is it now? 现在几点?"
+          },
+          {
+            "p": "New words and text (现在， 分， 点， 中午， 吃饭)"
+          },
+          {
+            "p": "Neutral tone syllable"
+          },
+          {
+            "p": "Hieroglyphs (single-component characters: 午， 电)"
+          },
+          {
+            "sub": "Lesson 2: What will the weather be like tomorrow? How is the weather today?"
+          },
+          {
+            "p": "New words and text (我們， 回， 电子， 北京)"
+          },
+          {
+            "p": "Exercises"
+          },
+          {
+            "p": "Neutral tone syllable"
+          },
+          {
+            "p": "Hieroglyphs (single-component characters: 午， 电)"
+          },
+          {
+            "h": "Week 7"
+          },
+          {
+            "sub": "Lesson 2: He bought quite a lot of clothes 他买了首页衣"
+          },
+          {
+            "p": "New words and text (一点儿， 苹果， 看見， 后， 分钟）"
+          },
+          {
+            "p": "Tone in three-syllable words"
+          },
+          {
+            "p": "Chinese hieroglyphs (single-component characters)"
+          },
+          {
+            "h": "Week 8"
+          },
+          {
+            "sub": "Lesson 1: Lecture 1: He bought quite a lot of clothes 他买了首页衣"
+          },
+          {
+            "p": "New words and text (一点儿， 苹果， 看見， 后， 分钟）"
+          },
+          {
+            "p": "Tone in three-syllable words"
+          },
+          {
+            "p": "Chinese hieroglyphs (single-component characters)"
+          },
+          {
+            "sub": "Lesson 2: Oral and written test"
+          }
+        ]
+      }
     }
   },
   {
@@ -1586,7 +3294,483 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/tD4j51LFgKRTnuWBA"
+      "register": "https://forms.gle/tD4j51LFgKRTnuWBA",
+      "page": {
+        "ka": [
+          {
+            "h": "როგორ ვაწარმოოთ საქმე ადამიანის უფლებათა ევროპულ სასამართლოში?"
+          },
+          {
+            "p": "კურსი დაეხმარება სტუდენტებს, იურისტებს და მომავალ ადვოკატებს, უფლებადამცველებს (ადამიანის უფლებათა იურისტებს) კვალიფიციურად აწარმოონ საქმე ადამიანის უფლებათა ევროპულ სასამართლოში."
+          },
+          {
+            "p": "**ლექტორი თამარ ავალიანი** – სამართლის დოქტორი, მას აქვს სხვადასხვა არასამთავრობო ორგანიზაციებში ადამიანის უფლებათა იურისტად მუშაობისა და საექსპერტო-საკონსულტაციო საქმიანობის 10 წელზე მეტი ხნის გამოცდილება. 2010 წლიდან იგი წარმატებით აწარმოებს საქმეებს როგორც ეროვნულ, ისე ადამიანის უფლებათა ევროპულ სასამართლოში. 2009 წლიდან იგი მუშაობს ადამიანის უფლებათა და სამართლის მკვლევარად სხვადასხვა არასამთავრობო და საერთაშორისო ორგანიზაციებში. თამარი ადამიანის უფლებებსა და მართლმსაჯულების საკითხებზე 30-მდე პუბლიკაციისა და კვლევის ავტორია."
+          },
+          {
+            "h": "სალექციო ფორმატი: online და offline (ჰიბრიდული)"
+          },
+          {
+            "ul": [
+              "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი.",
+              "IBSU სტუდენტებისთვის და კურსდამთავრებულთათვის მოქმედებს 20% ფასდაკლება."
+            ]
+          },
+          {
+            "h": "კურსის განრიგი"
+          },
+          {
+            "p": "დასაწყისი 15 აპრილი 2025"
+          },
+          {
+            "p": "სამშაბათი / ხუთშაბათი დღე"
+          },
+          {
+            "p": "19:00 – 21:00 საათი"
+          },
+          {
+            "p": "8 შეხვედრა, 5 კვირა"
+          },
+          {
+            "h": "თემა 1. ადამიანის უფლებათა და ძირითად თავისუფლებათა დაცვის ევროპული კონვენცია და მისი დამატებითი ოქმები"
+          },
+          {
+            "ul": [
+              "პირველ თემაში მიმოხილულ იქნება ადამიანის უფლებათა ევროპულ კონვენციაში და მის დამატებით ოქმებში გარანტირებული უფლებების კატალოგი:",
+              "სიცოცხლის უფლება (მე-2 მუხლი);",
+              "წამების აკრძალვა (მე-3 მუხლი);",
+              "მონობისა და იძულებითი შრომის აკრძალვა (მე-4 მუხლი);",
+              "თავისუფლებისა და უსაფრთხოების უფლება (მე-5 მუხლი);",
+              "საქმის სამართლიანი განხილვის უფლება (მე-6 მუხლი);",
+              "არავითარი სასჯელი კანონის გარეშე (მე-7 მუხლი);",
+              "პირადი და ოჯახური ცხოვრების დაცულობის უფლება (მე-8 მუხლი);",
+              "აზრის სინდისის და რელიგიის თავისუფლება (მე-9 მუხლი);",
+              "გამოხატვის თავისუფლება (მე-10 მუხლი);",
+              "შეკრების და გაერთიანების თავისუფლება (მე-11 მუხლი);",
+              "ქორწინების უფლება (მე-12 მუხლი);",
+              "სამართლებრივი დაცვის ქმედითი საშუალების უფლება (მე-13 მუხლი);",
+              "დისკრიმინაციის აკრძალვა (მე-14 მუხლი);",
+              "საკუთრების უფლება (პირველი დამატებითი ოქმი);",
+              "განათლების უფლება (პირველი დამატებითი ოქმი);",
+              "თავისუფალი არჩევნების უფლება (პირველი დამატებითი ოქმი);",
+              "ვალაუვალობის გამო თავისუფლების აღკვეთის აკრძალვა (მე-4 დამატებითი ოქმი);",
+              "მიმოსვლის თავისუფლება (მეოთხე დამატებითი ოქმი);",
+              "მოქალაქეთა გაძევების აკრძალვა (მეოთხე დამატებითი ოქმი);",
+              "უცხოელთა კოლექტიური გაძევების აკრძალვა (მეოთხე დამატებითი ოქმი);",
+              "სიკვდილით დასჯა ომიანობის დროს (მეექვსე დამატებითი ოქმი);",
+              "უცხოელთა გაძევებასთან დაკავშირებულიპროცედურული გარანტიები (მეშვიდე დამატებითი ოქმი);",
+              "სისხლის სამართლის საქმის გასაჩივრების უფლება (მეშვიდე დამატებითი ოქმი);",
+              "ხელმეორედ გასამართლების ან დასჯის აკრძალვა (მეშვიდე დამატებითი ოქმი);",
+              "დისკრიმინაციის საერთო აკრძალვა (მე-12 დამატებითი ოქმი);",
+              "სიკვდილით დასჯის ყველა ვითარებაში გაუქმება (მე-13 დამატებითი ოქმი);",
+              "მე-16 დამატებითი ოქმი;",
+              "აბსოლუტური და რელატიური ტიპის უფლებები;",
+              "უფლებების შეზღუდვის კონვენციისეული საფუძვლები;",
+              "ეროვნული სასამართლოების მიერ ევროპული სასამართლოსთვის საკონსულტაციო დასკვნის გაცემის მოთხოვნა (კონვენციის მე-16 დამატებითი ოქმი)"
+            ]
+          },
+          {
+            "h": "თემა 2. ადამიანის უფლებათა ევროპული სასამართლო"
+          },
+          {
+            "p": "მეორე თავში მიმოხილული იქნება ადამიანის უფლებთა ევროპული სასამართლოს სტრუქტურა და მათი კომპეტენცია:"
+          },
+          {
+            "ul": [
+              "ერთი მოსამართლის სისტემა;",
+              "კომიტეტები;",
+              "პალატები;",
+              "დიდი პალატა;",
+              "პლენუმი;",
+              "სამდივნო და მომხსენებლები;"
+            ]
+          },
+          {
+            "h": "თემა 3. ადამიანის უფლებათა ევროპული სასამართლოსთვის ინდივიდუალური საჩივრით მიმართვის სუბიექტები"
+          },
+          {
+            "ul": [
+              "ინდივიდუალური საჩივრით მიმართვის სუბიექტები (ფიზიკური პირი, ფიზიკურ პირთა ჯგუფი, არასამთავრობო ორგანიზაცია);",
+              "პირდაპირი მსხვერპლი;",
+              "ირიბი მსხვერპლი;",
+              "პოტენციური მსხვერპლი;"
+            ]
+          },
+          {
+            "h": "თემა 4. ინდივიდუალური საჩივრის მისაღებობის წინაპირობები"
+          },
+          {
+            "ul": [
+              "სამართლებრივი დაცვის შიდასახელმწიფოებრივი საშუალებების ამოწურვის მოთხოვნა;",
+              "სასამართლოში საჩივრით მიმართვის ექვსთვიანი ვადის დაცვის მოთხოვნა;",
+              "მცირე ვიდეო საჩივრის მისაღებობის კრიტერიუმებთან დაკავშირებით [https://www.youtube.com/watch?v=mcbDDhs5ZVA&list=TLJOTKYPB5lecNBocYG5HFefUzKqe-X4F6](https://www.youtube.com/watch?v=mcbDDhs5ZVA&list=TLJOTKYPB5lecNBocYG5HFefUzKqe-X4F6))"
+            ]
+          },
+          {
+            "h": "თემა 5. ინდივიდუალური საჩივრის განხილვის დამაბრკოლებელი გარემოებები"
+          },
+          {
+            "ul": [
+              "აშკარა უსაფუძვლობა;",
+              "საჩივრის ანონიმურობა;",
+              "საჩივრით მიმართვის უფლების ბოროტად გამოყენება;",
+              "არსებითად იგივე საკითხის შემცველი საჩივრები;",
+              "საჩივრის შეუთავსებლობა კონვენციის დებულებებთან;",
+              "მცირე ვიდეო საჩივრის მისაღებობის კრიტერიუმებთან დაკავშირებით [https://www.youtube.com/watch?v=–PSjIgLm1I&feature=youtu.be](https://www.youtube.com/watch?v=--PSjIgLm1I&feature=youtu.be)"
+            ]
+          },
+          {
+            "h": "თემა 6. საჩივრის განსახილველ საქმეთა ნუსხიდან ამორიცხვის საფუძვლები"
+          },
+          {
+            "ul": [
+              "მომჩივანის განზრახვის არარსებობა ბოლომდე მისდიოს საჩივარს;",
+              "დავა გადაწყდა;",
+              "სასამართლოს მიერ დადგენილი რაიმე სხვა მიზეზით საჩივრის შემდგომი შესწავლის გამართლების არარსებობა;"
+            ]
+          },
+          {
+            "h": "თემა 7. საქმის კომუნიცირების ეტაპი"
+          },
+          {
+            "ul": [
+              "საჩივრის და თანდართული მასალების გადაგზავნა მოპასუხე სახელმწიფოსთვის;",
+              "მოპასუხე სახელმწიფოს პოზიცია;",
+              "მომჩივნის მოსაზრებები მოპასუზე სახელმწიფოს პოზიციაზე;"
+            ]
+          },
+          {
+            "h": "თემა 8. დავის მეგობრული მოგვარების არსი და მნიშვნელობა (Friendly settlements)"
+          },
+          {
+            "p": "გაანალიზებულ იქნება:"
+          },
+          {
+            "ul": [
+              "მეგობრული მოგვარების პროცედურა;",
+              "მხარეთა პოზიციების მნიშვნელობა;",
+              "პროცედურის კონფიდენციალურობა;",
+              "ევროპული სასამართლოს როლი მეგობრული მოგვარების პროცესში;",
+              "მეგობრული მოგვარების შედეგები."
+            ]
+          },
+          {
+            "h": "თემა 9. ცალმხრივი აღიარება (Unilateral Declarations)"
+          },
+          {
+            "p": "განხილულ იქნება:"
+          },
+          {
+            "ul": [
+              "ცალმხრივი აღიარების პროცედურა;",
+              "ცალმხრივი აღიარების შედეგები;"
+            ]
+          },
+          {
+            "h": "თემა 10. დიდი პალატისთვის საქმის გადაცემა და დასაშვებობის წინაპირობები"
+          },
+          {
+            "p": "განხილულ იქნება:"
+          },
+          {
+            "ul": [
+              "დიდი პალატის კომპეტენცია;",
+              "დიდი პალატაში საქმის განხილვის დასაშვებობის წინაპირობები;",
+              "დიდი პალატის გადაწყვეტილების საბოლოობა;"
+            ]
+          },
+          {
+            "h": "თემა 11. სამართლიანი დაკმაყოფილება"
+          },
+          {
+            "ul": [
+              "ფულადი და არაქონებრივი (მორალური) ზიანი;",
+              "გადასახადების და ხარჯების ანაზღაურება;"
+            ]
+          },
+          {
+            "h": "თემა 12. დაცვის უფლება"
+          },
+          {
+            "ul": [
+              "მსხვერპლთა წარმომადგენლობის სახეები;",
+              "ადვოკატის ჩართულობა, მისი როლი და მნიშვნელობა;"
+            ]
+          },
+          {
+            "h": "თემა 13. დროებითი ღონისძიება (Interim Measures)"
+          },
+          {
+            "ul": [
+              "სასამართლოს რეგლამენტის 39-ე მუხლი;",
+              "მიმართვის სუბიექტები;",
+              "დროებითი ღონისძიების გამოყენების პირობები",
+              "გამოუსწორებელი ზიანის აშკარად სერიოზული საფრთხე;",
+              "ზიანის გარდაუვალობა;",
+              "საქმის არგუმენტების (თავდაპირველი შეფასებით) დამტკიცებადობა;"
+            ]
+          },
+          {
+            "h": "თემა 14. ევროპული სასამართლოს გადაწყვეტილების სავალდებულო ძალა და მისი აღსრულება"
+          },
+          {
+            "ul": [
+              "ევროპის საბჭოს მინისტრთა კომიტეტი – აღსრულაბზე ზედამხედველი ორგანო;",
+              "მოპასუხე სახელმწიფოს ვალდებულება ზოგადი ზომების გატარებასთან დაკავშირებით;",
+              "მოპასუხე სახელმწიფოს ვალდებულება ინდივიდუალური ზომების გატარებასთან დაკავშირებით;"
+            ]
+          },
+          {
+            "h": "თემა 15. სახელმწიფოთაშორისი საქმეების განხილვა ადამიანის უფლებათა ევროპულ სასამართლოში"
+          },
+          {
+            "ul": [
+              "სახელმწიფოთაშორისი საქმეების განხილვის წესი და პროცედურა"
+            ]
+          },
+          {
+            "h": "თემა 16. საჩივრის შევსების პრაქტიკული წესები"
+          },
+          {
+            "ul": [
+              "პრაქტიკული სამუშაო საჩივრის ფორმის შევსებასთან დაკავშირებით (მუშაობა მოქმედ საჩივრის ფორმაზე);",
+              "მცირე ვიდეორჩევები საჩივრის შევსებასთან დაკავშირებით [https://www.youtube.com/watch?v=mA_iGhvxYFM&feature=youtu.be](https://www.youtube.com/watch?v=mA_iGhvxYFM&feature=youtu.be)"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "h": "How to conduct a case in the European Court of Human Rights?"
+          },
+          {
+            "p": "The course will help students, lawyers and future lawyers, human rights defenders (human rights lawyers) to conduct a case in the European Court of Human Rights in a qualified manner."
+          },
+          {
+            "p": "**Lecturer Tamar Avaliani** – Doctor of Law, she has more than 10 years of experience in working as a human rights lawyer and expert-consulting activities in various non-governmental organizations. Since 2010, she has been successfully conducting cases in both the national and European Court of Human Rights. Since 2009, she has been working as a human rights and law researcher in various non-governmental and international organizations. Tamar is the author of about 30 publications and research on human rights and justice issues."
+          },
+          {
+            "h": "Lecture format: online and offline (hybrid)"
+          },
+          {
+            "ul": [
+              "After completing the course, you will be awarded a bilingual certificate of the International Black Sea University.",
+              "IBSU students and alumni receive a 20% discount."
+            ]
+          },
+          {
+            "h": "Course Schedule"
+          },
+          {
+            "p": "Starts April 15, 2025"
+          },
+          {
+            "p": "Tuesday / Thursday"
+          },
+          {
+            "p": "19:00 – 21:00"
+          },
+          {
+            "p": "8 sessions, 5 weeks"
+          },
+          {
+            "h": "Topic 1. European Convention for the Protection of Human Rights and Fundamental Freedoms and its Additional Protocols"
+          },
+          {
+            "ul": [
+              "The first topic will review the catalog of rights guaranteed in the European Convention on Human Rights and its Additional Protocols:",
+              "Right to life (Article 2);",
+              "Prohibition of torture (Article 3);",
+              "Prohibition of slavery and forced labor (Article 4);",
+              "Right to liberty and security (Article 5);",
+              "Right to a fair trial (Article 6);",
+              "No punishment without law (Article 7);",
+              "Right to respect for private and family life (Article 8);",
+              "Freedom of thought, conscience and religion (Article 9);",
+              "Freedom of expression (Article 10);",
+              "Freedom of assembly and association (Article 11);",
+              "Right to marriage (Article 12);",
+              "Right to an effective remedy (Article 13);",
+              "Prohibition of discrimination (Article 14);",
+              "Right to property (First Additional Protocol);",
+              "Right to education (First Additional Protocol);",
+              "Right to free elections (First Additional Protocol);",
+              "Prohibition of deprivation of liberty for reasons of insolvency (Fourth Additional Protocol);",
+              "Freedom of movement (Fourth Additional Protocol);",
+              "Prohibition of expulsion of citizens (Fourth Additional Protocol);",
+              "Prohibition of collective expulsion of aliens (Fourth Additional Protocol);",
+              "Death penalty in time of war (Sixth Additional Protocol);",
+              "Procedural guarantees relating to the expulsion of aliens (Seventh Additional Protocol);",
+              "Right to appeal in criminal proceedings (Seventh Additional Protocol);",
+              "Prohibition of repeated trial or punishment (Seventh Additional Protocol);",
+              "General prohibition of discrimination (12th Additional Protocol);",
+              "Abolition of the death penalty in all circumstances (Protocol No. 13);",
+              "Protocol No. 16;",
+              "Absolute and relative rights;",
+              "Convention grounds for restrictions on rights;",
+              "Requests by national courts to the European Court of Justice for advisory opinions (Protocol No. 16 to the Convention)"
+            ]
+          },
+          {
+            "h": "Topic 2. The European Court of Human Rights"
+          },
+          {
+            "ul": [
+              "The second chapter will review the structure of the European Court of Human Rights and their competence:",
+              "Single-judge system;",
+              "Committees;",
+              "Chambers;",
+              "Grand Chamber;",
+              "Plenary;",
+              "Secretariat and Rapporteurs;"
+            ]
+          },
+          {
+            "h": "Topic 3. Subjects of individual applications to the European Court of Human Rights"
+          },
+          {
+            "ul": [
+              "Subjects of individual applications (individual, group of individuals, non-governmental organization);",
+              "Direct victims;",
+              "Indirect victims;",
+              "Potential victims;"
+            ]
+          },
+          {
+            "h": "Topic 4. Prerequisites for the admissibility of an individual application"
+          },
+          {
+            "ul": [
+              "Requirement of exhaustion of domestic remedies;",
+              "Requirement of compliance with the six-month time limit for applying to a court;",
+              "Small video on the admissibility criteria for a complaint[ https://www.youtube.com/watch?v=mcbDDhs5ZVA&list=TLJOTKYPB5lecNBocYG5HFefUzKqe-X4F6)](https://www.youtube.com/watch?v=mcbDDhs5ZVA&list=TLJOTKYPB5lecNBocYG5HFefUzKqe-X4F6))"
+            ]
+          },
+          {
+            "h": "Topic 5. Circumstances impeding the consideration of an individual complaint"
+          },
+          {
+            "ul": [
+              "Manifest unfoundedness;",
+              "Anonymity of the complaint;",
+              "Abuse of the right to file a complaint;",
+              "Complaints containing essentially the same issue;",
+              "Incompatibility of the complaint with the provisions of the Convention;",
+              "Small video on the admissibility criteria for a complaint https://www.youtube.com/watch?v=–PSjIgLm1I&feature=youtu.be"
+            ]
+          },
+          {
+            "h": "Topic 6. Grounds for striking a complaint out of the list of cases"
+          },
+          {
+            "ul": [
+              "Lack of intention of the complainant to pursue the complaint to its conclusion;",
+              "Dispute resolved;",
+              "The absence of any other grounds established by the Court justifying further examination of the application;"
+            ]
+          },
+          {
+            "h": "Topic 7. Communication of the case stage"
+          },
+          {
+            "ul": [
+              "Transmission of the application and the attached materials to the respondent State;",
+              "The position of the respondent State;",
+              "The applicant’s views on the position of the respondent State;"
+            ]
+          },
+          {
+            "h": "Topic 8. The essence and importance of friendly settlements"
+          },
+          {
+            "ul": [
+              "The following will be analyzed:",
+              "The friendly settlement procedure;",
+              "The importance of the parties’ positions;",
+              "The confidentiality of the procedure;",
+              "The role of the European Court in the friendly settlement process;",
+              "The results of friendly settlements."
+            ]
+          },
+          {
+            "h": "Topic 9. Unilateral declarations"
+          },
+          {
+            "ul": [
+              "The following will be discussed:",
+              "The procedure for unilateral recognition;",
+              "The results of unilateral recognition;"
+            ]
+          },
+          {
+            "h": "Topic 10. Referral to the Grand Chamber and the prerequisites for admissibility"
+          },
+          {
+            "ul": [
+              "The following will be discussed:",
+              "The competence of the Grand Chamber;",
+              "The prerequisites for admissibility of a case in the Grand Chamber;",
+              "The finality of the Grand Chamber’s decision;"
+            ]
+          },
+          {
+            "h": "Topic 11. Just satisfaction"
+          },
+          {
+            "ul": [
+              "Monetary and non-pecuniary (moral) damage;",
+              "Compensation of taxes and expenses;"
+            ]
+          },
+          {
+            "h": "Topic 12. Right to a defence"
+          },
+          {
+            "ul": [
+              "Types of representation of victims;",
+              "Involvement of a lawyer, his role and importance;"
+            ]
+          },
+          {
+            "h": "Topic 13. Interim measures"
+          },
+          {
+            "ul": [
+              "Rule 39 of the Rules of Court;",
+              "Subjects of the application;",
+              "Conditions for the application of an interim measure",
+              "Clearly serious threat of irreparable harm;",
+              "Inevitability of the harm;",
+              "Probability of the arguments in the case (as assessed initially);"
+            ]
+          },
+          {
+            "h": "Topic 14. Binding force of the judgment of the European Court and its enforcement"
+          },
+          {
+            "ul": [
+              "The Committee of Ministers of the Council of Europe – the body supervising the enforcement;",
+              "The obligation of the respondent state to take general measures;",
+              "The obligation of the respondent state to take individual measures;"
+            ]
+          },
+          {
+            "h": "Topic 15. Consideration of interstate cases in the European Court of Human Rights"
+          },
+          {
+            "ul": [
+              "Rules and procedure for considering interstate cases"
+            ]
+          },
+          {
+            "h": "Topic 16. Practical rules for filling out a complaint"
+          },
+          {
+            "ul": [
+              "Practical work on filling out the complaint form (work on the current complaint form);",
+              "Short video tips on filling out a complaint [https://www.youtube.com/watch?v=mA_iGhvxYFM&feature=youtu.be](https://www.youtube.com/watch?v=mA_iGhvxYFM&feature=youtu.be)"
+            ]
+          }
+        ]
+      }
     }
   },
   {
@@ -1781,7 +3965,403 @@
           "ka": "კურსის დასრულების შემდეგ გადმოგეცემათ შავი ზღვის საერთაშორისო უნივერსიტეტის ორენოვანი სერტიფიკატი."
         }
       ],
-      "register": "https://forms.gle/NcW2jbifCxudX4N2A"
+      "register": "https://forms.gle/NcW2jbifCxudX4N2A",
+      "page": {
+        "ka": [
+          {
+            "p": "Within the course, the students will be able to achieve a certain level of the Georgian language proficiency. You will be able to read and write in Georgian, construct simple sentences, self presentation, communicate freely in basic-level dialogues on various topics; use basic vocabulary instantly."
+          },
+          {
+            "p": "The Georgian language training-course will be led by Ph.D. student of Kartvelian linguistics, linguist, researcher Ms. Pikria Chanturia. As an author of numerous scholarly reports, she has been teaching Georgian language courses at various universities since 2022 and has been working on various issues of the Georgian linguistics for more than 12 years."
+          },
+          {
+            "ul": [
+              "Bilingual certificate of the International Black Sea University will be issued after completing the course",
+              "20% discount for students and graduates of the International Black Sea University."
+            ]
+          },
+          {
+            "h": "Course schedule"
+          },
+          {
+            "p": "Starting date: April 1, 2025"
+          },
+          {
+            "p": "2 meetings per week (Mondays and Tuesdays)"
+          },
+          {
+            "p": "Duration: 2 academic hours"
+          },
+          {
+            "p": "Total number of meetings: 14 meetings, 7 weeks"
+          },
+          {
+            "p": "The format of the course is hybrid"
+          },
+          {
+            "h": "Course Description"
+          },
+          {
+            "h": "Week 1"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "General information about the Georgian language and script."
+          },
+          {
+            "p": "Introduction to the Georgian alphabet."
+          },
+          {
+            "p": "Working on writing and pronunciation of the several consonants (specific Georgian consonants among them)."
+          },
+          {
+            "p": "Learning basic vocabulary through group work activities."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Processing specific consonants and vowels characteristic of the Georgian language."
+          },
+          {
+            "p": "Performing complex tasks focused on writing and speaking."
+          },
+          {
+            "p": "Introduction to several lexical unites necessary for simple dialogue."
+          },
+          {
+            "h": "Week 2"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Full discussion of the Georgian alphabet with the participation of the course listeners."
+          },
+          {
+            "p": "Activities related to listening and perceiving Georgian vocabulary."
+          },
+          {
+            "p": "Composing a dialogue."
+          },
+          {
+            "p": "“Fun games” necessary for learning the language."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Work on reading and writing."
+          },
+          {
+            "p": "Oral speech-pronunciation − game “Imitation”."
+          },
+          {
+            "p": "Learning a verb conjugation on a single verb example."
+          },
+          {
+            "h": "Week 3"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Working on a composing of e a simple clause."
+          },
+          {
+            "p": "Using Georgian cuisine as a tool for working on Georgian language vocabulary."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Discussion of essential grammatical units."
+          },
+          {
+            "p": "Work on dialogues."
+          },
+          {
+            "h": "Week 4"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Using artificial intelligence to customize and define a “self-calculator” for language learners."
+          },
+          {
+            "p": "Work on reading and writing skills."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Working on self-presentation."
+          },
+          {
+            "p": "Interactive games, resource: “Georgian Folklore”."
+          },
+          {
+            "h": "Week 5"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Learning the grammatical tense category."
+          },
+          {
+            "p": "Working on speech, activity “SPEAK Out”"
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Developing the skills of the listening fixation in a correct way"
+          },
+          {
+            "p": "Fast writing, using the Timer method."
+          },
+          {
+            "h": "Week 6"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Working on simple clauses, resource: “Fun syntax”"
+          },
+          {
+            "p": "“Errors” and “standard speech” characteristic to the oral speech."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Enriching the lexical stock − “Role playing”."
+          },
+          {
+            "p": "Using cases of different topics"
+          },
+          {
+            "h": "Week 7"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Performing the necessary activity corresponding to the artificial intelligence program “Language proficiency & progress tracking”."
+          },
+          {
+            "p": "Working on vocabulary – playing with words, “This is interesting”."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Student presentations corresponding to the Syllabi topics. Summarizing to course."
+          }
+        ],
+        "en": [
+          {
+            "p": "Within the course, the students will be able to achieve a certain level of the Georgian language proficiency. You will be able to read and write in Georgian, construct simple sentences, self presentation, communicate freely in basic-level dialogues on various topics; use basic vocabulary instantly."
+          },
+          {
+            "p": "The Georgian language training-course will be led by Ph.D. student of Kartvelian linguistics, linguist, researcher Ms. Pikria Chanturia. As an author of numerous scholarly reports, she has been teaching Georgian language courses at various universities since 2022 and has been working on various issues of the Georgian linguistics for more than 12 years."
+          },
+          {
+            "ul": [
+              "Bilingual certificate of the International Black Sea University will be issued after completing the course",
+              "20% discount for students and graduates of the International Black Sea University."
+            ]
+          },
+          {
+            "h": "Course schedule"
+          },
+          {
+            "p": "Starting date: April 1, 2025"
+          },
+          {
+            "p": "2 meetings per week (Mondays and Tuesdays)"
+          },
+          {
+            "p": "Duration: 2 academic hours"
+          },
+          {
+            "p": "Total number of meetings: 14 meetings, 7 weeks"
+          },
+          {
+            "p": "The format of the course is hybrid"
+          },
+          {
+            "h": "Course Description"
+          },
+          {
+            "h": "Week 1"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "General information about the Georgian language and script."
+          },
+          {
+            "p": "Introduction to the Georgian alphabet."
+          },
+          {
+            "p": "Working on writing and pronunciation of the several consonants (specific Georgian consonants among them)."
+          },
+          {
+            "p": "Learning basic vocabulary through group work activities."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Processing specific consonants and vowels characteristic of the Georgian language."
+          },
+          {
+            "p": "Performing complex tasks focused on writing and speaking."
+          },
+          {
+            "p": "Introduction to several lexical unites necessary for simple dialogue."
+          },
+          {
+            "h": "Week 2"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Full discussion of the Georgian alphabet with the participation of the course listeners."
+          },
+          {
+            "p": "Activities related to listening and perceiving Georgian vocabulary."
+          },
+          {
+            "p": "Composing a dialogue."
+          },
+          {
+            "p": "“Fun games” necessary for learning the language."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Work on reading and writing."
+          },
+          {
+            "p": "Oral speech-pronunciation − game “Imitation”."
+          },
+          {
+            "p": "Learning a verb conjugation on a single verb example."
+          },
+          {
+            "h": "Week 3"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Working on a composing of e a simple clause."
+          },
+          {
+            "p": "Using Georgian cuisine as a tool for working on Georgian language vocabulary."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Discussion of essential grammatical units."
+          },
+          {
+            "p": "Work on dialogues."
+          },
+          {
+            "h": "Week 4"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Using artificial intelligence to customize and define a “self-calculator” for language learners."
+          },
+          {
+            "p": "Work on reading and writing skills."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Working on self-presentation."
+          },
+          {
+            "p": "Interactive games, resource: “Georgian Folklore”."
+          },
+          {
+            "h": "Week 5"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Learning the grammatical tense category."
+          },
+          {
+            "p": "Working on speech, activity “SPEAK Out”"
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Developing the skills of the listening fixation in a correct way"
+          },
+          {
+            "p": "Fast writing, using the Timer method."
+          },
+          {
+            "h": "Week 6"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Working on simple clauses, resource: “Fun syntax”"
+          },
+          {
+            "p": "“Errors” and “standard speech” characteristic to the oral speech."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Enriching the lexical stock − “Role playing”."
+          },
+          {
+            "p": "Using cases of different topics"
+          },
+          {
+            "h": "Week 7"
+          },
+          {
+            "sub": "Lecture 1"
+          },
+          {
+            "p": "Performing the necessary activity corresponding to the artificial intelligence program “Language proficiency & progress tracking”."
+          },
+          {
+            "p": "Working on vocabulary – playing with words, “This is interesting”."
+          },
+          {
+            "sub": "Lecture 2"
+          },
+          {
+            "p": "Student presentations corresponding to the Syllabi topics. Summarizing to course."
+          }
+        ]
+      }
     }
   }
 ]

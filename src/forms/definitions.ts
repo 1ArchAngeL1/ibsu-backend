@@ -17,6 +17,9 @@
  *     its columns are a student number and a name. It is headed for what it
  *     asks for.
  *
+ * The IBSU Academy's "send us a message" form joined them on 7.12 (client),
+ * from ibsu.edu.ge/ibsu-academy/contact, with that form's five fields.
+ *
  * Kept in code rather than in the admin: a form's fields are what its
  * submissions are read against, and an editor renaming one would orphan
  * every answer already given to it.
@@ -303,5 +306,26 @@ export const FORMS: FormDef[] = [
     },
   },
 ];
+
+FORMS.push({
+  id: "academy",
+  title: { ka: "გამოგვიგზავნეთ შეტყობინება", en: "Send us a message" },
+  intro: {
+    ka: "კითხვა ტრენინგის შესახებ? მოგვწერეთ და IBSU აკადემია დაგიკავშირდებათ.",
+    en: "A question about a training? Write to us and IBSU Academy will get back to you.",
+  },
+  fields: [
+    { name: "firstName", label: { ka: "სახელი", en: "First name" }, kind: "text", required: req },
+    { name: "lastName", label: { ka: "გვარი", en: "Last name" }, kind: "text", required: req },
+    { name: "email", label: { ka: "ელ-ფოსტა", en: "Email" }, kind: "email", required: req },
+    { name: "subject", label: { ka: "თემა", en: "Subject" }, kind: "text", required: req },
+    { name: "message", label: { ka: "შეტყობინება", en: "Message" }, kind: "textarea", required: req },
+  ],
+  submit: { ka: "გაგზავნა", en: "Send" },
+  thanks: {
+    ka: "შეტყობინება მიღებულია. IBSU აკადემია მალე დაგიკავშირდებათ.",
+    en: "Your message has been received. IBSU Academy will be in touch soon.",
+  },
+});
 
 export const FORM_IDS = FORMS.map((f) => f.id);

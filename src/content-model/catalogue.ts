@@ -46,6 +46,52 @@ interface CollectionPatch {
 }
 
 const PATCHES: Record<string, CollectionPatch> = {
+  /**
+   * A course's whole page, as ibsu.edu.ge/ibsu-academy published it (7.12,
+   * client: "all the content should be copied"). The fields above it were a
+   * digest of each page — two-line trainer notes, a topic list in place of
+   * a week-by-week plan — and the client wanted the pages themselves. Block
+   * by block, in each language: a section heading, a sub-heading (a lecture
+   * within a week), a paragraph or a list. Where a course has it, the site
+   * draws this; the digest stays for the course cards and the page's
+   * description.
+   */
+  trainings: {
+    add: {
+      "": [
+        {
+          name: "page",
+          label: "Course page",
+          kind: "object",
+          help: "The course page block by block, as the old site published it. When it is filled in, the course page shows this instead of the facts, trainers and topics above.",
+          fields: [
+            {
+        name: "ka",
+        label: "Georgian",
+        kind: "array",
+        fields: [
+          { name: "h", label: "Section heading", kind: "text", nullable: true },
+          { name: "sub", label: "Sub-heading (a lecture, a lesson)", kind: "text", nullable: true },
+          { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+          { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+        ],
+      },
+            {
+        name: "en",
+        label: "English",
+        kind: "array",
+        fields: [
+          { name: "h", label: "Section heading", kind: "text", nullable: true },
+          { name: "sub", label: "Sub-heading (a lecture, a lesson)", kind: "text", nullable: true },
+          { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+          { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+        ],
+      },
+          ],
+        },
+      ],
+    },
+  },
   mediaStories: {
     description:
       "The newsroom's 310 stories. The title and excerpt sit under English and Georgian because that is how the prototype stored them — one group per language rather than one field per sentence.",
