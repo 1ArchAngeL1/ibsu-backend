@@ -443,5 +443,17 @@
       ],
       "acc": "05.12.2029"
     }
+  },
+  {
+    "key": "33",
+    "order": 33,
+    "data": {
+      "lvl": "master",
+      "name": "International Relations",
+      "school": "Education & Humanities",
+      "langs": [
+        "en"
+      ]
+    }
   }
 ]

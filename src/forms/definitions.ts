@@ -200,14 +200,6 @@ export const FORMS: FormDef[] = [
           { name: "name", label: { ka: "სახელი გვარი", en: "Full name" }, kind: "text", required: req },
         ],
       },
-      {
-        kind: "group",
-        name: "advisor",
-        label: { ka: "მრჩეველი", en: "Advisor" },
-        fields: [{ name: "name", label: { ka: "სახელი გვარი", en: "Full name" }, kind: "text", required: req }],
-      },
-      { name: "chair", label: { ka: "სტუდენტური კლუბის თავმჯდომარე", en: "Chair of the student club" }, kind: "text", required: req },
-      { name: "chairId", label: { ka: "სტუდენტური კლუბის თავმჯდომარის ID", en: "Chair's ID number" }, kind: "text", required: req },
     ],
     submit: { ka: "გაგზავნა", en: "Send" },
     thanks: {

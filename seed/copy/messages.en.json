@@ -71,15 +71,15 @@
     "all": "All programs",
     "bachelor": {
       "name": "Bachelor’s",
-      "meta": "Seventeen programs across five schools"
+      "meta": "Twenty-seven programs across five schools"
     },
     "master": {
       "name": "Master’s",
-      "meta": "Ten programs, most taught in English"
+      "meta": "Twelve programs, mainly taught in English"
     },
     "doctorate": {
       "name": "Doctorate",
-      "meta": "Four PhD programs"
+      "meta": "Four PhD programs, taught only in English"
     },
     "medical": {
       "name": "Medical Doctor",
@@ -1727,7 +1727,7 @@
     "studyBachelor": {
       "crumb": "Bachelor's",
       "title": "Bachelor's programs",
-      "lede": "Seventeen first-cycle programmes across all five schools — taught in Georgian, English, or both.",
+      "lede": "Twenty-seven first-cycle programmes across all five schools — taught in Georgian, English, or both.",
       "admission": {
         "heading": "Admission to the bachelor's program",
         "body": [
@@ -1758,7 +1758,7 @@
     "studyMaster": {
       "crumb": "Master's",
       "title": "Master's programs",
-      "lede": "Ten second-cycle programmes across the schools — most taught in English, several in Georgian.",
+      "lede": "Twelve second-cycle programmes across the schools — mainly taught in English, several in Georgian.",
       "admission": {
         "heading": "Admission to the master's program",
         "body": [
@@ -1789,7 +1789,7 @@
     "studyDoctorate": {
       "crumb": "Doctorate",
       "title": "Doctorate — PhD programs",
-      "lede": "Four doctoral programmes: business administration, computer science, American studies and education science.",
+      "lede": "Four doctoral programmes, taught only in English: business administration, computer science, American studies and education science.",
       "admission": {
         "heading": "Admission to the doctoral program",
         "body": [
@@ -1994,11 +1994,11 @@
       "listing": {
         "bachelor": {
           "heading": "Bachelor’s programs",
-          "body": "Seventeen first-cycle programs across all five schools — taught in Georgian, English, or both."
+          "body": "Twenty-seven first-cycle programs across all five schools — taught in Georgian, English, or both."
         },
         "master": {
           "heading": "Master’s programs",
-          "body": "Ten second-cycle programs across the schools — most taught in English, several in Georgian."
+          "body": "Twelve second-cycle programs across the schools — mainly taught in English, several in Georgian."
         }
       }
     },

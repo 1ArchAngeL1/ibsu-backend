@@ -92,6 +92,93 @@ const PATCHES: Record<string, CollectionPatch> = {
       ],
     },
   },
+  /**
+   * Each programme's page as ibsu.edu.ge published it (8.12, client: "copy
+   * the contents for every programme page"). The old site had one page per
+   * teaching language — Management (Georgian-taught), Management
+   * (English-taught) — each with its own fees, exam subjects, programme
+   * head and PDF, so a programme carries one variant per language it is
+   * taught in, and the page shows them as tabs. Each variant is that old
+   * page block by block, in both of the site's languages.
+   *
+   * The fields above it were the prototype's one sample (Management) and
+   * no programme needs them now, so none of them is required.
+   */
+  programmeDetails: {
+    description:
+      "Each programme's own page, copied from ibsu.edu.ge: one variant per teaching language (Georgian-taught, English-taught), each with its sections, fees, contact and programme PDF in both languages. The page shows a tab per variant.",
+    fields: {
+      image: { required: false },
+      objective: { required: false },
+      study: { required: false },
+      careers: { required: false },
+      admission: { required: false },
+      qualification: { required: false },
+      qualificationShort: { required: false },
+    },
+    add: {
+      "": [
+        {
+          name: "variants",
+          label: "Language versions",
+          kind: "array",
+          help: "One per teaching language, in the order the tabs show them.",
+          fields: [
+            {
+              name: "lang",
+              label: "Taught in",
+              kind: "select",
+              options: [
+                { value: "ka", label: "Georgian" },
+                { value: "en", label: "English" },
+              ],
+            },
+            { name: "source", label: "Old-site page", kind: "text", nullable: true, help: "Where this version was copied from." },
+            {
+              name: "pdf",
+              label: "Programme PDF",
+              kind: "object",
+              nullable: true,
+              fields: [
+                { name: "ka", label: "Georgian", kind: "text", nullable: true },
+                { name: "en", label: "English", kind: "text", nullable: true },
+              ],
+            },
+            {
+              name: "page",
+              label: "Page",
+              kind: "object",
+              fields: [
+                {
+                  name: "ka",
+                  label: "Georgian",
+                  kind: "array",
+                  fields: [
+                    { name: "h", label: "Section heading", kind: "text", nullable: true },
+                    { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
+                    { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+                    { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+                  ],
+                },
+                {
+                  name: "en",
+                  label: "English",
+                  kind: "array",
+                  fields: [
+                    { name: "h", label: "Section heading", kind: "text", nullable: true },
+                    { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
+                    { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+                    { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    order: ["programmeKey", "variants"],
+  },
   mediaStories: {
     description:
       "The newsroom's 310 stories. The title and excerpt sit under English and Georgian because that is how the prototype stored them — one group per language rather than one field per sentence.",
