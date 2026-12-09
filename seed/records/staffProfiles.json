@@ -85,25 +85,25 @@
           "c": "Strategic Management",
           "cka": "სტრატეგიული მენეჯმენტი",
           "lvl": "Bachelor’s · core",
-          "lvlka": "ბაკალავრიატი · ძირითადი"
+          "lvlka": "საბაკალავრო · ძირითადი"
         },
         {
           "c": "Corporate Strategy",
           "cka": "კორპორაციული სტრატეგია",
           "lvl": "Master’s",
-          "lvlka": "მაგისტრატურა"
+          "lvlka": "სამაგისტრო"
         },
         {
           "c": "Organisational Theory",
           "cka": "ორგანიზაციული თეორია",
           "lvl": "Bachelor’s",
-          "lvlka": "ბაკალავრიატი"
+          "lvlka": "საბაკალავრო"
         },
         {
           "c": "Doctoral Seminar in Management Research",
           "cka": "სადოქტორო სემინარი მენეჯმენტის კვლევაში",
           "lvl": "Doctoral",
-          "lvlka": "დოქტორანტურა"
+          "lvlka": "სადოქტორო"
         }
       ],
       "pubs": [
@@ -227,25 +227,25 @@
           "c": "Financial Accounting",
           "cka": "ფინანსური აღრიცხვა",
           "lvl": "Bachelor’s · core",
-          "lvlka": "ბაკალავრიატი · ძირითადი"
+          "lvlka": "საბაკალავრო · ძირითადი"
         },
         {
           "c": "Financial Reporting & IFRS",
           "cka": "ფინანსური ანგარიშგება და IFRS",
           "lvl": "Master’s",
-          "lvlka": "მაგისტრატურა"
+          "lvlka": "სამაგისტრო"
         },
         {
           "c": "Auditing",
           "cka": "აუდიტი",
           "lvl": "Bachelor’s",
-          "lvlka": "ბაკალავრიატი"
+          "lvlka": "საბაკალავრო"
         },
         {
           "c": "Management Accounting",
           "cka": "მმართველობითი აღრიცხვა",
           "lvl": "Bachelor’s",
-          "lvlka": "ბაკალავრიატი"
+          "lvlka": "საბაკალავრო"
         }
       ],
       "pubs": [
@@ -368,25 +368,25 @@
           "c": "Introduction to Machine Learning",
           "cka": "მანქანური სწავლების შესავალი",
           "lvl": "Bachelor’s · core",
-          "lvlka": "ბაკალავრიატი · ძირითადი"
+          "lvlka": "საბაკალავრო · ძირითადი"
         },
         {
           "c": "Deep Learning",
           "cka": "ღრმა სწავლება",
           "lvl": "Master’s",
-          "lvlka": "მაგისტრატურა"
+          "lvlka": "სამაგისტრო"
         },
         {
           "c": "Natural Language Processing",
           "cka": "ბუნებრივი ენის დამუშავება",
           "lvl": "Master’s",
-          "lvlka": "მაგისტრატურა"
+          "lvlka": "სამაგისტრო"
         },
         {
           "c": "Applied AI Project Studio",
           "cka": "გამოყენებითი AI პროექტ-სტუდია",
           "lvl": "Bachelor’s",
-          "lvlka": "ბაკალავრიატი"
+          "lvlka": "საბაკალავრო"
         }
       ],
       "pubs": [
