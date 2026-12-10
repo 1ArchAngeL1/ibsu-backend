@@ -201,6 +201,12 @@ const PATCHES: Record<string, CollectionPatch> = {
    * now, because the portal has neither and a made-up number is worse than
    * none; the card leaves out what is empty. `icon` and `accent` still dress
    * the card — the icon shows only where a club has no logo.
+   *
+   * 10.12, client: the clubs office's register (IBSU_Clubs_Management
+   * spreadsheet) added four clubs and, for every club, its president's
+   * phone and its action plan (სამოქმედო გეგმა), opened from the club's
+   * card like the charter. The description is optional since: the four
+   * new clubs came with none, and an empty one beats an invented one.
    */
   clubs: {
     label: "Clubs",
@@ -214,8 +220,10 @@ const PATCHES: Record<string, CollectionPatch> = {
       "logo",
       "president",
       "email",
+      "phone",
       "registrationUrl",
       "charterUrl",
+      "actionPlanUrl",
       "meets",
       "members",
       "icon",
@@ -230,7 +238,11 @@ const PATCHES: Record<string, CollectionPatch> = {
       category: {
         help: "The label over the name — Sports, Educational, Entertainment, Art. The page counts how many different ones there are.",
       },
-      body: { label: "Description" },
+      body: {
+        label: "Description",
+        required: false,
+        help: "A few sentences about what the club does. Optional: left empty, the card shows the name alone.",
+      },
       meets: {
         required: false,
         help: "When the club meets, e.g. Tue & Thu, 18:00. Optional: left empty, the card does not mention it.",
@@ -284,6 +296,12 @@ const PATCHES: Record<string, CollectionPatch> = {
           help: "Where to write to the club — usually its president's university address.",
         },
         {
+          name: "phone",
+          label: "Phone",
+          kind: "tel",
+          help: "The club's contact number, usually its president's, e.g. +995 557 169 538. Shown under the email when the club is opened.",
+        },
+        {
           name: "registrationUrl",
           label: "Registration form",
           kind: "url",
@@ -294,6 +312,12 @@ const PATCHES: Record<string, CollectionPatch> = {
           label: "Charter",
           kind: "url",
           help: "The club's charter (დებულება), wherever it is published.",
+        },
+        {
+          name: "actionPlanUrl",
+          label: "Action plan",
+          kind: "url",
+          help: "The club's action plan (სამოქმედო გეგმა), wherever it is published. Opened from the club's card beside the charter.",
         },
         {
           name: "sourceUrl",
