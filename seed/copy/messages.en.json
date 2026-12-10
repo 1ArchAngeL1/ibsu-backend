@@ -1104,7 +1104,8 @@
         "memberships": "Memberships",
         "faculty": "Faculty",
         "news": "News",
-        "journal": "Student journal"
+        "journal": "Student journal",
+        "media": "Media Center"
       },
       "find": "The school's aim",
       "graduatesGo": "Where graduates go",
@@ -1155,7 +1156,8 @@
               "CEO Talks — leaders from Georgian and regional firms",
               "Bloomberg-equipped finance lab",
               "Startup incubator with the TEC center",
-              "Internships with banks, Big-Four firms & hotels"
+              "Internships with banks, Big-Four firms & hotels",
+              "The opportunity for students and academic staff to gain international experience and professional development through exchange programs"
             ]
           },
           "careers": {
@@ -1310,7 +1312,9 @@
               "Psychology research lab",
               "School-placement practicum for teachers",
               "Languages, debate & theatre clubs"
-            ]
+            ],
+            "journal": "The school runs its own <link>student academic journal</link> — a peer-reviewed outlet where undergraduates and graduates publish their first research in the humanities and social sciences, and earn a byline before they graduate.",
+            "journalTitle": "Vitascope & Dreamscape"
           },
           "careers": {
             "body": "Graduates teach, report, advise and represent — in schools, newsrooms, ministries, embassies and international organisations.",
@@ -1372,6 +1376,14 @@
             "faculty": "Academic staff",
             "news": "News from the school",
             "journal": "Student journal"
+          },
+          "media": {
+            "badge": "",
+            "body": "",
+            "card": "",
+            "go": "",
+            "kicker": "",
+            "title": ""
           }
         },
         "computing": {
@@ -1551,7 +1563,9 @@
         "research": "Research interests",
         "teaching": "Teaching",
         "publications": "Selected publications",
-        "extra": "Additional information"
+        "extra": "Additional information",
+        "catalogue": "Lecture course catalog",
+        "current": "Current lecture courses"
       },
       "tags": {
         "research": "Focus",
@@ -3327,12 +3341,14 @@
       },
       "meta": {
         "time": "Time",
-        "place": "Place"
+        "place": "Place",
+        "date": "Date"
       },
       "cta": {
         "heading": "Plan the whole semester",
         "label": "Academic calendar"
-      }
+      },
+      "past": "Past events"
     },
     "research": {
       "crumb": "Research",
@@ -5469,7 +5485,10 @@
     },
     "internationalDoubleDegree": {
       "title": "Double degree programmes",
-      "description": "Double degree programmes with IBSU's partner universities in Germany, Portugal and France — two diplomas from one course of study."
+      "description": "Double degree programmes with IBSU's partner universities in Germany, Portugal and France — two diplomas from one course of study.",
+      "contact": "Questions? Write to us at <email>iro@ibsu.edu.ge</email>",
+      "lede": "Study at IBSU and at a partner university abroad, and graduate with two degrees — one from each university.",
+      "visit": "University website"
     },
     "studentClubs": {
       "nav": {

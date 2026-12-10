@@ -1,0 +1,29 @@
+[
+  {
+    "key": "2026",
+    "order": 0,
+    "data": {
+      "year": 2026,
+      "pdf": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2026/06/2026%20DREAMSCAPE%20Final.pdf",
+      "cover": null
+    }
+  },
+  {
+    "key": "2025",
+    "order": 1,
+    "data": {
+      "year": 2025,
+      "pdf": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2026/06/Dreamscape%202025%20FINAL.pdf",
+      "cover": null
+    }
+  },
+  {
+    "key": "2024",
+    "order": 2,
+    "data": {
+      "year": 2024,
+      "pdf": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2026/06/Dreamscape-2024-FINAL.pdf",
+      "cover": null
+    }
+  }
+]
