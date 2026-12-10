@@ -753,6 +753,72 @@ const PATCHES: Record<string, CollectionPatch> = {
    * (`pages.applicantsApply.subjects.items.<key>`), so a new subject needs
    * a message and an option on the programme's field as well as a row.
    */
+  /**
+   * Each conference as the old site published it (10.12, client: "find the
+   * mapped conference on the old website and copy all the content, inner
+   * navigation the same"). Those pages are tabs — or, for the sub-sites, a
+   * menu — of free text, committees, PDFs and forms, and no two are cut
+   * alike, so a section can now simply be text: `rich`, its tab label as
+   * the heading and the tag under the hero, its content as edited HTML.
+   * The other kinds stay for anything built with them.
+   *
+   * The old heroes are wide banners (1920×400, 2560×241), so the record
+   * carries the photo's own size and the page keeps its proportions rather
+   * than blowing a strip up to the tall crop.
+   */
+  conferences: {
+    fields: {
+      kind: {
+        options: [
+          { value: "rich", label: "Text (as the old site had it)" },
+          { value: "about", label: "About" },
+          { value: "archive", label: "Archive" },
+          { value: "boards", label: "Boards" },
+          { value: "countdown", label: "Countdown" },
+          { value: "dates", label: "Dates" },
+          { value: "fees", label: "Fees" },
+          { value: "form", label: "Form" },
+          { value: "guidelines", label: "Guidelines" },
+          { value: "intro", label: "Intro" },
+          { value: "links", label: "Links" },
+          { value: "numbered", label: "Numbered" },
+          { value: "partners", label: "Partners" },
+          { value: "schedule", label: "Schedule" },
+          { value: "speakers", label: "Speakers" },
+          { value: "timeline", label: "Timeline" },
+          { value: "topics", label: "Topics" },
+        ],
+      },
+      nav: { help: "The section's tag in the row under the hero — the old site's tab or menu label." },
+    },
+    add: {
+      "": [
+        {
+          name: "imageWidth",
+          label: "Image width (px)",
+          kind: "number",
+          nullable: true,
+          help: "The hero photo's own width. With the height, the page keeps a wide banner's proportions; leave both empty for an ordinary photo.",
+        },
+        {
+          name: "imageHeight",
+          label: "Image height (px)",
+          kind: "number",
+          nullable: true,
+        },
+      ],
+      sections: [
+        {
+          name: "body",
+          label: "Text",
+          kind: "richtext",
+          localized: true,
+          nullable: true,
+          help: "For a Text section: the section's content. Leave a language empty to leave the section out of that language's page.",
+        },
+      ],
+    },
+  },
   electiveSubjects: {
     description:
       "The third national-exam subjects /applicants/apply offers, in order. Which programmes each one opens is set on the programme itself (Programmes → Elective exam subjects).",
@@ -1022,7 +1088,81 @@ const DOCUMENTS_PER_LANGUAGE = (name: string, label: string, help: string): Fiel
   })),
 });
 
+/**
+ * A page of the old site carried over whole (10.12, client): its title and
+ * its text as a run of sections, each under the heading the old page gave
+ * it. The site draws the headings as the row of tags under the hero that
+ * jumps to each section, where the page has one.
+ */
+const PAGE_SECTIONS: FieldDef = {
+  name: "sections",
+  label: "Sections",
+  kind: "array",
+  required: true,
+  help: "In page order. Each is a heading and the text under it.",
+  fields: [
+    {
+      name: "id",
+      label: "Anchor",
+      kind: "text",
+      required: true,
+      help: "Latin letters and dashes: the section's #address, e.g. publications. Changing it breaks links to it.",
+    },
+    {
+      name: "nav",
+      label: "Heading",
+      kind: "text",
+      localized: true,
+      required: true,
+      help: "The section's heading, and its tag in the row under the hero.",
+    },
+    {
+      name: "body",
+      label: "Text",
+      kind: "richtext",
+      localized: true,
+      nullable: true,
+      help: "Leave a language empty to leave the section out of that language's page.",
+    },
+  ],
+};
+
+const sectionedPage = (
+  name: string,
+  label: string,
+  group: string,
+  route: string,
+  description: string,
+): CollectionDef => ({
+  name,
+  label,
+  group,
+  kind: "singleton",
+  description,
+  titleField: "title",
+  tags: [name],
+  routes: [route],
+  fields: [
+    { name: "title", label: "Title", kind: "text", localized: true, required: true },
+    PAGE_SECTIONS,
+  ],
+});
+
 const EXTRA_COLLECTIONS: CollectionDef[] = [
+  sectionedPage(
+    "mobilityPage",
+    "Mobility page",
+    "Student life",
+    "/student/mobility",
+    "/student/mobility, as ibsu.edu.ge/mobility/ published it: the rights, the rules, the subject and test-type tables and the questions, in order, each under its own heading. The tables are ordinary tables here; the page styles them.",
+  ),
+  sectionedPage(
+    "cljPage",
+    "Contemporary Law Journal page",
+    "Research",
+    "/research/journals/[id]",
+    "The Contemporary Law Journal's page (/research/journals/clj), as ibsu.edu.ge published it: each heading of the old page is a section, and a tag in the row under the title. The English page has a contact section the Georgian one does not; its Georgian text is left empty, so it shows in English only.",
+  ),
   {
     /*
      * /study/master was ibsu.edu.ge/programs/masters copied into a data

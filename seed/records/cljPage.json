@@ -1,0 +1,91 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "title": {
+        "ka": "თანამედროვე სამართლის ჟურნალი",
+        "en": "Contemporary Law Journal"
+      },
+      "sections": [
+        {
+          "id": "general-introduction",
+          "nav": {
+            "ka": "ზოგადი შესავალი",
+            "en": "General Introduction"
+          },
+          "body": {
+            "ka": "<p>სამართლის სკოლა უზრუნველყოფს ხარისხიანი განათლების მიწოდებას ბაკალავრიატის და მაგისტრატურის დონეზე. სამართლის სკოლის აკადემიური და მოწვეული პერსონალი არიან მაღალკვალიფიციური პროფესიონალები, რომელთა მუშაობა მოიცავს სწავლებას სამეცნიერო-კვლევით კომპონენტთან ერთად. სამართლის სკოლა აქტიურად თანამშრომლობს უმაღლეს საგანმანათლებლო დაწესებულებებთან, სახელმწიფო და კერძო სექტორთან ყველა სასწავლო დარგში, რაც შეიძლება ჩაითვალოს საუკეთესო საშუალებად ცოდნის დაგროვების მიზნით ემპირიული კვლევითი საქმიანობისთვის.</p>\n<p>ამავდროულად, სამართლის სკოლის სტუდენტები ახორციელებენ პრაქტიკულ მუშაობას პარტნიორ დაწესებულებებში როგორც ინდივიდუალურად, ასევე ურთიერთთანამშრომლობის მემორანდუმების ფარგლებში.</p>\n<p>ყოველივე ზემოაღნიშნული ქმნის საფუძველს ცოდნის დაგროვების, მომავალი კვლევითი საქმიანობისა და მისი გაღრმავებისთვის, ყველა ხელმისაწვდომი მიმართულებით. ჩვენ ვგეგმავთ სამართლის ჟურნალის შექმნას ამ სფეროში შეუზღუდავი მრავალფეროვანი თემების შესახებ.</p>",
+            "en": "<p>School of Law ensures providing quality education on BA and MA levels. Academic and invited staff are highly qualified professionals and their work includes teaching along with scientific-research component. School of Law actively cooperates with higher educational institutions, governmental and private sectors in every field of study, which can be considered as the best mean to accumulate knowledge for empirical research activities.</p>\n<p>At the same time, School of Law students are engaged in the practical work at partner institutions either individually or in the frame of memorandums of understanding.</p>\n<p>All the above mentioned creates the basis for accumulating knowledge, upcoming research activities and deepening it in every direction available. We plan to establish journal of law on unlimited variety of topics in the field.</p>"
+          }
+        },
+        {
+          "id": "basic-indicators",
+          "nav": {
+            "ka": "ძირითადი ინდიკატორები",
+            "en": "Basic Indicators"
+          },
+          "body": {
+            "ka": "<p>ქართული სამართლის განვითარება ძალიან დინამიური პროცესია, რომელიც არ შეიძლება შემოიფარგლოს ვიწრო ეროვნული ჩარჩოებით. ქვეყნის ევროპული ორიენტაციისა და ასოცირების ხელშეკრულებით გათვალისწინებული ვალდებულებების შესაბამისად, უნდა განვითარდეს ადგილობრივი სამართლებრივი სივრცე ჰარმონიზებულ და ერთიან სამართლებრივ ბაზაზე. ეს, უპირველეს ყოვლისა, მიიღწევა ევროპული კანონმდებლობის შესწავლით, პრაქტიკის ანალიზითა და ქართულ რეალობასთან ადაპტირებით. სამეცნიერო ფორუმის შექმნის მიზანია ამ პროცესში მნიშვნელოვანი როლის შეტანა.</p>\n<p>არსებული სამართლებრივი სისტემის კვლევებს, რომლებიც შედარებითი მეთოდით უნდა წარიმართოს, პრიორიტეტს ანიჭებს სარედაქციო კომიტეტი. თუმცა, შესაბამისი ადგილი დაეთმობა ნაშრომებს სამართლის ისტორიასა და ფილოსოფიაში, სხვა მომიჯნავე დარგებთან ერთად შესრულებულ ნაშრომებთან ერთად.</p>",
+            "en": "<p>Development of Georgian law is a very dynamic process, which can not be limited with narrow national frames. European orientation of the country and according to the obligations envisaged in Association Agreement, local legal space should be developed based on harmonized and unified legal basis. This, first of all, shall be achieved through researching European law, practice analysis and adapting them to Georgian reality. The purpose of creating a scientific forum is to play the significant role in this process.</p>\n<p>European orientation does not preclude taking the positive experiences of other cultures into consideration and research papers, which can be beneficial for developing the existing legal system, will be published without any obstacles.</p>\n<p>Researches around the existing legal system, which should be conducted through comparativistic method, are given priorities by the editing committee. However, an appropriate place will be yielded for papers in History and Philosophy of Law, also works performed in combination with other contiguous fields.</p>"
+          }
+        },
+        {
+          "id": "researchers",
+          "nav": {
+            "ka": "მკვლევარების წრე",
+            "en": "The Circle of Researchers"
+          },
+          "body": {
+            "ka": "<p>იმ პირთა წრე, რომელთა ნამუშევრები გამოქვეყნდება ჟურნალში, შეზღუდული არ არის. მისაღებია როგორც გამოცდილი მკვლევარების, ასევე დამწყებების ნამუშევრები. გამორჩეულად წახალისდება სტუდენტების მონაწილეობა კვლევებში და მათი შედეგების გამოქვეყნება. ჩვენ ასევე ღია ვართ ინტერდისციპლინური მეთოდოლოგიით ჩატარებული კვლევებისთვის .</p>\n<p>IBSU-ს სტუდენტებს ხელი შეეწყობათ პროექტში – “საქართველოს სასამართლო პრაქტიკის კვლევა” – ჩართვაში, რომლის შედეგებიც გამოქვეყნდება ჟურნალის სპეციალურ რუბრიკაში.</p>",
+            "en": "<p>The circle of persons, whose works will be published in the journal, is not limited. Works of experienced researchers as well as beginners, are acceptable. Students’ input in researches and generalizing their results will be exceptionally promoted. What’s more, we are open to researches performed through interdisciplinary methodology.</p>\n<p>IBSU’s students will be encouraged to get involved in the project – “Georgian Court Practice Research”, results of which will be presented in the specific rubric of the journal</p>"
+          }
+        },
+        {
+          "id": "periodicity",
+          "nav": {
+            "ka": "პერიოდულობა, მითითებები, ფორმატი",
+            "en": "Periodicity, referring, format"
+          },
+          "body": {
+            "ka": "<p>ჟურნალი გამოიცემა სულ მცირე წელიწადში ერთხელ. წარმოდგენილი მასალების მოცულობის გათვალისწინებით, განვიხილავთ სპეციალური პუბლიკაციების გამოცემას, რომელიმე კონკრეტული ქვესფეროს ან ავტორთა ჯგუფისთვის, განსაკუთრებით სტუდენტთა ფორუმისთვის.</p>\n<p>გამოსაქვეყნებელ მასალებს უცხოელი სპეციალისტები დაარედაქტირებენ. რედაქტორთა საბჭო გადაწყვეტს სტატიის გამოქვეყნების საკითხს. საბჭო დაკომპლექტდება IBSU-ს აკადემიური პერსონალით, ასევე სხვა გამორჩეული სპეციალისტებით.</p>\n<p>გამოცემა იქნება ორენოვანი: ქართული და ინგლისური. ხელმისაწვდომი იქნება ჟურნალის როგორც ნაბეჭდი ასლები, ისევე ონლაინ ვერსიები.</p>",
+            "en": "<p>The journal will be published, at least, once in a year. Taking the amount of presented materials into account, we consider issuing special publications, for any specific sub-field or group of authors, especially students’ forum.</p>\n<p>The materials to be published, will be edited by foreign specialists. Editors’ board will decide upon publishing an article. The board will be comprised of IBSU’s academic staff, as well as other distinguished specialists.</p>\n<p>The publication will be bilingual: Georgian and English. Authors are required to hand the work in both languages. Hard copies as well as online versions of the journal will be available.</p>"
+          }
+        },
+        {
+          "id": "rubrics",
+          "nav": {
+            "ka": "ჟურნალი მოიცავს შემდეგ რუბრიკებს",
+            "en": "The journal includes the following rubrics"
+          },
+          "body": {
+            "ka": "<ul> <li>სამეცნიერო სტატიები</li> <li>პრაქტიკოს იურისტთა ფორუმი</li> <li>სტუდენტების ფორუმი</li> <li>გამორჩეული სამეცნიერო შრომების თარგმანები</li> <li>სასამართლო პრაქტიკის ანალიზი</li> <li>მნიშვნელოვანი საკანონმდებლო სიახლეები</li> <li>მნიშვნელოვანი სამეცნიერო პუბლიკაციები</li> </ul>",
+            "en": "<ul><li>Scientific Articles</li><li>Forum of Practicing Lawyers</li><li>Students’ forum</li><li>Translations of Distinguished Scientific Works</li><li>Court Practice Analysis</li><li>Significant Legislative News</li><li>Significant Scientific Publications</li></ul>"
+          }
+        },
+        {
+          "id": "publications",
+          "nav": {
+            "ka": "პუბლიკაციები",
+            "en": "Publications"
+          },
+          "body": {
+            "ka": "<ul class=\"docs\"><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2022/06/Contemporary_Journal_Law.pdf\" target=\"_blank\" rel=\"noopener\">თანამედროვე სამართლის ჟურნალი 2019</a></li><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2022/06/Contemporary_Journal_Law2.pdf\" target=\"_blank\" rel=\"noopener\">თანამედროვე სამართლის ჟურნალი 2020</a></li><li><a href=\"https://jcl.ibsu.edu.ge/jms/index.php/jcl/issue/view/1\" target=\"_blank\" rel=\"noopener\">თანამედროვე სამართლის ჟურნალი 2021</a></li><li><a href=\"https://jcl.ibsu.edu.ge/jms/index.php/jcl/issue/view/2\" target=\"_blank\" rel=\"noopener\">თანამედროვე სამართლის ჟურნალი 2023</a></li><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/08/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%9F%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98.pdf\" target=\"_blank\" rel=\"noopener\">თანამედროვე სამართლის ჟურნალი 2024</a></li></ul>\n<p>სტატიის წარსადგენად ნამუშევარი უნდა გამოაგზავნოთ შემდეგ ელ. ფოსტაზე: <a href=\"mailto:jcl@ibsu.edu.ge\">jcl@ibsu.edu.ge</a></p>",
+            "en": "<ul class=\"docs\"><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2022/06/Contemporary_Journal_Law.pdf\" target=\"_blank\" rel=\"noopener\">Contemporary Law Journal 2019</a></li><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2022/06/Contemporary_Journal_Law2.pdf\" target=\"_blank\" rel=\"noopener\">Contemporary Law Journal 2020</a></li><li><a href=\"https://jcl.ibsu.edu.ge/jms/index.php/jcl/issue/view/1\" target=\"_blank\" rel=\"noopener\">Contemporary Law Journal 2021</a></li><li><a href=\"https://jcl.ibsu.edu.ge/jms/index.php/jcl/issue/view/2\" target=\"_blank\" rel=\"noopener\">Contemporary Law Journal 2023</a></li><li><a href=\"https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/08/%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%9F%E1%83%A3%E1%83%A0%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98.pdf\" target=\"_blank\" rel=\"noopener\">Contemporary Law Journal 2024</a></li></ul>\n<p>To present an article, one should send it to the following e-mail: <a href=\"mailto:jcl@ibsu.edu.ge\">jcl@ibsu.edu.ge</a></p>"
+          }
+        },
+        {
+          "id": "contact",
+          "nav": {
+            "ka": "For additional information, please contact",
+            "en": "For additional information, please contact"
+          },
+          "body": {
+            "ka": "",
+            "en": "<ul class=\"people\"><li><strong>Irakli Shamatava</strong> Editor. Phd. Professor<br><a href=\"mailto:irakli.shamatava@ibsu.edu.ge\">irakli.shamatava@ibsu.edu.ge</a></li></ul>"
+          }
+        }
+      ]
+    }
+  }
+]

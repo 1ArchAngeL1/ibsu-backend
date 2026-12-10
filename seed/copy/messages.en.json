@@ -2446,14 +2446,14 @@
     },
     "studentCareer": {
       "crumb": "Career planning",
-      "title": "Career planning",
+      "title": "Career Planning & Development Service",
       "lede": "The Career Planning & Development Service — from your first CV to your first offer.",
       "nav": {
         "label": "Career service pages",
-        "about": "About us",
+        "about": "About Us",
         "news": "News",
         "consulting": "Consulting hours",
-        "links": "Useful links",
+        "links": "Useful Links",
         "contact": "Contact"
       },
       "about": {
@@ -2533,12 +2533,31 @@
         "address": "Address",
         "email": "Email",
         "phone": "Phone",
-        "ext": "ext. 192"
+        "ext": "ext. 192",
+        "addressValue": "Davit Aghmashenebeli Alley, 13th km, 2, Tbilisi",
+        "write": "Write to us"
+      },
+      "office": {
+        "body": "The IBSU Career Planning and Development Office provides career development support for students and graduates, is oriented on their employment and professional growth in cooperation with international and local strategic partners.",
+        "servicesIntro": "Our service includes:",
+        "services": {
+          "s1": "Personalized career consultation",
+          "s2": "Assist in generating a resume (CV) and Cover Letter effectively and preparing for an Interview",
+          "s3": "Consulting in Job-Seeking planning",
+          "s4": "Contact with potential employers",
+          "s5": "Sharing/Supporting Internships and Employment opportunities",
+          "s6": "Offering career development Forums, Seminars, Student Weeks, Master-classes, Workshops, and professional Meetings",
+          "s7": "Assist in planning professional Practice"
+        },
+        "closing": {
+          "c1": "We are ready to help you achieve your career goals and maximize your potential. Our office provides the resources and experience you need to succeed, whether you explore career options, seek job opportunities or want to advance in your profession.",
+          "c2": "IBSU Career Planning and Development Office is committed to help you take your first step towards a successful career!"
+        }
       }
     },
     "studentAlumni": {
       "crumb": "Alumni",
-      "title": "Once IBSU, always IBSU",
+      "title": "Alumni Relations",
       "lede": "Graduates stay part of the University — through the network, mentoring, careers events and the stories that connect generations.",
       "about": {
         "heading": "The alumni network",
@@ -2569,6 +2588,54 @@
       "cta": {
         "heading": "Get back in touch",
         "label": "Contact us"
+      },
+      "nav": {
+        "label": "Sections of this page",
+        "about": "About Us",
+        "video": "Video",
+        "news": "News",
+        "contact": "Contact"
+      },
+      "mission": {
+        "heading": "Mission",
+        "body": "The IBSU Alumni Office seeks to collaborate with its alumni and ensure their involvement in academic life, considering the requirements of the labor market and employers to conform the educational programs to them. IBSU Alumni Office is dedicated to strengthening close ties with alumni, supporting their plans, to contributing to the friendship and solidarity between the alma mater and its alumni. The goal of the office is to intensify the relations between alumni and IBSU students."
+      },
+      "videos": {
+        "v1": {
+          "id": "rBFEQn1XCC4",
+          "title": "იბსუს კურსდამთავრებულები"
+        },
+        "v2": {
+          "id": "hjZPZBQSCGE",
+          "title": "IBSU Alumni Office at the International Festival of Language and Culture (IFLC) Brussels, Belgium"
+        },
+        "v3": {
+          "id": "sjd_ayVqAoc",
+          "title": "Interview with the IBSU Faculty of Business Management Alumnus, Giorgi Jashiashvili"
+        },
+        "v4": {
+          "id": "jGQOpT2N66A",
+          "title": "Interview with the IBSU Alumna, Natia Janelidze"
+        },
+        "v5": {
+          "id": "uSdb6caKRjA",
+          "title": "Interview with the IBSU Faculty of Social Sciences Alumna, Mariam Khvedelidze"
+        },
+        "v6": {
+          "id": "5uapFUPebxQ",
+          "title": "Interview with the IBSU Faculty of Business Management Alumnus, Davit Berujaniani"
+        },
+        "close": "Close"
+      },
+      "contact": {
+        "info": "Contact Information",
+        "department": "Department of Student and Alumni Development",
+        "addressLabel": "Address",
+        "address": "David Agmashenebeli Alley 13km, 2, Tbilisi, Georgia 0131",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "facebookLabel": "Facebook Page",
+        "write": "Contact Us"
       }
     },
     "studentCalendar": {
@@ -3159,7 +3226,10 @@
         "other": "Other"
       },
       "count": "{count, plural, one {# notice} other {# notices}}",
-      "close": "Close"
+      "close": "Close",
+      "search": "Search by title or text…",
+      "searchLabel": "Search the announcements",
+      "empty": "No announcement matches this search."
     },
     "newsUniversity": {
       "title": "University news",
@@ -3306,7 +3376,7 @@
     },
     "researchConferences": {
       "crumb": "Conferences",
-      "title": "Where research is heard",
+      "title": "Conferences",
       "lede": "Each year IBSU hosts scholarly conferences across its five schools — work-in-progress meets peer review, and the papers are gathered into proceedings.",
       "list": {
         "heading": "The conferences",
@@ -4218,6 +4288,79 @@
           "sentTitle": "Request sent",
           "sentBody": "Thanks — the Innovation Center will be in touch to confirm your Startup Hour."
         }
+      },
+      "nav": {
+        "label": "Sections of this page",
+        "center": "The Technology and Entrepreneurship Center",
+        "orbit": "MIT - Orbit",
+        "projects": "Projects",
+        "contact": "Contact"
+      },
+      "center": {
+        "body": "The Technology and Entrepreneurship Center at International Black Sea University fosters the development of innovative and entrepreneurial skills within the university community, focusing on supporting student and graduate initiatives.",
+        "servicesIntro": "The center offers the following services:",
+        "services": {
+          "s1": "Assisting students and graduates in developing and supporting startup and business ideas",
+          "s2": "Organizing workshops, trainings, and activities on business strategy, planning, startup development, and fundraising",
+          "s3": "Strengthening connections between students, graduates, and the startup ecosystem",
+          "s4": "Building partnerships with private and public organizations to provide students and graduates with access to essential knowledge and resources",
+          "s5": "Supporting the commercialization of university research, including assistance with the patenting process when needed",
+          "s6": "Hosting competitions, hackathons, and idea challenges to encourage creative thinking"
+        },
+        "inquiries": "For inquiries, please contact: <mail>iec@ibsu.edu.ge</mail>"
+      },
+      "orbit": {
+        "p1": "International Black Sea University, within the framework of its partnership with <strong>Massachusetts Institute of Technology (MIT)</strong>, offers students and academic staff a unique opportunity to gain unlimited access to <strong>MIT’s digital platform – ORBIT</strong>, one of the world’s most innovative educational and practical tools for entrepreneurship and startup development.",
+        "p2": "<strong>ORBIT</strong> is a digital entrepreneurship ecosystem developed by MIT, specifically designed for the rapid acquisition of knowledge regarding technological startups. The platform aims to structure the entire process – from initial ideation to market entry – while facilitating the timely identification of risks and the planning of strategic milestones.",
+        "question": "What Opportunities Does ORBIT Provide for IBSU Students and Faculty?",
+        "lead": "The platform integrates world-class expertise and technological tools accessible to startups at any stage of development:",
+        "closing": "IBSU’s mission is to foster the development of entrepreneurial culture in Georgia. Through the partnership with MIT and the implementation of the ORBIT platform, IBSU students and academic personnel gain a unique competitive advantage – the ability to create businesses oriented toward the global market using international standards.",
+        "features": {
+          "f1": {
+            "title": "Academic Repository",
+            "body": "Access to over 5,000 specialized articles curated by leading MIT experts. Resources cover critical domains such as business modeling, in-depth market analysis, and financial strategies."
+          },
+          "f2": {
+            "title": "Educational Modules",
+            "body": "More than 200 interactive courses focused on technology management, innovative leadership, and modern startup administration."
+          },
+          "f3": {
+            "title": "Integrated AI Assistant",
+            "body": "The platform features built-in Artificial Intelligence based on Bill Aulet’s renowned methodology, “Disciplined Entrepreneurship” (The 24 Steps). The AI assists users in the rapid analysis of ideas and the formulation of structured business plans."
+          },
+          "f4": {
+            "title": "Global Communication Network",
+            "body": "Direct access to the MIT entrepreneurship ecosystem, providing information on international events, workshops, and networking opportunities with industry professionals."
+          }
+        }
+      },
+      "projects": {
+        "lead": "Implemented projects:",
+        "items": {
+          "p1": {
+            "title": "Ideathon “Changes for Digital Education”",
+            "body": "The Ideathon “Changes for Digital Education” was successfully held at the International Black Sea University, organized by the Center for Technology and Entrepreneurship. Within the framework of the two-day event, selected student teams worked on the development of digital education, developed innovative ideas and presented them to the jury. The participants were mentored by specialists from various fields, which helped them refine their ideas and develop them into future startups. The students discussed the challenges in the field of education and developed technological solutions that can be widely used."
+          },
+          "p2": {
+            "title": "UNI4VERSE",
+            "body": "The Center for Technology and Entrepreneurship of the International Black Sea University successfully participated in the university startup competition “UNI4VERSE”, which was organized by the Georgian Agency for Innovation and Technology. The goal of the project was to increase the interest of universities and students in innovations and technologies. Within the framework of the internal competition, students worked around a specific project topic, developed and correctly positioned their ideas. The participating teams presented solutions in the direction of green economy and renewable resources. The issues discussed included increasing the efficiency of solar and thermal energy, energy use of waste, monitoring energy consumption, recycling of construction waste and improving green mobility. During the competition, students were mentored by specialists from various fields, which helped them refine and further develop their ideas."
+          },
+          "p3": {
+            "title": "Meetings with startups",
+            "body": "are part of the regular meetings of the Technology and Entrepreneurship Center, where students and aspiring entrepreneurs share practical experience with successful startups. These meetings are an ongoing process, and we are constantly providing new inspirational stories, real business experiences, and valuable contacts. Thanks to the interactive format, participants have the opportunity to ask questions, discuss their ideas, and receive practical advice for those who want to advance in the startup ecosystem."
+          },
+          "p4": {
+            "title": "Partnership with Startup Grind Georgia",
+            "body": "is another important step of the Technology and Entrepreneurship Center of the International Black Sea University towards strengthening the startup ecosystem. Within the framework of the cooperation, students and aspiring entrepreneurs are given a unique opportunity to engage in an international network, attend inspirational events, meet successful entrepreneurs, and gain practical knowledge. This partnership contributes to the development of the university’s startup culture and creates real connections between students and the business world."
+          }
+        }
+      },
+      "contact": {
+        "emailLabel": "Contact Email",
+        "phoneLabel": "Contact Number",
+        "addressLabel": "Address",
+        "address": "David Agmashenebeli Alley, 13th km, 2, Tbilisi 0159, Georgia",
+        "write": "Write to us"
       }
     },
     "tecProjects": {
@@ -4488,7 +4631,7 @@
       }
     },
     "vacancies": {
-      "title": "Work & vacancies",
+      "title": "Vacancies",
       "lede": "Join the International Black Sea University. We open academic competitions, administrative roles and internships throughout the year — each with clear requirements, deadlines and how to apply.",
       "positions": {
         "heading": "Open positions",
@@ -4502,20 +4645,22 @@
           "intern": "Internship"
         },
         "count": "{count, plural, one {# position} other {# positions}}",
-        "empty": "No positions match this filter right now.",
+        "empty": "No position matches this search or filter.",
         "status": {
-          "open": "Open",
+          "open": "Current",
           "closed": "Completed"
         },
         "deadline": "Last date",
         "type": "Type",
         "location": "Location",
-        "locationValue": "IBSU Campus · Tbilisi",
+        "locationValue": "Tbilisi, David Aghmashenebeli Alley, 13th km, #2",
         "requirements": "Requirements",
         "documents": "Documents to submit",
         "apply": "Apply for this position",
         "orEmail": "Or email your documents to the HR Office at <mail>{email}</mail>.",
-        "close": "Close"
+        "close": "Close",
+        "search": "Search by title or text…",
+        "searchLabel": "Search the vacancies"
       },
       "form": {
         "kicker": "Application",

@@ -1,0 +1,157 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "title": {
+        "ka": "მობილობასთან დაკავშირებით ხშირად დასმული კითხვები",
+        "en": "FAQ about mobility"
+      },
+      "sections": [
+        {
+          "id": "right",
+          "nav": {
+            "ka": "მობილობის უფლება",
+            "en": "The right to mobility"
+          },
+          "body": {
+            "ka": "<p>უნივერსიტეტის სტუდენტი უფლებამოსილია ისარგებლოს შიდა მობილობით (შზსუ-ს საგანმანათლებლო პროგრამებს შორის) და მობილობით (სხვა უმაღლეს საგანმანათლებლო დაწესებულებაში გადასვლის უფლებით) საქართველოს კანონმდებლობით დადგენილი წესის შესაბამისად.</p>\n<p>მობილობა შესაძლებელია განხორციელდეს უმაღლესი განათლების ერთი საფეხურის ფარგლებში.</p>\n<p>შიდა მობილობის უფლება აქვს შავი ზღვის საერთაშორისო უნივერსიტეტის (IBSU) ნებისმიერ სტუდენტს, რომელიც IBSU-ში სულ მცირე ერთი სემესტრის განმავლობაში სარგებლობდა სტუდენტის აქტიური სტატუსით, მათ შორის, მათ, რომელთა სტატუსი შეჩერებულია შიდა მობილობის ვაკანტურ ადგილებზე რეგისტრაციის მომენტისათვის.</p>\n<p>მობილობის უფლება სტუდენტს წარმოეშობა უმაღლესი განათლების შესაბამის საფეხურზე სწავლების ერთი წლის შემდეგ. სწავლების პერიოდში არ შედის ის დრო, რომლის განმავლობაშიც პირს შეჩერებული ჰქონდა სტუდენტის სტატუსი.</p>\n<p>მობილობისა და შიდა მობილობის უფლება სამაგისტრო პროგრამის სტუდენტს წარმოეშობა მხოლოდ იმ საგანმანათლებლო-პროგრამულ მიმართულებაზე, რომელსაც შეესაბამება მის მიერ ჩაბარებული საერთო სამაგისტრო გამოცდის ტესტის ტიპი (იმ სტუდენტებისთვის, ვინც საერთო სამაგისტრო გამოცდები ჩააბარა 2020 წლამდე).</p>\n<p>ერთიან ეროვნულ გამოცდებზე ჩაბარებული მესამე შესაბამისი არჩევით -სავალდებულო საგანი (იმ სტუდენტებისთვის, ვინც ერთიანი ეროვნული გამოცდები ჩააბარა 2020 წელს და შემდგომ).</p>",
+            "en": "<p>The university student is entitled to use internal (between the educational programs of IBSU) and external mobility (transferring to another higher educational institution) rights in accordance with the rules established by the legislation of Georgia.</p>\n<p>Mobility can be implemented within one particular level of higher education.</p>\n<p>Internal mobility is eligible for any IBSU student who has had active student status at the university for at least one semester, including those whose status has been suspended at the time of registration for the internal mobility vacancies.</p>\n<p>The right to mobility arises for a student after one year of study at the relevant level of higher education. The period of study does not include the time during which the person had suspended his/her student status.</p>\n<p>The right of mobility and internal mobility of the master program student arises only in regard to the educational program/direction, which corresponds to:</p>\n<ul> <li>The type of general M.A. examination test taken by the student;</li> <li>The third relevant elective subject passed in the Unified National Examinations – a compulsory subject (for students who passed the Unified National Examinations in 2020 and after).</li> </ul>"
+          }
+        },
+        {
+          "id": "timeframe",
+          "nav": {
+            "ka": "In what timeframe does the external mobility take place at IBSU?",
+            "en": "In what timeframe does the external mobility take place at IBSU?"
+          },
+          "body": {
+            "ka": "",
+            "en": "<p>External mobility deadlines are determined by the Education Management Information System. The information will be published on the website of the Education Management Information System https://emis.ge/ and on the website of the International Black Sea University <a href=\"/\">www.ibsu.edu.ge</a></p>"
+          }
+        },
+        {
+          "id": "rules",
+          "nav": {
+            "ka": "როგორია მობილობის წესი, რომელიც განათლებისა და მეცნიერების მინისტრის ბრძანებით დამტკიცდა?",
+            "en": "What is the new mobility rule approved by the order of the Minister of Education and Science?"
+          },
+          "body": {
+            "ka": "<p>საქართველოს განათლებისა და მეცნიერების მინისტრის ბრძანებით, ერთიან ეროვნულ გამოცდებზე ჩაბარებული მესამე სავალდებულო საგანი უნდა შეესაბამებოდეს იმ საგნებს, რომელიც მოთხოვნილია პროგრამაზე, რომელზეც სტუდენტს აქვს სურვილი, გადავიდეს. ანალოგიურად, საერთო სამაგისტრო გამოცდის ტესტის ტიპი უნდა შეესაბამებოდეს ტესტის ტიპს (იმ სტუდენტებისთვის, ვინც საერთო სამაგისტრო გამოცდები ჩააბარა 2020 წლამდე), რომელიც გადმოსასვლელ პროგრამაზე ბარდებოდა.</p>\n<p>მობილობის განცხადების დაწერისას სტუდენტმა უნდა წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება ეროვნულ გამოცდებზე /სამაგისტრო გამოცდაზე ჩაბარებული საგნების/ტესტის ტიპის (იმ სტუდენტებისთვის, ვინც საერთო სამაგისტრო გამოცდები ჩააბარა 2020 წლამდე) შესაბამისობა. თუ ეს შესაბამისობა არ დასტურდება, სტუდენტი მობილობაში მონაწილეობას ვერ მიიღებს.</p>\n<p>ერთიან ეროვნულ გამოცდებზე IBSU-ს პროგრამებზე ჩასაბარებელი მესამე არჩევით-სავალდებულო საგნების შესახებ ინფორმაცია:</p>\n<table><thead><tr><th>საგანმანათლებლო პროგრამა (ბაკალავრიატი)</th><th>არჩევით–სავალდებულო მესამე საგანი</th></tr></thead><tbody><tr><td><strong>ამერიკისმცოდნეობა</strong></td><td><ul class=\"chips\"><li>ისტორია</li><li>მათემატიკა</li><li>ლიტერატურა</li></ul></td></tr><tr><td><strong>ინგლისური ფილოლოგია</strong></td><td><ul class=\"chips\"><li>ისტორია</li><li>ლიტერატურა</li></ul></td></tr><tr><td><strong>ჟურნალისტიკა</strong></td><td><ul class=\"chips\"><li>სამოქალაქო განათლება</li><li>ისტორია</li><li>გეოგრაფია</li><li>ლიტერატურა</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>საჯარო ადმინისტრირება და სახელმწიფო მმართველობა</strong></td><td><ul class=\"chips\"><li>სამოქალაქო განათლება</li><li>ისტორია</li><li>გეოგრაფია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>საერთაშორისო ურთიერთობები</strong></td><td><ul class=\"chips\"><li>სამოქალაქო განათლება</li><li>ისტორია</li><li>გეოგრაფია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>ფინანსები</strong></td><td><ul class=\"chips\"><li>მათემატიკა</li></ul></td></tr><tr><td><strong>საბუღალტრო აღრიცხვა და აუდიტი</strong></td><td><ul class=\"chips\"><li>მათემატიკა</li></ul></td></tr><tr><td><strong>ეკონომიკა</strong></td><td><ul class=\"chips\"><li>მათემატიკა</li></ul></td></tr><tr><td><strong>ბიზნესის ადმინისტრირება</strong></td><td><ul class=\"chips\"><li>ისტორია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>მენეჯმენტი</strong></td><td><ul class=\"chips\"><li>ისტორია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>მარკეტინგი</strong></td><td><ul class=\"chips\"><li>ისტორია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>ტურიზმი</strong></td><td><ul class=\"chips\"><li>გეოგრაფია</li><li>ისტორია</li><li>მათემატიკა</li></ul></td></tr><tr><td><strong>არქიტექტურა</strong></td><td><ul class=\"chips\"><li>მათემატიკა</li><li>ფიზიკა</li></ul></td></tr><tr><td><strong>კომპიუტერული მეცნიერებები</strong></td><td><ul class=\"chips\"><li>მათემატიკა</li><li>ფიზიკა</li></ul></td></tr><tr><td><strong>სამართალმცოდნეობა</strong></td><td><ul class=\"chips\"><li>სამოქალაქო განათლება</li><li>ისტორია</li><li>მათემატიკა</li></ul></td></tr></tbody></table>\n<h3>სამაგისტრო გამოცდების ტესტის ტიპების შესახებ ინფორმაცია</h3>\n<table><thead><tr><th>სამაგისტრო პროგრამის დასახელება</th><th>სამაგისტრო გამოცდის ტესტის ტიპი</th></tr></thead><tbody><tr><td><strong>ფინანსები</strong></td><td>B ტიპის ტესტი</td></tr><tr><td><strong>მარკეტინგი</strong></td><td>B ტიპის ტესტი</td></tr><tr><td><strong>მენეჯმენტი</strong></td><td>B ტიპის ტესტი</td></tr><tr><td><strong>კომპიუტერული მეცნიერება</strong></td><td>B ტიპის ტესტი</td></tr><tr><td><strong>საერთაშორისო ურთიერთობები</strong></td><td>A ტიპის ტესტი</td></tr><tr><td><strong>ამერიკის შეერთებული შტატების საგარეო ურთიერთობები</strong></td><td>A ტიპის ტესტი</td></tr><tr><td><strong>განათლების ადმინისტრირება</strong></td><td>A ტიპის ტესტი</td></tr><tr><td><strong>შედარებითი კომერციული სამართალი</strong></td><td>C ტიპის ტესტი</td></tr></tbody></table>",
+            "en": "<p>According to the change in the order of the Minister of Education and Science of Georgia, the third compulsory subject passed in the national exams must correspond to the subjects required for the program that the student wishes to transfer to. Similarly, the type of common master exam test should correspond to the type of test that was passed on the program transferred to.</p>\n<p>Therefore, when writing a mobility application, the student must submit a document confirming compliance of the subjects/test type passed in the national exams/master exam. If such compliance is not confirmed, the student will not be able to take part in the mobility.</p>\n<p>Information on the third elective-compulsory subjects to be taken for the IBSU programs on the Unified National Examinations:</p>\n<table><thead><tr><th>Educational program (Undergraduate)</th><th>Third Elective-Compulsory Subject</th></tr></thead><tbody><tr><td><strong>American Studies</strong></td><td><ul class=\"chips\"><li>History</li><li>Mathematics</li><li>Literature</li></ul></td></tr><tr><td><strong>English philology</strong></td><td><ul class=\"chips\"><li>History</li><li>Literature</li></ul></td></tr><tr><td><strong>Journalism</strong></td><td><ul class=\"chips\"><li>civil education</li><li>History</li><li>Geography</li><li>Literature</li><li>Mathematics</li></ul></td></tr><tr><td><strong>Public and government administration</strong></td><td><ul class=\"chips\"><li>civil education</li><li>History</li><li>Geography</li><li>Mathematics</li></ul></td></tr><tr><td><strong>International Relations</strong></td><td><ul class=\"chips\"><li>civil education</li><li>History</li><li>Geography</li><li>Mathematics</li></ul></td></tr><tr><td><strong>Finances</strong></td><td><ul class=\"chips\"><li>Mathematics</li></ul></td></tr><tr><td><strong>Accounting and auditing</strong></td><td><ul class=\"chips\"><li>Mathematics</li></ul></td></tr><tr><td><strong>economics</strong></td><td><ul class=\"chips\"><li>Mathematics</li></ul></td></tr><tr><td><strong>Business Administration</strong></td><td><ul class=\"chips\"><li>History</li><li>Mathematics</li></ul></td></tr><tr><td><strong>management</strong></td><td><ul class=\"chips\"><li>History</li><li>Mathematics</li></ul></td></tr><tr><td><strong>Marketing</strong></td><td><ul class=\"chips\"><li>History</li><li>Mathematics</li></ul></td></tr><tr><td><strong>Tourism</strong></td><td><ul class=\"chips\"><li>Geography</li><li>History</li><li>Mathematics</li></ul></td></tr><tr><td><strong>Architecture</strong></td><td><ul class=\"chips\"><li>Mathematics</li><li>physics</li></ul></td></tr><tr><td><strong>Computer Science</strong></td><td><ul class=\"chips\"><li>Mathematics</li><li>physics</li></ul></td></tr><tr><td><strong>Jurisprudence</strong></td><td><ul class=\"chips\"><li>civil education</li><li>History</li><li>Mathematics</li></ul></td></tr></tbody></table>\n<h3>Information about the types of M.A. exam tests</h3>\n<table><thead><tr><th>Name of the master’s program</th><th>Master’s Exam Test Type</th></tr></thead><tbody><tr><td><strong>Finances</strong></td><td>Type B test</td></tr><tr><td><strong>Marketing</strong></td><td>Type B test</td></tr><tr><td><strong>Management</strong></td><td>Type B test</td></tr><tr><td><strong>Computer Science</strong></td><td>Type B test</td></tr><tr><td><strong>International Relations</strong></td><td>Type A test</td></tr><tr><td><strong>The United States Foreign Affairs</strong></td><td>Type A test</td></tr><tr><td><strong>Education Management</strong></td><td>Type A test</td></tr><tr><td><strong>Comparative Commercial Law</strong></td><td>Type C test</td></tr></tbody></table>"
+          }
+        },
+        {
+          "id": "credits",
+          "nav": {
+            "ka": "კრედიტების აღიარების პროცედურა როგორია?",
+            "en": "What is the credit recognition procedure?"
+          },
+          "body": {
+            "ka": "<p>მობილობის წესით გადმოსული სტუდენტის კრედიტების აღიარების მიზნით, სასწავლო პროცესის მართვის სამსახური, შესაბამის პროგრამის ხელმძღვანელთან კოორდინირებით ამზადებს შედარების აქტს და წარუდგენს ხარისხის უზრუნველყოფის სამსახურს განსახილველად. შედარების აქტის საბოლოო რედაქცია მტკიცდება სკოლის საბჭოს მიერ. უნივერსიტეტის მიერ აღიარებული კრედიტების შესახებ თანხმობა ან უარი წერილობითი ფორმით დასტურდება სტუდენტის მიერ, სასწავლო პროცესისა და მონიტორინგის სამსახურის ორგანიზებით.</p>",
+            "en": "<p>In order to recognize the students’ credits transferred through mobility, the Educational Process Management Service, in cooperation with the relevant program coordinator, prepares a comparison report and submits it to the Quality Assurance Service for consideration. The final version of the comparison act is approved by the Faculty Board. Acceptance or refusal of credits recognized by the University is confirmed in written form by the student, organized by the Academic Process Management Service.</p>"
+          }
+        },
+        {
+          "id": "outstanding",
+          "nav": {
+            "ka": "თუ უნივერსიტეტში სადაც ვსწავლობ, დარჩენილი მაქვს საგნები, ვისარგებლებ თუ არა მობილობით?",
+            "en": "If a person wants to have mobility at the university where he/she studies and has failed a subject(s), will he/she benefit from the mobility right?"
+          },
+          "body": {
+            "ka": "<p>დიახ, შესაძლებელია. ამაზე შეზღუდვა არ არსებობს.</p>",
+            "en": "<p>Yes, it is possible. There are no restrictions on this.</p>"
+          }
+        },
+        {
+          "id": "grants",
+          "nav": {
+            "ka": "მობილობის პროცესში შემიძლია ვისარგებლო შიდა გრანტებით?",
+            "en": "Can a student transferred to IBSU benefit from internal grants?"
+          },
+          "body": {
+            "ka": "<p>არ არის შესაძლებელი.</p>",
+            "en": "<p>No, it is not possible.</p>"
+          }
+        },
+        {
+          "id": "external",
+          "nav": {
+            "ka": "რა საბუთები მჭირდება გარე მობილობის დროს?",
+            "en": "What documents are required during external mobility?"
+          },
+          "body": {
+            "ka": "<h3>გარე მობილობის შემთხვევაში:</h3>\n<p>მობილობის მსურველმა სტუდენტმა, მას შემდეგ რაც მიიღებენ დადასტურებას მობილობით გადმოსვლის შესახებ, შავი ზღვის საერთაშორისო უნივერსიტეტში უნდა გადმოაგზავნოს შემდეგი დოკუმენტაცია:</p>\n<ul> <li>განცხადება;</li> <li>დოკუმენტ(ებ)ის ასლი/ასლები რომელიც არეგულირებს სტუდენტურ სტატუსს (მაგ. ჩარიცხვის/აღდგენის/სტატუსის შეჩერების/სტატუსის შეწყვეტის აქტი);</li> <li>უნივერსიტეტის უფლებამოსილი პირის ხელმოწერითა და ბეჭდით დამოწმებული ნიშნების ფურცელი (სასწავლო კომპონენტების კრედიტების რაოდენობისა და შეფასების მითითებით);</li> <li>სტუდენტმა უნდა წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება ეროვნულ გამოცდებზე (თუ ერთიანი ეროვნული გამოცდები ჩააბარა 2020 წელს და შემდგომ პერიოდში) /სამაგისტრო გამოცდაზე ჩაბარებული საგნების/ტესტის ტიპის შესაბამისობა მობილობით გადმოსასვლელ პროგრამასთან. თუ ეს შესაბამისობა არ დასტურდება, სტუდენტი მობილობაში მონაწილეობას ვერ მიიღებს.</li> <li>პირის საიდენტიფიკაციო ბარათის (ID) ასლი;</li> <li>სრული ზოგადი განათლების დამადასტურებელი დოკუმენტი და/ან უმაღლესი განათლების წინა საფეხურის დასრულების დამადასტურებელი დოკუმენტის ასლი;</li> <li>ორი ფოტოსურათი (3X4), (ნაბეჭდი და ელექტრონულ მატარებელზე);</li> <li>მამრობითი სქესის სტუდენტებისათვის: სამხედრო აღრიცხვაზე ყოფნის დამადასტურებელი დოკუმენტი;</li> <li>მობილობის წესით სამაგისტრო და სადოქტორო საფეხურზე ჩარიცხვის შემთხვევაში, კანდიდატის მიერ ,,უმაღლესი განათლების შესახებ“ საქართველოს კანონით განსაზღვრულ პერიოდში არანაკლებ ხუთწლიანი პროგრამის დასრულების შედეგად მიღებული დიპლომის წარმოდგენის შემთხვევაში, კანდიდატმა ასევე უნდა წარმოადგინოს კანონმდებლობით დადგენილი წესით გაცემული აღიარების დოკუმენტი, რომლითაც დასტურდება დიპლომის შესაბამის საფეხურთან გათანაბრება.</li> </ul>",
+            "en": "<h3>In case of external mobility:</h3>\n<p>Students willing mobility must submit the following documents to the International Black Sea University after receiving the confirmation of mobility transfer:</p>\n<ul> <li>Application;</li> <li>Documents regulatıng student status (eg enrollment / restoration / status suspension / status termination act) or their Sealed Copies;</li> <li>Transcript certified by the signature and seal of the authorized person of the University (indicating the number of credits and evaluation of the study components);</li> <li>A copy of enrollee’s identification card (ID);</li> <li>Certificate of complete general education and / or a copy of the document certifying the completion of the previous level of higher education;</li> <li>Two photographs (3X4), (printed and electronic version);</li> <li>For male students: Proof of military registration;</li> <li>In case of enrollment in the master’s and doctoral programs by the mobility terms and provision of a diploma obtained by the candidate after completing at least five years of the program within the period defined by the Law of Georgia on Higher Education, the candidate must also present an official document of recognition confirming the relevancy to the corresponding level of diploma.</li> </ul>\n<p>The application and the required documentation should be sent to the following e-mail: <a href=\"mailto:contact@ibsu.edu.ge\">contact@ibsu.edu.ge</a> or by submitting to the University Chancellery. In case of electronic submission Please Indicate “Mobility” in the subject field. A person participating in the mobility is responsible for the relevancy of the submitted documentation.</p>"
+          }
+        },
+        {
+          "id": "internal",
+          "nav": {
+            "ka": "რა საბუთებია საჭიროა შიდა მობილობის დროს?",
+            "en": "What documents are required during internal mobility?"
+          },
+          "body": {
+            "ka": "<p>შიდა მობილობის უფლებით სარგებლობისათვის სტუდენტი ვალდებულია უნივერსიტეტის საქმისწარმოების სამსახურს, IBSU-ს მიერ განსაზღვრულ ვადებში, წარუდგინოს შემდეგი დოკუმენტები:</p>\n<ol> <li>განცხადება;</li> <li>მობილობის განცხადების დაწერისას სტუდენტმა უნდა წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება ეროვნულ გამოცდებზე (თუ ერთიანი ეროვნული გამოცდები ჩააბარა 2020 წელს და შემდგომ პერიოდში) /სამაგისტრო გამოცდაზე ჩაბარებული საგნების/ტესტის ტიპის შესაბამისობა მობილობით გადმოსასვლელ პროგრამასთან. თუ ეს შესაბამისობა არ დასტურდება, სტუდენტი მობილობაში მონაწილეობას ვერ მიიღებს.</li> </ol>",
+            "en": "<p>In order to exercise the right of internal mobility, the student is obliged to submit the following documents to the relevant faculty of IBSU, within the timeframe set by the University:</p>\n<ol> <li>application;</li> <li>When writing a mobility application, the student must submit a document proving the compliance of the subjects/types of tests passed on national exams (if passed in 2020 and after) with the mobility transfer program. If this compliance is not confirmed, the student will not be able to participate in the mobility.</li> </ol>"
+          }
+        },
+        {
+          "id": "foreign-diploma",
+          "nav": {
+            "ka": "თუ მობილობის მსურველს აქვს უცხო ქვეყნის მიერ გაცემული დიპლომი, ამ შემთხვევაში როგორია პროცედურა?",
+            "en": "If an applicant has a diploma issued by a foreign country, what is the procedure in this case?"
+          },
+          "body": {
+            "ka": "<p>უცხო ქვეყნის მიერ გაცემული დიპლომის შემთხვევაში აუცილებელია წარმოადგინოთ სსიპ – განათლების ხარისხის განვითარების ეროვნული ცენტრის მიერ აღიარებული და სანოტარო წესით დამოწმებული თარგმანი.</p>",
+            "en": "<p>In case of a diploma issued by another country, it is necessary to submit a notarized translation certified by the National Center For Educational Quality Enhancement. <strong>Please, consider the following!</strong> The right to mobility for graduate/undergraduate students arises only in the educational-program direction to which the type of general master exam test / the third relevant elective- compulsory subject taken at the Unified National Examinations (for students who passed the Unified National Examinations in 2020 and afterwards) corresponds.</p>"
+          }
+        },
+        {
+          "id": "foreign-nationals",
+          "nav": {
+            "ka": "როგორია უცხო ქვეყნის მოქალაქისთვის IBSU-ში გადმოსვლის პირობები?",
+            "en": "What are the terms for foreign nationals for transferring to IBSU?"
+          },
+          "body": {
+            "ka": "<p>უცხო ქვეყნის მოქალაქეებზე ვრცელდება სწავლის განსხვავებული საფასური. დეტალური ინფორმაცია განთავსებულია IBSU-ს ვებ-გვერდზე <a href=\"http://www.iro.ibsu.edu.ge\" target=\"_blank\" rel=\"noopener\">www.iro.ibsu.edu.ge</a> ან უნდა დაუკავშირდეთ <a href=\"mailto:iro@ibsu.edu.ge\"><a href=\"mailto:iro@ibsu.edu.ge\">iro@ibsu.edu.ge</a> </a></p>",
+            "en": "<p>Different tuition fees apply to foreign nationals. Detailed information is available on the IBSU website <strong>www.iro.ibsu.edu.ge</strong> or contact <strong><a href=\"mailto:iro@ibsu.edu.ge\">iro@ibsu.edu.ge</a></strong></p>"
+          }
+        },
+        {
+          "id": "english-programmes",
+          "nav": {
+            "ka": "ქართულენოვანი საგანმანათლებლო პროგრამიდან ინგლისურენოვან საგანმანათლებლო პროგრამაზე გადასვლის შემთხვევაში, რა მოთხოვნებს უნდა აკმაყოფილებდეს მობილობის მსურველი?",
+            "en": "In case of transfer from Georgian language educational program to English language educational program, what are the requirements for a mobility applicant?"
+          },
+          "body": {
+            "ka": "<p>ქართულენოვანი საგანმანათლებლო პროგრამიდან ინგლისურენოვან საგანმანათლებლო პროგრამაზე მობილობის უფლებით სარგებლობისას, სტუდენტი ვალდებულია დაადასტუროს ინგლისური ენის ცოდნის შესაბამისი დონე. ამ მიზნით შესაბამისი დონეებია:</p>\n<ul> <li>ბაკალავრიატის პირველ სემესტრში ჩარიცხვის მიზნით, სტუდენტს ერთიან ეროვნულ გამოცდებზე ინგლისური ენის გამოცდაში მიღებული უნდა ჰქონდეს სულ მცირე ქულათა ის რაოდენობა, რაც განსაზღვრულია მიმღები საგანმანათლებლო პროგრამისათვის შესაბამის სასწავლო წელს. (50%+1) ან (60%+1);</li> <li>ბაკალავრიატის მეორე სემესტრში ჩარიცხულმა სტუდენტმა უნდა დაადასტუროს ინგლისური ენის ცოდნის B1 დონე;</li> <li>ბაკალავრიატის მე-3-მე-5 სემესტრებში ჩარიცხულმა სტუდენტმა უნდა დაადასტუროს ინგლისური ენის ცოდნის B2 დონე.</li> </ul>\n<p>რაც შეეხება სამაგისტრო და სადოქტორო პროგრამებს. სამაგისტრო პროგრამაზე ჩარიცხულმა სტუდენტმა უნდა დაადასტუროს ინგლისური ენის ცოდნის B2 დონე, ხოლო სადოქტორო პროგრამაზე ჩარიცხულმა სტუდენტმა პროგრამაზე დაშვების წინაპირობიდან გამომდინარე უნდა დაადასტუროს ინგლისური ენის ცოდნის B2/C1 დონე.</p>\n<p>მოთხოვნილი დონის დადასტურების მიზნით, სტუდენტმა შესაძლებელია: წარმოადგინოს ინგლისური ენის საერთაშორისო სერტიფიკატი ან ჩააბაროს IBSU-ს მიერ დანიშნული ინგლისური ენის გამოცდა ან წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება, რომ მან ამავე დონეზე გაიარა სასწავლო კომპონენტი ინგლისურ ენაზე, რომლის სწავლის შედეგები გადის B2/C1 დონეზე ანდა წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება, რომ მას ბოლო სამი წლის განმავლობაში აქვს დამთავრებული წინა საფეხურის ინგლისურენოვანი საგანმანათლებლო პროგრამა და ამ პროგრამის ფარგლებში მისი ნიშნების საშუალო (GPA) არის სულ მცირე 75 (100-დან) ან 3 (4-დან).</p>",
+            "en": "<p>When using the right of mobility from the Georgian language educational program to the English language educational program, the student is obliged to confirm the appropriate level of English language proficiency. Relevant levels for this purpose are:</p>\n<ul> <li>In order to be enrolled in the first semester of the undergraduate program, a student must have obtained at least the number of points in the English language test for the Unified National Examinations, which is determined for the admission educational program in the relevant academic year. (50% + 1) or (60% + 1);</li> <li>A student enrolled in the second semester of the undergraduate program must attest to B1 level English proficiency;</li> <li>A student enrolled in the 3-5th semesters of an undergraduate program must attest to B2 level English proficiency.</li> </ul>\n<p>As for M.A. and doctoral programs, students enrolled in master’s programs must attest to B2 level English proficiency, while those enrolled in doctoral programs must attest to a B2 / C1 level of English proficiency due to admission terms.</p>\n<p>To attest to the required level, a student may: Submit an International Certificate in English or pass an IBSU-appointed English Language Test or submit a document certifying that he/she has passed the English Learning Component at B2 / C1 level or submit a document certifying that he/she has completed a previous level English language education program in the last three years and his / her GPA is at least 75 (out of 100) or 3 (out of 4), respectively.</p>"
+          }
+        },
+        {
+          "id": "test-when",
+          "nav": {
+            "ka": "ენის დონის განსაზღვრის ტესტი როდის იწერება?",
+            "en": "ენის დონის განსაზღვრის ტესტი როდის იწერება?"
+          },
+          "body": {
+            "ka": "<p>იმ შემთხვევაში თუ სტუდენტის მიერ წარმოდგენილი დოკუმენტაციით არ დგინდება საგანმანათლებლო პროგრამით მოთხოვნილი ენის შესაბამისი დონე, სტუდენტმა უნდა გაიაროს ენის დონის განმსაზღვრელი ტესტირება. აღნიშნული ტესტირება ტარდება სტუდენტის მიერ მობილობისთვის განსაზღვრული დოკუმენტაციის წარმოდგენის ვადებში, არაუგვიანეს კრედიტების აღიარება და ჩასარიცხ პირთა შესახებ შპს – შავი ზღვის საერთაშორისო უნივერსიტეტის სკოლების გადაწყვეტილებებისა და დასკვნების მომზადებისათვის განსაზღვრული ვადის დასრულებამდე.</p>",
+            "en": ""
+          }
+        },
+        {
+          "id": "no-test",
+          "nav": {
+            "ka": "რა შემთხვევაში არ არის საჭირო ტესტის დაწერა?",
+            "en": "When it is not required to write the language proficiency test?"
+          },
+          "body": {
+            "ka": "<p>მოთხოვნილი დონის დადასტურების მიზნით, სტუდენტმა შესაძლებელია: ა) წარმოადგინოს ინგლისური ენის საერთაშორისო სერტიფიკატი; ბ) საბაკალავრო საფეხურზე პირველ სემესტრში ჩარიცხვის მიზნით, სტუდენტს ერთიან ეროვნულ გამოცდებზე ინგლისური ენის გამოცდაში მიღებული უნდა ჰქონდეს სულ მცირე ქულათა ის რაოდენობა, რაც განსაზღვრულია მიმღები საგანმანათლებლო პროგრამისათვის შესაბამის სასწავლო წელს. (50%+1) ან (60%+1) ინგლისური ფილოლოგიის პროგრამისთვის; გ) წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება, რომ მან ამავე დონეზე გაიარა სასწავლო კომპონენტი ინგლისურ ენაზე, რომლის სწავლის შედეგები გადის შესაბამის/B2/C1 დონეზე: დ) წარმოადგინოს დოკუმენტი, რომლითაც დასტურდება, რომ მას ბოლო სამი წლის განმავლობაში აქვს დამთავრებული წინა საფეხურის ინგლისურენოვანი საგანმანათლებლო პროგრამა და ამ პროგრამის ფარგლებში მისი ნიშნების საშუალო (GPA) არის სულ მცირე 75 (100-დან) ან 3 (4-დან).</p>",
+            "en": "<p>In order to prove the required level, a student can: a) submit an international certificate of English; B) In order to be admitted to the undergraduate level in the first semester, a student must have obtained at least the number of points in the English language examination for the Unified National Examinations, which is determined for the respective educational program in the relevant academic year. (50% + 1) or (60% + 1) for the English Philology program; C) submit a document proving that he/she has passed the English language course at the same level / B2 / C1: d), submit a document certifying that he/she has completed a previous level English language education program in the last three years and the average of his/her marks (GPA) under that particular program is at least 75 (out of 100) or 3 (out of 4).</p>"
+          }
+        }
+      ]
+    }
+  }
+]

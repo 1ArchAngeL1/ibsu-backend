@@ -7,6 +7,12 @@
  *     tsx tools/import-wp-types.ts --out=wp-types.json   # where the old site answers
  *     tsx tools/import-wp-types.ts --in=wp-types.json    # where the database lives
  *     tsx tools/import-wp-types.ts --drop-posts          # undo an earlier import-as-posts
+ *     tsx tools/import-wp-types.ts --in=wp-types.json --new-only
+ *
+ * `--new-only` adds what the old site has published since and leaves every
+ * record already here exactly as it is. Without it a re-run rewrites them
+ * all from the old site, which undoes whatever editors — or
+ * apply-vacancy-meta.ts — have filled in since.
  *
  * ibsu.edu.ge keeps six post types of its own beside ordinary posts.
  * student-experiences was migrated already, into `experiences`. Three more
@@ -67,6 +73,7 @@ type AnnouncementCategory = "general" | "defences" | "exchange" | "competitions"
 const args = process.argv.slice(2);
 const dry = args.includes("--dry");
 const dropPosts = args.includes("--drop-posts");
+const newOnly = args.includes("--new-only");
 const only = args.find((a) => a.startsWith("--only="))?.slice("--only=".length);
 const limit = Number(args.find((a) => a.startsWith("--limit="))?.slice("--limit=".length)) || Infinity;
 const out = args.find((a) => a.startsWith("--out="))?.slice("--out=".length);
@@ -245,12 +252,13 @@ async function main(): Promise<void> {
     return (await Media.exists({ path: mirrored })) ? mirrored : cover;
   };
 
-  const save = async (row: Row, order: number): Promise<"new" | "updated"> => {
+  const save = async (row: Row, order: number): Promise<"new" | "updated" | "kept"> => {
     row.data.cover = await relink(row.data.cover);
     const existing = await Record.findOne({
       collectionName: row.collection,
       key: row.key,
     }).exec();
+    if (existing && newOnly) return "kept";
     if (existing) {
       existing.set({ data: row.data, status: "published", publishedAt: new Date() });
       await existing.save();
@@ -270,13 +278,19 @@ async function main(): Promise<void> {
   const apply = async (rows: Row[]): Promise<void> => {
     let made = 0;
     let changed = 0;
+    let kept = 0;
     for (const [i, row] of rows.entries()) {
-      (await save(row, 1000 + i)) === "new" ? (made += 1) : (changed += 1);
+      const result = await save(row, 1000 + i);
+      if (result === "new") {
+        made += 1;
+        console.log(`  new  ${row.collection}  ${row.key}`);
+      } else if (result === "kept") kept += 1;
+      else changed += 1;
     }
     const byCollection: Record<string, number> = {};
     for (const row of rows) byCollection[row.collection] = (byCollection[row.collection] ?? 0) + 1;
     console.log(
-      `\nwrote ${rows.length} records: ${made} new, ${changed} updated ` +
+      `\nread ${rows.length} records: ${made} new, ${changed} updated, ${kept} already here and kept ` +
         `(${Object.entries(byCollection).map(([c, n]) => `${c} ${n}`).join(", ")})`,
     );
   };

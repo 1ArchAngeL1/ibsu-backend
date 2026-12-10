@@ -1,7 +1,7 @@
 /**
  * Adds copy keys that exist in the seed files and not in the database.
  *
- *     npx tsx tools/add-copy.ts <path> [<path>…] [--dry]
+ *     npx tsx tools/add-copy.ts <path> [<path>…] [--dry] [--update]
  *
  * The counterpart of `prune-copy.ts`. When the site starts asking for a
  * new key, it goes into `seed/copy/messages.*.json` (which is what CI
@@ -9,6 +9,11 @@
  * overwrite every value editors have changed since. This inserts only the
  * keys named, and only where they are missing: an existing key is left
  * exactly as it is, whatever the seed says.
+ *
+ * `--update` also rewrites a key that is already here, for when the site's
+ * own wording changes on purpose (10.12: /vacancies' title, its status
+ * labels). It names each key it changes and what it was, so the old text
+ * is in the log if an editor's version is the one that should have won.
  *
  * Exact paths, both languages from the seed files. Against `MONGO_URI`, or
  * the one the API's own `.env` names.
@@ -25,6 +30,7 @@ import mongoose from "mongoose";
 const BACKEND = path.resolve(__dirname, "..");
 const args = process.argv.slice(2);
 const dry = args.includes("--dry");
+const update = args.includes("--update");
 const paths = args.filter((arg) => !arg.startsWith("--"));
 const LOCALES = ["ka", "en"] as const;
 
@@ -86,8 +92,21 @@ async function main(): Promise<void> {
       console.log(`${dotted.padEnd(48)} not in the seed files; skipped`);
       continue;
     }
-    if (await copy.findOne({ path: dotted })) {
-      console.log(`${dotted.padEnd(48)} already here; left alone`);
+    const live = await copy.findOne({ path: dotted });
+    if (live) {
+      const same = JSON.stringify(live.values) === JSON.stringify({ ...live.values, ...values });
+      if (!update || same) {
+        console.log(`${dotted.padEnd(48)} already here; left alone`);
+        continue;
+      }
+      console.log(
+        `${dotted.padEnd(48)} ${dry ? "would update" : "updated"}  ${JSON.stringify(live.values)} -> ${JSON.stringify(values)}`,
+      );
+      if (dry) continue;
+      await copy.updateOne(
+        { path: dotted },
+        { $set: { values: { ...live.values, ...values }, updatedAt: new Date() } },
+      );
       continue;
     }
     const sample = values.ka ?? values.en ?? "";
