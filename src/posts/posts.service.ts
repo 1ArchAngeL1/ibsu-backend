@@ -64,7 +64,9 @@ export class PostsService {
     search?: string;
     limit?: number;
     skip?: number;
-  }): Promise<{ total: number; posts: PostSummary[] }> {
+    type?: string;
+    facets?: boolean;
+  }): Promise<{ total: number; posts: PostSummary[]; facets?: PostFacets }> {
     const filter: Record<string, unknown> = {};
     if (options.status === "draft" || options.status === "published") {
       filter.status = options.status;
@@ -72,18 +74,49 @@ export class PostsService {
     if (options.category) filter.categories = options.category;
     if (options.search) {
       const rx = new RegExp(escapeRegExp(options.search), "i");
-      filter.$or = [{ "title.ka": rx }, { "title.en": rx }, { slug: rx }];
+      filter.$or = [{ "title.ka": rx }, { "title.en": rx }, { slug: rx }, { tags: rx }];
     }
+    if (options.type === NATIVE_TYPE) filter.source = null;
+    else if (options.type) filter["source.label"] = options.type;
 
     // The admin's one screen shows every post, migrated records included, so
     // the cap is high; the payload is summaries, not bodies.
     const limit = Math.min(Math.max(options.limit ?? 50, 1), 5000);
     const skip = Math.max(options.skip ?? 0, 0);
-    const [total, docs] = await Promise.all([
+    const [total, docs, facets] = await Promise.all([
       this.posts.countDocuments(filter),
-      this.posts.find(filter).sort({ updatedAt: -1 }).skip(skip).limit(limit).exec(),
+      // a list wants no bodies, and no migrated record's original data
+      this.posts
+        .find(filter)
+        .select("-body -excerpt -source.data")
+        .sort({ updatedAt: -1 })
+        .skip(skip)
+        .limit(limit)
+        .exec(),
+      options.facets ? this.facets() : undefined,
     ]);
-    return { total, posts: docs.map(summary) };
+    return { total, posts: docs.map(summary), ...(facets ? { facets } : {}) };
+  }
+
+  /**
+   * What the admin's filters offer (10.12): the status tabs' counts over
+   * every post, and the types present. The admin used to download every
+   * post to work these out; it now asks for one page at a time.
+   */
+  private async facets(): Promise<PostFacets> {
+    const [published, draft, labels, native] = await Promise.all([
+      this.posts.countDocuments({ status: "published" }),
+      this.posts.countDocuments({ status: "draft" }),
+      this.posts.distinct("source.label"),
+      this.posts.exists({ source: null }),
+    ]);
+    return {
+      counts: { all: published + draft, published, draft },
+      types: {
+        labels: (labels as unknown[]).filter((l): l is string => typeof l === "string" && l !== "").sort(),
+        hasNative: !!native,
+      },
+    };
   }
 
   async get(id: string): Promise<PostFull> {
@@ -274,6 +307,14 @@ export class PostsService {
       slug = `${root}-${n}`;
     }
   }
+}
+
+/** The admin's type filter's value for posts written here rather than migrated. */
+const NATIVE_TYPE = "__native__";
+
+export interface PostFacets {
+  counts: { all: number; published: number; draft: number };
+  types: { labels: string[]; hasNative: boolean };
 }
 
 function summary(doc: PostDocument): PostSummary {

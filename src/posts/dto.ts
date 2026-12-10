@@ -93,4 +93,14 @@ export class ListPostsDto {
   @IsOptional()
   @IsString()
   skip?: string;
+
+  /** a migrated collection's label, or "__native__" for posts written here */
+  @IsOptional()
+  @IsString()
+  type?: string;
+
+  /** "1": also the status counts and the types present, for the admin's filters */
+  @IsOptional()
+  @IsString()
+  facets?: string;
 }

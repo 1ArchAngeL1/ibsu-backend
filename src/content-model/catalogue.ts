@@ -43,7 +43,82 @@ interface CollectionPatch {
    * are — so this says what comes first, and never has to list the rest.
    */
   order?: string[];
+  /** see `CollectionDef`; for a generated collection that never had one */
+  keyField?: string;
+  titleField?: string;
+  routes?: string[];
 }
+
+/**
+ * A programme's own page as ibsu.edu.ge published it (8.12, client: "copy
+ * the contents for every programme page"). The old site had one page per
+ * teaching language — Management (Georgian-taught), Management
+ * (English-taught) — each with its own exam subjects, programme head and
+ * PDF, so a programme carries one variant per language it is taught in, and
+ * the page shows them as tabs. Each variant is that old page block by
+ * block, in both of the site's languages.
+ *
+ * It lived in a collection of its own, programmeDetails, joined to the
+ * catalogue by "level/slug" (9.12): it is part of the programme record now,
+ * so adding a programme is one form.
+ */
+const PROGRAMME_VARIANTS: FieldDef = {
+  name: "variants",
+  label: "Language versions",
+  kind: "array",
+  help: "One per teaching language, in the order the tabs show them.",
+  fields: [
+    {
+      name: "lang",
+      label: "Taught in",
+      kind: "select",
+      options: [
+        { value: "ka", label: "Georgian" },
+        { value: "en", label: "English" },
+      ],
+    },
+    { name: "source", label: "Old-site page", kind: "text", nullable: true, help: "Where this version was copied from." },
+    {
+      name: "pdf",
+      label: "Programme PDF",
+      kind: "object",
+      nullable: true,
+      fields: [
+        { name: "ka", label: "Georgian", kind: "text", nullable: true },
+        { name: "en", label: "English", kind: "text", nullable: true },
+      ],
+    },
+    {
+      name: "page",
+      label: "Page",
+      kind: "object",
+      fields: [
+        {
+          name: "ka",
+          label: "Georgian",
+          kind: "array",
+          fields: [
+            { name: "h", label: "Section heading", kind: "text", nullable: true },
+            { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
+            { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+            { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+          ],
+        },
+        {
+          name: "en",
+          label: "English",
+          kind: "array",
+          fields: [
+            { name: "h", label: "Section heading", kind: "text", nullable: true },
+            { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
+            { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
+            { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
+          ],
+        },
+      ],
+    },
+  ],
+};
 
 const PATCHES: Record<string, CollectionPatch> = {
   /**
@@ -91,93 +166,6 @@ const PATCHES: Record<string, CollectionPatch> = {
         },
       ],
     },
-  },
-  /**
-   * Each programme's page as ibsu.edu.ge published it (8.12, client: "copy
-   * the contents for every programme page"). The old site had one page per
-   * teaching language — Management (Georgian-taught), Management
-   * (English-taught) — each with its own fees, exam subjects, programme
-   * head and PDF, so a programme carries one variant per language it is
-   * taught in, and the page shows them as tabs. Each variant is that old
-   * page block by block, in both of the site's languages.
-   *
-   * The fields above it were the prototype's one sample (Management) and
-   * no programme needs them now, so none of them is required.
-   */
-  programmeDetails: {
-    description:
-      "Each programme's own page, copied from ibsu.edu.ge: one variant per teaching language (Georgian-taught, English-taught), each with its sections, fees, contact and programme PDF in both languages. The page shows a tab per variant.",
-    fields: {
-      image: { required: false },
-      objective: { required: false },
-      study: { required: false },
-      careers: { required: false },
-      admission: { required: false },
-      qualification: { required: false },
-      qualificationShort: { required: false },
-    },
-    add: {
-      "": [
-        {
-          name: "variants",
-          label: "Language versions",
-          kind: "array",
-          help: "One per teaching language, in the order the tabs show them.",
-          fields: [
-            {
-              name: "lang",
-              label: "Taught in",
-              kind: "select",
-              options: [
-                { value: "ka", label: "Georgian" },
-                { value: "en", label: "English" },
-              ],
-            },
-            { name: "source", label: "Old-site page", kind: "text", nullable: true, help: "Where this version was copied from." },
-            {
-              name: "pdf",
-              label: "Programme PDF",
-              kind: "object",
-              nullable: true,
-              fields: [
-                { name: "ka", label: "Georgian", kind: "text", nullable: true },
-                { name: "en", label: "English", kind: "text", nullable: true },
-              ],
-            },
-            {
-              name: "page",
-              label: "Page",
-              kind: "object",
-              fields: [
-                {
-                  name: "ka",
-                  label: "Georgian",
-                  kind: "array",
-                  fields: [
-                    { name: "h", label: "Section heading", kind: "text", nullable: true },
-                    { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
-                    { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
-                    { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
-                  ],
-                },
-                {
-                  name: "en",
-                  label: "English",
-                  kind: "array",
-                  fields: [
-                    { name: "h", label: "Section heading", kind: "text", nullable: true },
-                    { name: "sub", label: "Sub-heading", kind: "text", nullable: true },
-                    { name: "p", label: "Paragraph", kind: "richtext", rows: 4, nullable: true },
-                    { name: "ul", label: "List", kind: "array", nullable: true, of: { name: "item", label: "Item", kind: "richtext" } },
-                  ],
-                },
-              ],
-            },
-          ],
-        },
-      ],
-    },
-    order: ["programmeKey", "variants"],
   },
   mediaStories: {
     description:
@@ -565,15 +553,210 @@ const PATCHES: Record<string, CollectionPatch> = {
       },
     },
   },
+  /**
+   * Everything the site says about a programme, in one record (9.12,
+   * client: "admins add programmes for bachelor's and master's from the
+   * admin, with prices and everything the site shows").
+   *
+   * It was four collections joined by name: the catalogue row here, its
+   * page in programmeDetails (keyed "level/slug"), its Georgian name in the
+   * page copy (`programmes.<slug>`), and its fee in tuitionSchools, joined
+   * back through programmeTuition by the fee table's short English name. A
+   * new programme meant editing all four and getting three joins right.
+   * Now the catalogue, the level pages, the school pages, the bachelor's
+   * fee table, the master's fee tab, the grants calculator and the
+   * exam-subject finder all read this record and nothing else.
+   *
+   * The slug is stored, where it used to be worked out from the English
+   * name, so a programme can be renamed without its address changing.
+   * tools/migrate-programmes.ts moved the old records into this shape.
+   */
   programmes: {
+    label: "Programmes",
+    description:
+      "Every programme the university runs — bachelor's, master's, doctoral, the MD and teacher training — with everything the site shows about it: its name, school and languages, its fees, the exam subjects that open it, and its own page. A published programme appears in the catalogue, on its level page and school page, in the fee tables and the grants calculator at once.",
+    keyField: "slug",
+    routes: [
+      "/study/catalog",
+      "/study/bachelor",
+      "/study/master",
+      "/study/programmes/[level]/[slug]",
+      "/schools/[school]",
+      "/applicants/tuition",
+      "/applicants/grants-calculator",
+      "/applicants/apply",
+    ],
+    hide: ["href"],
     fields: {
       lvl: { label: "Degree level" },
+      name: {
+        label: "Name",
+        localized: true,
+        siblings: { ka: "nameKa", en: "name" },
+        help: "As the site shows it, in each language.",
+      },
+      school: { label: "School", help: "Which school runs it. The school's page lists it." },
+      langs: {
+        label: "Taught in",
+        kind: "multiselect",
+        of: undefined,
+        options: [
+          { value: "ka", label: "Georgian" },
+          { value: "en", label: "English" },
+        ],
+        help: "Each language it is taught in. The fee tables and the catalogue's language columns read this.",
+      },
       acc: {
         label: "Accreditation expiry",
-        help: "ISO date. The expiring-accreditation warnings on the site read this.",
+        kind: "date",
+        required: false,
+        nullable: true,
+        help: "The dashboard warns as it comes near; the programme page shows it.",
       },
-      langs: { label: "Languages of instruction" },
+      isNew: { label: "New programme", help: "Shows the \"new\" badge beside it." },
     },
+    add: {
+      "": [
+        {
+          name: "slug",
+          label: "Address",
+          kind: "text",
+          required: true,
+          listColumn: true,
+          help: "Lowercase words joined by dashes, e.g. data-science. The page is /study/programmes/<level>/<this>. Unique within a level; changing it breaks links to the page.",
+        },
+        {
+          name: "shortName",
+          label: "Short name",
+          kind: "text",
+          localized: true,
+          nullable: true,
+          help: "For the fee tables and the grants calculator, e.g. \"Management\" for \"Business Administration — Management\". Left empty, they use the name.",
+        },
+        {
+          name: "years",
+          label: "Length (years)",
+          kind: "number",
+          nullable: true,
+          help: "Left empty, the level's usual length: the tuition rules' default for a bachelor's.",
+        },
+        {
+          name: "ects",
+          label: "Credits (ECTS)",
+          kind: "number",
+          nullable: true,
+          help: "Shown on the programme page's at-a-glance card. Left empty, the level's usual figure.",
+        },
+        {
+          name: "qualification",
+          label: "Qualification awarded",
+          kind: "text",
+          localized: true,
+          nullable: true,
+          help: "The at-a-glance card's line, e.g. \"Bachelor of Business Administration\". Left empty, the level's.",
+        },
+        {
+          name: "fees",
+          label: "Tuition fees",
+          kind: "object",
+          nullable: true,
+          help: "Per academic year. A programme with no fee is left out of the fee tables and the grants calculator.",
+          fields: [
+            {
+              name: "gel",
+              label: "Fee (GEL)",
+              kind: "number",
+              nullable: true,
+              help: "For students admitted in Georgia — through the national exams for a bachelor's, the master's exams for a master's.",
+            },
+            {
+              name: "gelEnglish",
+              label: "Fee for the English-taught version (GEL)",
+              kind: "number",
+              nullable: true,
+              help: "Only where it differs from the fee above. Left empty, the English-taught version costs the same.",
+            },
+            {
+              name: "usd",
+              label: "International students (USD)",
+              kind: "number",
+              nullable: true,
+              help: "The university's own figure, not a conversion. Left empty, the programme is not open to international students and the table shows a dash.",
+            },
+            {
+              name: "usdNote",
+              label: "Note beside the international fee",
+              kind: "text",
+              localized: true,
+              nullable: true,
+              help: "e.g. \"Scholarship up to $1000\".",
+            },
+            {
+              name: "unconfirmed",
+              label: "Not confirmed yet",
+              kind: "boolean",
+              nullable: true,
+              help: "Keeps the GEL fee off the programme page and out of the calculator until somebody confirms it.",
+            },
+          ],
+        },
+        {
+          name: "examSubjects",
+          label: "Elective exam subjects",
+          kind: "multiselect",
+          nullable: true,
+          options: [
+            { value: "history", label: "History" },
+            { value: "civics", label: "Civic education" },
+            { value: "geography", label: "Geography" },
+            { value: "literature", label: "Literature" },
+            { value: "maths", label: "Mathematics" },
+            { value: "physics", label: "Physics" },
+            { value: "biology", label: "Biology" },
+            { value: "chemistry", label: "Chemistry" },
+            { value: "art", label: "Art" },
+          ],
+          help: "Bachelor's and the MD: the third national-exam subjects that open it. /applicants/apply and the programme page list it under each.",
+        },
+        {
+          name: "image",
+          label: "Photo",
+          kind: "image",
+          nullable: true,
+          help: "At the head of the programme page. Left empty, the level's photo.",
+        },
+        PROGRAMME_VARIANTS,
+      ],
+    },
+    order: [
+      "name",
+      "slug",
+      "lvl",
+      "school",
+      "langs",
+      "isNew",
+      "acc",
+      "fees",
+      "shortName",
+      "years",
+      "ects",
+      "qualification",
+      "examSubjects",
+      "image",
+      "variants",
+    ],
+  },
+  /**
+   * The subjects and their order stay here; which programmes each opens is
+   * now ticked on the programme (`examSubjects`, 9.12), so that a new
+   * bachelor's is one form. A subject's label is page copy
+   * (`pages.applicantsApply.subjects.items.<key>`), so a new subject needs
+   * a message and an option on the programme's field as well as a row.
+   */
+  electiveSubjects: {
+    description:
+      "The third national-exam subjects /applicants/apply offers, in order. Which programmes each one opens is set on the programme itself (Programmes → Elective exam subjects).",
+    hide: ["programmes"],
   },
   partners: {
     // The prototype's column names, one letter each.
@@ -822,7 +1005,69 @@ const OLD_SITE_PAGES: CollectionDef[] = [
   ),
 ];
 
+/** A list of documents, per language: the master's page's catalogues and exam topics. */
+const DOCUMENTS_PER_LANGUAGE = (name: string, label: string, help: string): FieldDef => ({
+  name,
+  label,
+  kind: "object",
+  help,
+  fields: (["ka", "en"] as const).map((locale) => ({
+    name: locale,
+    label: locale === "ka" ? "Georgian page" : "English page",
+    kind: "array" as const,
+    fields: [
+      { name: "title", label: "Title", kind: "text" as const, required: true },
+      { name: "href", label: "File", kind: "file" as const, required: true },
+    ],
+  })),
+});
+
 const EXTRA_COLLECTIONS: CollectionDef[] = [
+  {
+    /*
+     * /study/master was ibsu.edu.ge/programs/masters copied into a data
+     * module in the website's repo (8.12) — the one programme page still
+     * held in code. Its admission text and documents are here now (9.12);
+     * its programme list and its fee tables are not, because they are the
+     * master's programmes' own records, so a programme added in the admin
+     * shows on both tabs by itself.
+     */
+    name: "mastersPage",
+    label: "Master's page",
+    group: "Academics",
+    kind: "singleton",
+    description:
+      "The tabs of /study/master that are not the programmes themselves: the admission text, the programme catalogues, the exam topics and the line under each fee table. The Program tab's list and the Tuition tab's tables are built from the master's programmes (Programmes).",
+    titleField: "feesNote",
+    tags: ["programmes"],
+    routes: ["/study/master"],
+    fields: [
+      {
+        ...PROGRAMME_VARIANTS.fields!.find((field) => field.name === "page")!,
+        name: "admission",
+        label: "Admission tab",
+        help: "Block by block, in each language: headings, sub-headings, paragraphs and lists.",
+      },
+      DOCUMENTS_PER_LANGUAGE(
+        "catalogues",
+        "Program catalogues",
+        "The PDFs under the programme list on the Program tab.",
+      ),
+      DOCUMENTS_PER_LANGUAGE(
+        "examTopics",
+        "Exam topics",
+        "The Exam Topics tab: one document per programme, in the order listed.",
+      ),
+      {
+        name: "feesNote",
+        label: "Note under each fee table",
+        kind: "textarea",
+        localized: true,
+        nullable: true,
+        help: "e.g. the fee for IBSU graduates. Shown under every school's table on the Tuition tab.",
+      },
+    ],
+  },
   {
     name: "schoolGlance",
     label: "School sidebar card",
@@ -1275,13 +1520,27 @@ function patch(collection: CollectionDef): CollectionDef {
     label: p.label ?? collection.label,
     group: p.group ?? collection.group,
     description: p.description ?? collection.description,
+    keyField: p.keyField ?? collection.keyField,
+    titleField: p.titleField ?? collection.titleField,
+    routes: p.routes ?? collection.routes,
     fields,
   };
 }
 
+/**
+ * Generated collections whose content moved into another and which the
+ * site no longer reads. Their records stay in Mongo, untouched, so nothing
+ * is lost; the admin just stops offering a screen that edits nothing.
+ *
+ *   programmeDetails, programmeTuition, tuitionSchools → programmes (9.12):
+ *   a programme's page, its fee and the join between them are fields of
+ *   the programme now. See the `programmes` patch.
+ */
+const RETIRED = new Set(["programmeDetails", "programmeTuition", "tuitionSchools"]);
+
 /** The model, patched, with the hand-declared collections after it. */
 export const COLLECTIONS: CollectionDef[] = [
-  ...GENERATED_COLLECTIONS,
+  ...GENERATED_COLLECTIONS.filter((collection) => !RETIRED.has(collection.name)),
   ...EXTRA_COLLECTIONS,
 ].map(patch);
 

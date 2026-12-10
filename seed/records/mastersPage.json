@@ -1,0 +1,417 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "admission": {
+        "ka": [
+          {
+            "p": "2027-2028 სასწავლო წელს IBSU-ს სამაგისტრო პროგრამაზე ჩარიცხვის მსურველ კანდიდატთა საბუთების მიღება იწარმოებს 2027 წლის **ზაფხულში.** ვადები გამოქვეყნდება მოგვიანებით. მობილობა სხვა უნივერსიტეტიდან ხორციელდება საქართველოს კანონმდებლობით დადგენილი წესით."
+          },
+          {
+            "h": "წარმოსადგენი დოკუმენტები"
+          },
+          {
+            "p": "IBSU-ს სამაგისტრო პროგრამაზე ჩარიცხვის მსურველმა კანდიდატებმა უნდა წარმოადგინონ შემდეგი დოკუმენტაცია:"
+          },
+          {
+            "ul": [
+              "განცხადება რექტორის სახელზე (ივსება ადგილზე);",
+              "პირადობის მოწმობა (ასლი);",
+              "ბაკალავრის ან მასთან გათანაბრებული აკადემიური ხარისხის დამადასტურებელი დოკუმენტის დედანი ან ნოტარიულად დამოწმებული ასლი (შესაძლებელია ბაკალავრის აკადემიური ხარისხის მინიჭების თაობაზე დაწესებულების მიერ გაცემული ცნობის წარმოდგენა, დროებით/გონივრული ვადით);",
+              "სამხედრო აღრიცხვაზე ყოფნის დამადასტურებელი დოკუმენტის ასლი (მხოლოდ კანონმდებლობით დადგენილი წესით სამხედრო აღრიცხვას დაქვემდებარებული პირებისთვის);",
+              "ფოტოსურათის (3X4) ელექტრონული ვერსია;",
+              "საერთო სამაგისტრო გამოცდის საგამოცდო ბარათი (ამონაბეჭდი საიტიდან – www.naec.ge);",
+              "საერთო სამაგისტრო გამოცდის შედეგები (ამონაბეჭდი საიტიდან – [naec.ge](http://www.naec.ge));",
+              "უცხო ენის ენობრივი კომპეტენციის (B2 დონე) დამადასტურებელი საერთაშორისო სერტიფიკატი (ასეთის არსებობის შემთხვევაში)."
+            ]
+          },
+          {
+            "p": "**საქართველოს მოქალაქე მაგისტრანტობის კანდიდატს პროგრამაზე დაშვებისათვის მოეთხოვება:**"
+          },
+          {
+            "ul": [
+              "ბაკალავრის ან მასთან გათანაბრებული აკადემიური ხარისხი;",
+              "საერთო სამაგისტრო გამოცდის წარმატებით ჩაბარება;",
+              "გამოცდა სპეციალობაში პროგრამის განმხორციელებელ ენაზე;",
+              "[უცხო ენაში B2 დონის შიდასაუნივერსიტეტო გამოცდის ჩაბარება;](https://ibsu.edu.ge/storage/2026/07/Sample_MA_Entrance_Exam_English_B2.2.docx)",
+              "ინგლისური ენის გამოცდის ზღვრის გადალახვა – 50%;"
+            ]
+          },
+          {
+            "sub": "გაითვალისწინეთ!"
+          },
+          {
+            "ul": [
+              "სპეციალობის გამოცდაზე მიღებული თანაბარი ქულების შემთხვევაში, კონკურსის პირობებში, მხედველობაში მიიღება მაგისტრანტობის კანდიდატის GPA;",
+              "მაგისტრანტობის კანდიდატი თავისუფლდება ინგლისური ენის ცოდნის დამდგენი გამოცდის ჩაბარებისგან ან/და შესაბამისი სერტიფიკატის წარმოდგენის ვალდებულებისგან, თუ მას სრული ზოგადი განათლება ან/და უმაღლესი განათლება სწავლების ნებისმიერ საფეხურზე მიღებული აქვს ინგლისურ ენაზე, რაც დასტურდება განათლების [დამადასტურებელ საერთაშორისო სერტიფიკატს](https://ibsu.edu.ge/storage/2026/06/IBSU_R03L05.EG_Language_prof_level-.docx) – ატესტატის, სერტიფიკატის, დიპლომის და დიპლომის დანართის წარმოდგენის გზით."
+            ]
+          },
+          {
+            "h": "შიდა საუნივერსიტეტო გამოცდები/გასაუბრება"
+          },
+          {
+            "sub": "საუნივერსიტეტო სამაგისტრო გამოცდა"
+          },
+          {
+            "p": "გამოცდა სპეციალობაში ჩატარდება შემდეგ პროგრამებზე – სამართლის, განათლების ადმინისტრირების, განათლების ადმინისტრირება (ინგლისურენოვანი), მარკეტინგი (ინგლისურენოვანი), მენეჯმენტი (ინგლისურენოვანი), ფინანსები (ინგლისურენოვანი), ფინანსები და საერთაშორისო ურთიერთობები (ინგლისურენოვანი)"
+          },
+          {
+            "p": "გამოცდები ჩატარდება რეგისტრაციის პარალელურად, მაგისტრანტობის კანდიდატისათვის ნებისმიერ სასურველ დღეს – 10:00 საათიდან 20:00 საათამდე, IBSU-ს საგამოცდო ცენტრში."
+          },
+          {
+            "sub": "საუნივერსიტეტო სამაგისტრო გასაუბრება"
+          },
+          {
+            "p": "გასაუბრება ჩატარდება შემდეგ პროგრამებზე – აშშ-ს საგარეო ურთიერთობები (ინგლისურენოვანი), ციფრულია მედია და კომუნიკაცია და კომპიუტერული მეცნიერება და ხელოვნური ინტელექტი (ინგლისურენოვანი);"
+          },
+          {
+            "p": "**პირველი ეტაპის მიღებისთვის (25 აგვისტოდან – 4 სექტემბრის ჩათვლით) გასაუბრება ჩატარდება ქვემოთ მოცემულ ვადებში:**"
+          },
+          {
+            "ul": [
+              "აშშ-ს საგარეო ურთიერთობები (ინგლისურენოვანი) – 7 სექტემბერი;",
+              "ციფრულია მედია და კომუნიკაცია – 7 სექტემბერი;",
+              "კომპიუტერული მეცნიერება და ხელოვნური ინტელექტი (ინგლისურენოვანი)-8 სექტემბერი;"
+            ]
+          },
+          {
+            "p": "**მეორე ეტაპის მიღებისთვის (14 სექტემბრიდან – 21 სექტემბრის ჩათვლით) გასაუბრება ჩატარდება ქვემოთ მოცემულ ვადებში:**"
+          },
+          {
+            "ul": [
+              "აშშ-ს საგარეო ურთიერთობები (ინგლისურენოვანი) – 22 სექტემბერი",
+              "ციფრულია მედია და კომუნიკაცია – 22 სექტემბერი",
+              "კომპიუტერული მეცნიერება და ხელოვნური ინტელექტი (ინგლისურენოვანი)-23 სექტემბერი."
+            ]
+          },
+          {
+            "p": "ორმაგი ხარისხის სამაგისტრო პროგრამის **“მენეჯმენტი და ინფორმაციული ტექნოლოგიების” გასაუბრების პირობების** და ვადები იხილეთ [ბმულზე](/study/programmes/master/management-information-technologies)"
+          },
+          {
+            "h": "გამოცდა ინგლისურ ენაში"
+          },
+          {
+            "p": "ინგლისურ ენაში გამოცდა უნდა ჩააბაროს ყველა პროგრამის აპლიკანტმა. გამოცდის ჩაბარება შესაძლებელია რეგისტრაციის პარალელურად, ნებისმიერ კანდიდატისთვის სასურველ დღეს – 10:00 საათიდან 20:00 საათამდე, IBSU-ს საგამოცდო ცენტრში."
+          },
+          {
+            "p": "**შენიშვნა:** ინგლისური ენის გამოცდისგან გათავისუფლდებიან აპლიკანტები, რომლებსაც დასრულებული აქვთ ინგლისურენოვანი საგანმანათლებლო პროგრამა ან წარმოადგენენ უცხო ენის ენობრივი კომპეტენციის (B2 დონე) დამადასტურებელ საერთაშორისო სერტიფიკატს."
+          },
+          {
+            "p": "თითოეული გამოცდის/გასაუბრების მინიმალური კომპეტენციის ზღვარი და შეფასების კრიტერიუმები იხ. შესაბამის ბმულზე – [გამოცდის საკითხები](#exam-topics)"
+          },
+          {
+            "h": "შედეგები, გასაჩივრება და ჩარიცხვა"
+          },
+          {
+            "p": "მაგისტრანტობის კანდიდატებთან, რომლებმაც ჩააბარეს შიდა გამოცდები/გაიარეს გასაუბრება (გადალახეს მინიმალური კომპეტენციის ზღვარი), იგზავნება შეტყობინება IBSU-ს სახელით ან/და სია ქვეყნდება ვებ-გვერდზე (პერსონალურ მონაცემთა დაცვით), რეგისტრაციის დასრულებიდან სამი დღის ვადაში."
+          },
+          {
+            "p": "შიდა გამოცდების შედეგების გამოცხადების შემდეგ, მაგისტრანტობის კანდიდატს შეუძლია გაასაჩივროს შეფასების შედეგები, გამოქვეყნებიდან სამი დღის ვადაში."
+          },
+          {
+            "p": "გასაჩივრების პროცედურების დასრულების შემდეგ გამოვლინდება მაგისტრატურაში ჩასარიცხ კანდიდატთა ვინაობა, რომლებმაც საერთო სამაგისტრო გამოცდისა და IBSU-ს შიდა გამოცდების შედეგების საფუძველზე უფლება მოიპოვეს სწავლა გააგრძელონ IBSU-ს შესაბამის მაგისტრატურის საგანმანათლებლო პროგრამაზე."
+          },
+          {
+            "p": "მაგისტრატურაში ჩარიცხვა ფორმდება რექტორის ერთიანი აქტით, რომელიც გამოიცემა მაგისტრატურაში მისაღები საერთო სამაგისტრო გამოცდისა და IBSU-ს შიდა გამოცდების შედეგების მიხედვით შედგენილი რანჟირების დოკუმენტის საფუძველზე და მაგისტრანტობის კანდიდატთან ხელშეკრულების გაფორმების შემდეგ."
+          },
+          {
+            "p": "მაგისტრანტობის კანდიდატი, რომელიც არ გააფორმებს ხელშეკრულებას, IBSU-ში არ ჩაირიცხება და მის ადგილს დაიკავებს რანჟირების დოკუმენტით დაგროვებული ქულების რაოდენობის მიხედვით მომდევნო კანდიდატი."
+          },
+          {
+            "p": "**საბუთების მიღება იწარმოებს შემდეგ მისამართზე:** ქ. თბილისი, დავით აღმაშენებლის ხეივანი, მე-13 კმ. #2, A კორპუსი, პირველი სართული, ოთახი # 111"
+          },
+          {
+            "h": "არარეზიდენტებისთვის"
+          },
+          {
+            "p": "საერთო სამაგისტრო გამოცდების გავლის გარეშე სწავლა, ამ წესის შესაბამისად დასაშვებია:"
+          },
+          {
+            "ul": [
+              "ა) მაგისტრანტობის კანდიდატებისათვის, რომლებმაც უცხო ქვეყანაში მიიღეს შესაბამისი უმაღლესი განათლების აკადემიური ხარისხის დამადასტურებელი დოკუმენტი;",
+              "ბ) უცხო ქვეყნის მოქალაქეებისათვის (გარდა ერთობლივი უმაღლესი საგანმანათლებლო პროგრამის მონაწილე სტუდენტებისა), რომლებიც სწავლობენ/სწავლობდნენ და მიღებული აქვთ კრედიტები/კვალიფიკაცია უცხო ქვეყანაში ამ ქვეყნის კანონმდებლობის შესაბამისად აღიარებული უმაღლესი საგანმანათლებლო დაწესებულების მაგისტრატურაში;",
+              "ბ 1 ) საქართველოს მოქალაქეებისათვის (გარდა ერთობლივი უმაღლესი საგანმანათლებლო პროგრამის მონაწილე სტუდენტებისა და გაცვლითი საგანმანათლებლო პროგრამის მონაწილე სტუდენტებისა), რომლებიც ერთ-ერთი სემესტრის განმავლობაში არანაკლებ 75 დღისაცხოვრობენ/ცხოვრობდნენ, სწავლობენ/სწავლობდნენ და მიღებული აქვთ კრედიტები/კვალიფიკაცია უცხო ქვეყანაში ამ ქვეყნის კანონმდებლობის შესაბამისად აღიარებული უმაღლესი საგანმანათლებლო დაწესებულების მაგისტრატურაში; (იხილეთ ზემოთ მითითებული წესის მე-2 მუხლის მე-9 პუნქტის „დ1 “ ქვეპუნქტით განსაზღვრული მოთხოვნები)",
+              "გ) მაგისტრანტობის კანდიდატებისათვის, რომლებიც უმაღლეს საგანმანათლებლო დაწესებულებაში ჩაირიცხნენ ერთიანი ეროვნული გამოცდების გავლის გარეშე სწავლის უფლების შესაბამისად; (იხილეთ ზემოთ მითითებული წესის მე-2 მუხლის პირველი პუნქტი);",
+              "დ) უცხო ქვეყნის მოქალაქეებისათვის, რომლებმაც საქართველოს უმაღლეს საგანმანათლებლო დაწესებულებაში სწავლის გაგრძელების უფლება მოიპოვეს „უმაღლესი განათლების შესახებ“ საქართველოს კანონის ამოქმედებამდე და აქვთ საქართველოში გაცემული სახელმწიფოს მიერ აღიარებული უმაღლესი განათლების დამადასტურებელი დოკუმენტი."
+            ]
+          },
+          {
+            "p": "უცხო ქვეყნის მოქალაქეთათვის ინფორმაცია ხელმისაწვდომია საერთაშორისო ურთიერთობების დეპარტამენტის ვებგვერდზე – [საერთაშორისო ურთიერთობები](/international)"
+          }
+        ],
+        "en": [
+          {
+            "p": "Applications and supporting documents from candidates seeking admission to IBSU’s master’s degree programs for the 2027-2028 academic year will be accepted in the summer of 2027. The exact application dates will be announced at a later stage."
+          },
+          {
+            "p": "Transfers from other universities will be conducted in accordance with the procedures established by Georgian legislation."
+          },
+          {
+            "p": "Registration for the second stage will proceed only if vacant spots remain following the completion of the first stage."
+          },
+          {
+            "h": "Required Documents"
+          },
+          {
+            "p": "Candidates applying for admission to the IBSU Master’s program must submit the following documentation:"
+          },
+          {
+            "ul": [
+              "Application addressed to the Rector (completed on-site)",
+              "Copy of identity document (ID card or passport)",
+              "Original or notarized copy of the Bachelor’s degree diploma or an equivalent academic degree certificate (temporarily, a certificate of degree conferral issued by the institution may be accepted within a reasonable timeframe)",
+              "Copy of military registration document (applicable only to individuals subject to military registration under Georgian law)",
+              "Electronic version of a photograph (3/4)",
+              "Unified Master’s Exam test-taker card (printout from www.naec.ge)",
+              "Unified Master’s Exam results (printout from www.naec.ge)",
+              "International certificate verifying foreign language competence (B2 level), if applicable"
+            ]
+          },
+          {
+            "p": "**Requirements for Georgian MA applicants:**"
+          },
+          {
+            "ul": [
+              "Bachelor’s degree or equivalent academic degree",
+              "Successful completion of the unified master’s examination",
+              "Special examination (interview) in the language of the program instruction",
+              "B2 level intra-university test in a foreign language",
+              "Passing the English language exam",
+              "50%"
+            ]
+          },
+          {
+            "sub": "Please note!"
+          },
+          {
+            "ul": [
+              "In case of equal scores in the interview, under competition conditions, the master’s candidate’s GPA will be taken into consideration.",
+              "The Master’s degree candidate is exempt from taking the English language proficiency exam and/or the obligation to submit a corresponding certificate if they have received their full general education and/or higher education at any level of study in English, as verified by submitting an international certificate confirming the B2 level;- such as a school-leaving certificate, certificate, diploma, and diploma supplement."
+            ]
+          },
+          {
+            "h": "Internal University Exams and Interviews"
+          },
+          {
+            "sub": "University Master’s Exam"
+          },
+          {
+            "p": "The exam in the field of study will be conducted for the following programs: Law; Educational Administration; Educational Administration (English-language); Marketing (English-language); Management (English-language); Finance (English-language); Finance and International Relations (English-language)"
+          },
+          {
+            "p": "The exams will be held concurrently with the registration process, on any day preferred by the master’s candidate, from 10:00 to 20:00, at the IBSU Examination Center."
+          },
+          {
+            "sub": "University Master’s Interview"
+          },
+          {
+            "p": "Interviews will be conducted for the following programs: US Foreign Relations (English-language); Digital Media and Communication; Computer Science and Artificial Intelligence (English-language)."
+          },
+          {
+            "p": "**For Stage I Admissions (August 25 – September 4):**"
+          },
+          {
+            "ul": [
+              "US Foreign Relations (English-language): September 7",
+              "Digital Media and Communication: September 7",
+              "Computer Science and Artificial Intelligence (English-language): September 8"
+            ]
+          },
+          {
+            "p": "**For Stage II Admissions (September 14 – September 21):**"
+          },
+          {
+            "ul": [
+              "US Foreign Relations (English-language): September 22",
+              "Digital Media and Communication: September 22",
+              "Computer Science and Artificial Intelligence (English-language): September 23"
+            ]
+          },
+          {
+            "p": "For the double degree master’s program “Management and Information Technologies”, see the interview conditions and dates [on its page](/study/programmes/master/management-information-technologies)."
+          },
+          {
+            "h": "English Language Exam"
+          },
+          {
+            "p": "All program applicants must take the English language exam. The exam can be taken concurrently with the registration process, on any day preferred by the candidate, from 10:00 to 20:00, at the IBSU Examination Center."
+          },
+          {
+            "p": "Note: Applicants are exempt from the English language exam if they have completed an English-language educational program or submit an international certificate verifying foreign language competence (B2 level)."
+          },
+          {
+            "p": "For the minimum competency threshold and evaluation criteria for each exam/interview, please visit the following link: [IBSU Interview Topics](#exam-topics)."
+          },
+          {
+            "h": "Results, Appeals, and Enrollment"
+          },
+          {
+            "p": "Master’s candidates who pass the internal exams/interviews (surpass the minimum competency threshold) will receive a notification on behalf of IBSU and/or the list will be published on the website (in compliance with personal data protection) within three days after the completion of registration."
+          },
+          {
+            "p": "Following the announcement of internal exam results, candidates may appeal the evaluation results within three days of publication."
+          },
+          {
+            "p": "Upon completion of the appeal procedures, successful candidates eligible to continue their studies in the respective IBSU Master’s program based on the Unified Master’s Exam and IBSU internal exam results will be identified."
+          },
+          {
+            "p": "Enrollment is finalized through a unified act issued by the Rector based on the ranking document compiled from the exam results, and subsequent signing of an agreement with the candidate."
+          },
+          {
+            "p": "A candidate who fails to sign the agreement will not be enrolled at IBSU, and their spot will be filled by the next candidate in line according to the ranking score."
+          },
+          {
+            "p": "**Address for Document Submission:** 13th km, David Agmashenebeli Alley, #2, Building A, 1st Floor, Room #111, Tbilisi"
+          },
+          {
+            "h": "For non-residents"
+          },
+          {
+            "p": "This rule states that studying without passing the general master’s exams is permitted:"
+          },
+          {
+            "ul": [
+              "a) for candidates seeking master’s degrees who have received documentation from a foreign higher educational institution attesting to their academic standing;",
+              "b) for foreign nationals who, with the exception of those enrolled in joint higher education programs, studied abroad and obtained credits or qualifications toward a master’s degree from a higher education institution accredited by this country’s laws;",
+              "b 1 ) For Georgian citizens enrolled in master’s degree programs at higher education institutions recognized by this country’s laws, who have lived, studied, and received credits or qualifications abroad for at least 75 days during one semester (excluding students in exchange programs and joint higher education programs); (See the requirements defined by the subsection D1; of Article 2, Clause 9 of the above-mentioned rule)",
+              "c) for master’s degree candidates who were enrolled in a higher educational institution without passing the unified national exams in accordance with the right to study; (see the first paragraph of Article 2 of the above-mentioned rule);",
+              "d) for foreign nationals who, prior to the enactment of Georgia’s Law On Higher Education were granted permission to continue their education at a higher education institution in Georgia and possess a document attesting to their completion of higher education that has been approved by the state of Georgia."
+            ]
+          },
+          {
+            "p": "Click the link for more information about foreign student admissions – [International Relations Office](/international)"
+          }
+        ]
+      },
+      "catalogues": {
+        "ka": [
+          {
+            "title": "ქართულენოვანი პროგრამები",
+            "href": "https://ibsu.edu.ge/storage/2026/09/ქართულენოვანი-პროგრამები-ქართულად.pdf"
+          },
+          {
+            "title": "ინგლისურენოვანი პროგრამები",
+            "href": "https://ibsu.edu.ge/storage/2026/09/ინგლისურენოვანი-პროგრამები-ქართულად.pdf"
+          }
+        ],
+        "en": [
+          {
+            "title": "Georgian-taught programs",
+            "href": "https://ibsu.edu.ge/storage/2026/09/ქართულენოვანი-პროგრამები-ინგლისურად.pdf"
+          },
+          {
+            "title": "English-taught programs",
+            "href": "https://ibsu.edu.ge/storage/2026/09/ინგლისურენოვანი-პროგრამები-ინგლისურად.pdf"
+          }
+        ]
+      },
+      "examTopics": {
+        "ka": [
+          {
+            "title": "აშშ-ს საგარეო ურთიერთობები",
+            "href": "https://ibsu.edu.ge/storage/2026/05/US_Foreign_Affairs-exam-topics.docx"
+          },
+          {
+            "title": "ციფრული მედია და კომუნიკაცია (ქართულენოვანი)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/ციფრული-მედია-და-კომუნიკაცია.docx"
+          },
+          {
+            "title": "სამართალი",
+            "href": "https://ibsu.edu.ge/storage/2026/07/სამართალი.doc"
+          },
+          {
+            "title": "განათლების ადმინისტრირება (ქართული სექტორი)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/განათლების-ადმინისტრირება.docx"
+          },
+          {
+            "title": "განათლების ადმინისტრირება (ინგლისური სექტორი)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/განათლების-ადმინისტრირება.docx"
+          },
+          {
+            "title": "კომპიუტერული მეცნიერება",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Computer-Science-exam-topics-1.docx"
+          },
+          {
+            "title": "მარკეტინგი",
+            "href": "https://ibsu.edu.ge/storage/2026/05/Masters-Entrance-Topics-.docx"
+          },
+          {
+            "title": "საერთაშორისო ურთიერთობები",
+            "href": "https://ibsu.edu.ge/storage/2026/06/MA-Exam-Topics-Literature-2026-2.docx"
+          },
+          {
+            "title": "მენეჯმენტი და ინფორმაციული ტექნოლოგიები",
+            "href": "https://ibsu.edu.ge/storage/2026/05/ორმაგი-დიპლომი.docx"
+          },
+          {
+            "title": "ფინანსები (ინგლისური სექტორი)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/ფინანსები.docx"
+          },
+          {
+            "title": "ფინანსები (ქართული სექტორი)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/ფინანსები.docx"
+          },
+          {
+            "title": "მენეჯმენტი",
+            "href": "https://ibsu.edu.ge/storage/2026/05/მენეჯმენტი-MA-თემები-შიდა-გამოცდისთვის.docx"
+          }
+        ],
+        "en": [
+          {
+            "title": "US Foreign Affairs",
+            "href": "https://ibsu.edu.ge/storage/2026/07/US-Foreign-Affairs.docx"
+          },
+          {
+            "title": "Digital Media and Communication (Georgian-taught)",
+            "href": "https://ibsu.edu.ge/storage/2026/05/ციფრული-მედია-და-კომუნიკაცია-გამოცდის-თემები.docx"
+          },
+          {
+            "title": "Law (Georgian-taught)",
+            "href": "https://ibsu.edu.ge/storage/2026/05/საგამოცდო-ნიმუშები-სამართალი.doc"
+          },
+          {
+            "title": "Education Administration (Georgian-taught)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Education-Administration.docx"
+          },
+          {
+            "title": "Education Administration (English-taught)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Education-Administration.docx"
+          },
+          {
+            "title": "Computer Science",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Computer-Science.docx"
+          },
+          {
+            "title": "Marketing",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Marketing.docx"
+          },
+          {
+            "title": "International Relations",
+            "href": "https://ibsu.edu.ge/storage/2026/07/International-Relations.docx"
+          },
+          {
+            "title": "Management & Computer Science",
+            "href": "https://ibsu.edu.ge/storage/2026/07/management-and-computer-science.docx"
+          },
+          {
+            "title": "Finance (English-taight)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Finance.docx"
+          },
+          {
+            "title": "Finance (Georgian-tought)",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Finance.docx"
+          },
+          {
+            "title": "Management",
+            "href": "https://ibsu.edu.ge/storage/2026/07/Management.docx"
+          }
+        ]
+      },
+      "feesNote": {
+        "ka": "IBSU-ს კურსდამთავრებულებისთვის სამაგისტრო პროგრამაზე სწავლის წლიური საფასური 3000 ლარს შეადგენს.",
+        "en": "For IBSU graduates, the annual tuition fee for master’s degree programs is GEL 3,000 per academic year."
+      }
+    }
+  }
+]

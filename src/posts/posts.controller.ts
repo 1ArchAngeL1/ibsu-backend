@@ -60,6 +60,8 @@ export class PostsController {
       search: query.search,
       limit: query.limit ? Number(query.limit) : undefined,
       skip: query.skip ? Number(query.skip) : undefined,
+      type: query.type,
+      facets: query.facets === "1",
     });
   }
 
