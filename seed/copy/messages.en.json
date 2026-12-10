@@ -3467,6 +3467,16 @@
         "note": "Participation in the conference is free.",
         "sent": "Thank you — your abstract has been received. The scientific committee will be in touch by email.",
         "orEmail": "Or email your abstract to the research coordination office at <mail>{email}</mail>."
+      },
+      "registration": {
+        "button": "Registration",
+        "close": "Close",
+        "file": "Choose a file",
+        "uploading": "Uploading…",
+        "replace": "Choose another file",
+        "tooLarge": "The file is larger than 10 MB.",
+        "fileType": "Upload a PDF or a Word (doc, docx) file.",
+        "uploadFailed": "The file could not be uploaded — please try again."
       }
     },
     "researchJournals": {

@@ -6,6 +6,8 @@ import {
 } from "@nestjs/common";
 import { InjectModel } from "@nestjs/mongoose";
 import type { Model } from "mongoose";
+import { randomUUID } from "node:crypto";
+import { StorageService } from "../storage/storage.service";
 import {
   FormSubmission,
   type FormSubmissionDocument,
@@ -26,6 +28,20 @@ const MAX_LINE = 300;
 const MAX_TEXT = 5000;
 /** How many rows a table may carry. */
 const MAX_ROWS = 40;
+/** An uploaded file: 10 MB, and only what an abstract or a paper is written in. */
+export const MAX_FILE_BYTES = 10 * 1024 * 1024;
+const FILE_TYPES: { ext: string; mime: string; magic: number[] }[] = [
+  { ext: ".pdf", mime: "application/pdf", magic: [0x25, 0x50, 0x44, 0x46] }, // %PDF
+  { ext: ".docx", mime: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", magic: [0x50, 0x4b, 0x03, 0x04] }, // a zip
+  { ext: ".doc", mime: "application/msword", magic: [0xd0, 0xcf, 0x11, 0xe0] }, // OLE
+];
+
+export interface UploadedForm {
+  originalname: string;
+  mimetype: string;
+  size: number;
+  buffer: Buffer;
+}
 
 /**
  * Submissions from one address, per form, inside the window. Generous for
@@ -50,6 +66,7 @@ export class FormsService implements OnModuleInit {
   constructor(
     @InjectModel(FormSubmission.name) private readonly submissions: Model<FormSubmissionDocument>,
     @InjectModel(ContentRecord.name) private readonly records: Model<ContentRecordDocument>,
+    private readonly storage: StorageService,
   ) {}
 
   onModuleInit() {
@@ -120,10 +137,43 @@ export class FormsService implements OnModuleInit {
     }
   }
 
+  /**
+   * One file for a form's `file` field: an abstract, a paper.
+   *
+   * Taken only for a form that has such a field, only PDF or Word — the
+   * extension, the type the browser gave, and the file's own first bytes
+   * must all say so — and at most MAX_FILE_BYTES. It is stored under
+   * `forms/<form>/<year>/<month>/<random>/<name>`, an address nobody can
+   * guess, and the answer that follows carries that address (`value`).
+   */
+  async upload(id: string, file: UploadedForm | undefined): Promise<{ url: string; name: string; size: number }> {
+    const form = this.definition(id);
+    const takesFiles = form.fields.some((f) => f.kind === "file");
+    if (!takesFiles) throw new BadRequestException("This form takes no files.");
+    if (!file || !file.buffer?.length) throw new BadRequestException("No file was sent.");
+    if (file.size > MAX_FILE_BYTES) throw new BadRequestException("too-large");
+    const lower = file.originalname.toLowerCase();
+    const type = FILE_TYPES.find(
+      (t) => lower.endsWith(t.ext) && t.magic.every((byte, i) => file.buffer[i] === byte),
+    );
+    if (!type) throw new BadRequestException("file-type");
+    const safe =
+      file.originalname
+        .normalize("NFKD")
+        .replace(/[^\w.\-]+/g, "-")
+        .replace(/-+/g, "-")
+        .replace(/^[-.]+/, "")
+        .slice(-80) || `file${type.ext}`;
+    const now = new Date();
+    const key = `forms/${id}/${now.getUTCFullYear()}/${String(now.getUTCMonth() + 1).padStart(2, "0")}/${randomUUID()}/${safe}`;
+    const url = await this.storage.put(key, file.buffer, type.mime);
+    return { url, name: file.originalname, size: file.size };
+  }
+
   async submit(id: string, input: unknown, locale: string): Promise<{ ok: true }> {
     const form = await this.resolved(id);
     const errors: Record<string, string> = {};
-    const data = this.clean(form.fields, input, errors);
+    const data = this.clean(form.fields, input, errors, "", id);
     if (Object.keys(errors).length > 0) {
       throw new BadRequestException({ message: "Some answers need another look.", errors });
     }
@@ -143,13 +193,14 @@ export class FormsService implements OnModuleInit {
     input: unknown,
     errors: Record<string, string>,
     prefix = "",
+    formId = "",
   ): Record<string, unknown> {
     const source = (input && typeof input === "object" ? input : {}) as Record<string, unknown>;
     const out: Record<string, unknown> = {};
     for (const field of fields) {
       const path = `${prefix}${field.name}`;
       if (field.kind === "group") {
-        out[field.name] = this.clean(field.fields, source[field.name], errors, `${path}.`);
+        out[field.name] = this.clean(field.fields, source[field.name], errors, `${path}.`, formId);
       } else if (field.kind === "rows") {
         const rows = Array.isArray(source[field.name]) ? (source[field.name] as unknown[]) : [];
         const kept = rows
@@ -161,9 +212,9 @@ export class FormsService implements OnModuleInit {
             ),
           );
         if (field.required && kept.length === 0) errors[path] = "required";
-        out[field.name] = kept.map((row, i) => this.clean(field.columns, row, errors, `${path}.${i}.`));
+        out[field.name] = kept.map((row, i) => this.clean(field.columns, row, errors, `${path}.${i}.`, formId));
       } else {
-        const value = this.value(field, source[field.name]);
+        const value = this.value(field, source[field.name], formId);
         if (value === null) {
           errors[path] = "invalid";
         } else if (value === "" && field.required) {
@@ -176,7 +227,7 @@ export class FormsService implements OnModuleInit {
   }
 
   /** One value, cleaned; `null` when it is present but not acceptable. */
-  private value(field: InputDef, raw: unknown): string | null {
+  private value(field: InputDef, raw: unknown, formId = ""): string | null {
     if (raw === undefined || raw === null) return "";
     if (typeof raw !== "string" && typeof raw !== "number") return null;
     const text = String(raw).trim();
@@ -196,6 +247,10 @@ export class FormsService implements OnModuleInit {
       case "select":
       case "radio":
         return field.options?.some((o) => o.value === text) ? text : null;
+      case "file":
+        // only a file this API stored for this form (`upload`) — never an
+        // address someone typed
+        return text.startsWith(this.storage.publicUrl(`forms/${formId}/`)) ? text : null;
       default:
         return text;
     }

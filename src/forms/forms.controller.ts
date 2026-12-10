@@ -10,14 +10,17 @@ import {
   Patch,
   Post,
   Query,
+  UploadedFile,
+  UseInterceptors,
 } from "@nestjs/common";
+import { FileInterceptor } from "@nestjs/platform-express";
 import { ConfigService } from "@nestjs/config";
 import { timingSafeEqual } from "node:crypto";
 import { Public } from "../common/decorators/public.decorator";
 import { Roles } from "../common/decorators/roles.decorator";
 import type { AppConfig } from "../config/configuration";
 import { SUBMISSION_STATUSES, type SubmissionStatus } from "../schemas/form-submission.schema";
-import { FormsService } from "./forms.service";
+import { FormsService, MAX_FILE_BYTES, type UploadedForm } from "./forms.service";
 
 /**
  * The application forms (src/forms/definitions.ts).
@@ -61,6 +64,30 @@ export class FormsController {
     this.forms.definition(id); // 404 before anything is counted
     this.forms.limit(id, (client ?? "").slice(0, 64) || "unknown");
     return this.forms.submit(id, body?.data, body?.locale ?? "ka");
+  }
+
+  /**
+   * A file for a form's upload field, sent before the answer that names it.
+   * The same gate as an answer: only through the website, and counted
+   * against the same address (under its own key, so a few uploads do not
+   * use up the answer itself).
+   */
+  @Post("site/forms/:id/files")
+  @Public()
+  @UseInterceptors(FileInterceptor("file", { limits: { fileSize: MAX_FILE_BYTES, files: 1 } }))
+  async upload(
+    @Param("id") id: string,
+    @UploadedFile() file: UploadedForm | undefined,
+    @Headers("x-site-secret") secret: string | undefined,
+    @Headers("x-client-ip") client: string | undefined,
+  ) {
+    const expected = this.config.get("app", { infer: true }).previewSecret;
+    if (!secret || !same(secret, expected)) {
+      throw new ForbiddenException("Forms are answered through the website.");
+    }
+    this.forms.definition(id);
+    this.forms.limit(`${id}#files`, (client ?? "").slice(0, 64) || "unknown");
+    return this.forms.upload(id, file);
   }
 
   @Get("forms")

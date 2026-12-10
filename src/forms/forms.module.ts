@@ -3,6 +3,7 @@ import { MongooseModule } from "@nestjs/mongoose";
 import { FormSubmission, FormSubmissionSchema } from "../schemas/form-submission.schema";
 import { ContentRecord, ContentRecordSchema } from "../schemas/content-record.schema";
 import { FormsService } from "./forms.service";
+import { StorageService } from "../storage/storage.service";
 import { FormsController } from "./forms.controller";
 
 @Module({
@@ -13,7 +14,7 @@ import { FormsController } from "./forms.controller";
       { name: ContentRecord.name, schema: ContentRecordSchema },
     ]),
   ],
-  providers: [FormsService],
+  providers: [FormsService, StorageService],
   controllers: [FormsController],
 })
 export class FormsModule {}

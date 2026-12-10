@@ -32,9 +32,14 @@ export interface Option {
 export interface InputDef {
   name: string;
   label: L;
-  kind: "text" | "email" | "tel" | "number" | "date" | "time" | "textarea" | "select" | "radio";
+  kind: "text" | "email" | "tel" | "number" | "date" | "time" | "textarea" | "select" | "radio" | "file";
   required?: boolean;
   options?: Option[];
+  /**
+   * `file` only: the extensions the input offers (".pdf,.doc,.docx"). The
+   * API takes PDF and Word files whatever this says — see FILE_TYPES.
+   */
+  accept?: string;
   /** options read at request time instead of written here */
   optionsFrom?: "clubs" | "schools";
   placeholder?: L;
@@ -295,5 +300,262 @@ export const FORMS: FormDef[] = [
     },
   },
 ];
+
+/* ------------------------------------------------------------------ */
+/* The conferences' registration forms                                  */
+
+/**
+ * Each conference's registration, as its old page asked for it (10.12,
+ * client: "a registration button in the page's navigation bar that opens
+ * a modal with the same inputs as it was"). The fields are the old
+ * forms' — Contact Form 7, Fluent Forms and ARForms on ibsu.edu.ge and the
+ * two sub-sites — with their labels as written there, in English on the
+ * Georgian pages too where the old form was English there; a `*` on the
+ * old label is `required` here. An upload is a `file` field: the site
+ * sends the file first (FormsService.upload) and the answer carries its
+ * address.
+ *
+ * The answers land beside the clubs' in the admin (Applications), under
+ * each form's title. Nothing is mailed: the organisers read them there.
+ */
+const en = (text: string): L => ({ ka: text, en: text });
+const ABSTRACT = ".pdf,.doc,.docx";
+const YES_NO: Option[] = [
+  { value: "yes", label: { ka: "Yes", en: "Yes" } },
+  { value: "no", label: { ka: "No", en: "No" } },
+];
+const thanks: L = {
+  ka: "გმადლობთ — რეგისტრაცია მიღებულია. ორგანიზატორები დაგიკავშირდებიან ელ-ფოსტით.",
+  en: "Thank you — your registration has been received. The organisers will be in touch by email.",
+};
+const submit: L = { ka: "გაგზავნა", en: "Submit" };
+
+export const CONFERENCE_FORMS: FormDef[] = [
+  {
+    // CF7 #45803 on /research/scientific-conferences/american-studies/
+    id: "conf-american-studies",
+    title: { ka: "რეგისტრაცია — ამერიკისმცოდნეობის კონფერენცია", en: "Registration — American Studies Conference" },
+    intro: { ka: "", en: "" },
+    fields: [
+      { name: "name", label: en("Name"), kind: "text", required: req },
+      { name: "surname", label: en("Surname"), kind: "text", required: req },
+      { name: "email", label: en("Email"), kind: "email", required: req },
+      {
+        name: "coAuthors",
+        label: en("Co-Author(s) Name (List the names of ALL co-author(s) name, Separate each person with a comma (,)."),
+        kind: "text",
+        required: req,
+      },
+      { name: "coAuthorsAttending", label: en("Will the co-author(s) be attending the conference?"), kind: "radio", options: YES_NO },
+      { name: "title", label: en("Title of Paper"), kind: "text", required: req },
+      {
+        name: "affiliation",
+        label: en("Institutional Affiliation (What is the name of the institution, School, University you're CURRENTLY associated with?"),
+        kind: "text",
+        required: req,
+      },
+      { name: "country", label: en("Country"), kind: "text", required: req },
+      {
+        name: "abstract",
+        label: en("Upload Abstract File (Should be in following formats (docx. doc. or pdf )"),
+        kind: "file",
+        accept: ABSTRACT,
+        required: req,
+      },
+    ],
+    submit,
+    thanks,
+  },
+  {
+    // CF7 #45813 (Georgian page) / #45816 (English page); the Georgian one
+    // asked for one more address and only Word files, so it is the fuller
+    // of the two that is kept, with PDF allowed as the English one did
+    id: "conf-student",
+    title: { ka: "რეგისტრაცია — სტუდენტური კონფერენცია", en: "Registration — Student Conference" },
+    intro: { ka: "", en: "" },
+    fields: [
+      { name: "name", label: { ka: "სახელი, გვარი", en: "Name, Surname" }, kind: "text", required: req },
+      { name: "university", label: { ka: "უნივერსიტეტის დასახელება (სადაც სწავლობთ)", en: "Name of Your University" }, kind: "text", required: req },
+      {
+        name: "level",
+        label: {
+          ka: "რომელი საფეხურის სტუდენტი ხართ (ბაკალავრიატი, მაგისტრატურა, დოქტორანტურა)",
+          en: "Are You a BA, MA, or PhD Student?",
+        },
+        kind: "text",
+        required: req,
+      },
+      { name: "school", label: { ka: "სკოლა (ფაკულტეტი)", en: "School (Faculty)" }, kind: "text", required: req },
+      { name: "programme", label: { ka: "პროგრამა", en: "Program" }, kind: "text", required: req },
+      { name: "title", label: { ka: "მოხსენების სათაური", en: "Name of Your Article" }, kind: "text", required: req },
+      {
+        name: "supervisor",
+        label: { ka: "მეცნიერ-ხელმძღვანელის სახელი, გვარი, სტატუსი", en: "Name, Surname, Status of Scientist-Head" },
+        kind: "text",
+        required: req,
+      },
+      { name: "email", label: { ka: "ელ-ფოსტა", en: "Email" }, kind: "email", required: req },
+      {
+        name: "emailAuthors",
+        label: {
+          ka: "ელ-ფოსტა (სავალდებულოა ავტორისა და თანაავტორის ელ-ფოსტის მითითება)",
+          en: "Email (the author's and co-author's addresses are required)",
+        },
+        kind: "text",
+        required: req,
+      },
+      { name: "mobile", label: { ka: "მობილური", en: "Mobile" }, kind: "tel", required: req },
+      {
+        name: "abstract",
+        label: { ka: "აბსტრაქტის ატვირთვა (მითითებულ ფორმატში - MS Word)", en: "Upload Abstract (docx. doc. or pdf )" },
+        kind: "file",
+        accept: ABSTRACT,
+        required: req,
+      },
+    ],
+    submit,
+    thanks,
+  },
+  {
+    // Fluent Forms #12, "Contact Form Halc Conference"
+    id: "conf-halc",
+    title: { ka: "რეგისტრაცია — HALC-ის კონფერენცია", en: "Registration — HALC Conference" },
+    intro: { ka: "", en: "" },
+    fields: [
+      { name: "firstName", label: en("First Name"), kind: "text", required: req },
+      { name: "lastName", label: en("Last Name"), kind: "text", required: req },
+      { name: "email", label: en("Email"), kind: "email", required: req },
+      { name: "subject", label: en("Subject"), kind: "text" },
+      { name: "message", label: en("Message"), kind: "textarea", required: req },
+    ],
+    submit,
+    thanks,
+  },
+  {
+    // CF7 #62652 on /interc/submission/
+    id: "conf-young-researchers",
+    title: { ka: "რეგისტრაცია — INTERC", en: "Registration — INTERC" },
+    intro: { ka: "", en: "" },
+    fields: [
+      { name: "name", label: en("Name and Surname"), kind: "text", required: req },
+      { name: "email", label: en("Email"), kind: "email", required: req },
+      {
+        name: "field",
+        label: en("Choose your field that best approximates the subject matter of your submission"),
+        kind: "select",
+        required: req,
+        options: [
+          { value: "social", label: en("Social Sciences and Humanities") },
+          { value: "business", label: en("Business and Economics") },
+          { value: "science", label: en("Science, Technology, and Engineering") },
+          {
+            value: "education",
+            label: en("Education (Teaching language, pedagogy, education management, higher education, etc.)"),
+          },
+        ],
+      },
+      {
+        name: "language",
+        label: en("Language of presentation"),
+        kind: "select",
+        required: req,
+        options: [
+          { value: "en", label: en("English") },
+          { value: "ka", label: en("Georgian") },
+        ],
+      },
+      {
+        name: "affiliation",
+        label: en("Institutional Affiliation (What is the name of the institution, School, University you're CURRENTLY associated with?)"),
+        kind: "text",
+        required: req,
+      },
+      { name: "country", label: en("Country"), kind: "text", required: req },
+      { name: "abstract", label: en("Upload Abstract (docx. doc. or pdf )"), kind: "file", accept: ABSTRACT, required: req },
+    ],
+    submit,
+    thanks,
+  },
+  {
+    // ARForms "Silkroad Conference Registration", silkroad.ibsu.edu.ge/registration/
+    id: "conf-silk-road",
+    title: { ka: "Silkroad Conference Registration", en: "Silkroad Conference Registration" },
+    intro: {
+      ka: "ასევე შეგიძლიათ გამოაგზავნოთ აბსტრაქტები ელ-ფოსტაზე: silkroad@ibsu.edu.ge",
+      en: "You can also send your abstracts directly to the e-mail address: silkroad@ibsu.edu.ge",
+    },
+    fields: [
+      { name: "name", label: en("Name"), kind: "text", required: req },
+      { name: "surname", label: en("Surname"), kind: "text", required: req },
+      { name: "email", label: en("Email"), kind: "email", required: req },
+      {
+        name: "coAuthors",
+        label: en("Co-Author(s) Name (List the names of ALL co-author(s) name, Separate each person with a comma (,)."),
+        kind: "textarea",
+      },
+      { name: "coAuthorEmail", label: en("Alternative (Co-Author's) email"), kind: "text" },
+      { name: "coAuthorsAttending", label: en("Will the co-author(s) be attending the conference?"), kind: "radio", options: YES_NO },
+      { name: "title", label: en("Title of Paper"), kind: "text" },
+      {
+        name: "affiliation",
+        label: en("Institutional Affiliation (What is the name of the institution, School, University you're CURRENTLY associated with?"),
+        kind: "textarea",
+        required: req,
+      },
+      { name: "field", label: en("Choose your field that best approximates the subject matter of your submission"), kind: "text" },
+      { name: "country", label: en("Country"), kind: "text" },
+      { name: "abstract", label: en("Upload Abstract File (Should be in following formats (docx. doc. or pdf )"), kind: "file", accept: ABSTRACT, required: req },
+      { name: "paper", label: en("Upload Full Paper (Should be in following formats (docx. doc. or pdf )"), kind: "file", accept: ABSTRACT, required: req },
+    ],
+    submit,
+    thanks,
+  },
+  {
+    // the "create an account" form behind ircelt.ibsu.edu.ge's Abstract
+    // Submission (WP Abstracts), with the abstract it was for
+    id: "conf-irceelt",
+    title: en("IRCEELT-2026 Registration & Abstract Submission"),
+    intro: { ka: "", en: "" },
+    fields: [
+      {
+        name: "salutation",
+        label: en("Title"),
+        kind: "select",
+        required: req,
+        options: ["Mr", "Mrs", "Dr", "Prof"].map((t) => ({ value: t, label: en(t) })),
+      },
+      { name: "firstName", label: en("First Name"), kind: "text", required: req },
+      { name: "lastName", label: en("Last Name"), kind: "text", required: req },
+      { name: "email", label: en("Email"), kind: "email", required: req },
+      { name: "organization", label: en("Organization (Institutional Affiliation)"), kind: "text", required: req },
+      {
+        name: "participation",
+        label: en("Type of Participation"),
+        kind: "select",
+        required: req,
+        options: [
+          { value: "in-person", label: en("In person") },
+          { value: "virtual", label: en("Virtual") },
+        ],
+      },
+      {
+        name: "day",
+        label: en("When do want to present your paper"),
+        kind: "select",
+        required: req,
+        options: [
+          { value: "day1-in-person", label: en("Day 1 (In Person)") },
+          { value: "day2-in-person", label: en("Day 2 (In Person)") },
+          { value: "day2-virtual", label: en("Day 2 (Virtual)") },
+        ],
+      },
+      { name: "abstract", label: en("Abstract"), kind: "file", accept: ABSTRACT, required: req },
+    ],
+    submit,
+    thanks,
+  },
+];
+
+FORMS.push(...CONFERENCE_FORMS);
 
 export const FORM_IDS = FORMS.map((f) => f.id);
