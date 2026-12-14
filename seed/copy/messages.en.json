@@ -2089,7 +2089,7 @@
     },
     "library": {
       "crumb": "Library",
-      "title": "The library, going digital",
+      "title": "Library",
       "lede": "The University Library has carried every learning resource since 1995 — now turning a traditional reading room into a modern digital information centre for students, researchers and faculty alike.",
       "about": {
         "heading": "About the library",
@@ -2236,6 +2236,33 @@
         },
         "links": {
           "heading": "Useful links"
+        }
+      },
+      "regulations": {
+        "title": "Library Regulations",
+        "intro": {
+          "title": "1. Library Regulations",
+          "text": "This regulation was developed in accordance with the Law of Georgia on Library Affairs, the General Scheme of the Georgian National Library and the university’s internal standard. This document defines the general regulations of the library, its functions and rights, rules for the resources management, information on the maintenance / development of funds, norms for electronic databases, functions and responsibilities of the structural units of the library, staff job descriptions."
+        },
+        "general": {
+          "title": "2. General provision",
+          "text": "2.1 The International Black Sea University’s Library is an educational unit that provides bachelor, masters, doctoral students and academic staff with all types of print and electronic resources. The library has all the necessary educational resources since the University was established (1995), possessing up to 25,000 items of print and up to 700 electronic resources.\n\n2.2 The library is equipped with all the necessary technical means which makes the learning process flexible and convenient.\n\n2.3 The International Black Sea University Library is a structural unit of the University that operates within the framework of the University’s goals of and under corresponding state regulations.\n\n2.4 The library provides the reader with all the necessary information through the web-site ([https://www.ibsu.edu.ge/library/](/library)) and a Facebook page ([https://www.facebook.com/IBSU-Library-909482809159651](https://www.facebook.com/IBSU-Library-909482809159651)).\n\n2.5 The library serves the students, academic or administrative staff of the International Black Sea University and contributes to its development."
+        },
+        "goals": {
+          "title": "2.6 Objectives of the Library",
+          "text": "2.6 The purpose of the library is to facilitate the development of the learning process.\n\n2.7 Introduce and develop modern research methods.\n\n2.8 Transform the traditional library environment into a modern digital information center, where students, researchers and all interested parties will be able to benefit from the library’s resources.\n\n2.9 The purpose of the library is to cooperate with library associations at the national or international levels, to exchange resources and to follow the relevant updates on a regular basis.\n\n2.10 The long-term goal of the library is to create a new, international standard library space which will be fully equipped with all the necessary materials and technical means."
+        },
+        "functions": {
+          "title": "3. Functions of the Library",
+          "text": "3.1 Organize, place and publish collections in the library fund.\n\n3.2 Creating an appropriate, innovative environment to facilitate the learning process.\n\n3.3 Provide adequate services to readers during critical periods (unforeseen political-social distress, accidents, pandemics, etc.).\n\n3.4 Providing readers with new updates regarding the library affairs through both – Facebook and the web-site.\n\n3.5 Cooperating with library associations, both within the country and abroad, in order to share knowledge and experience.\n\n3.6 Registering and writing off amortized and unused literature.\n\n3.7 Replacement of lost or unusable literature with relevant items.\n\n3.8 Digitization of required training materials for training purposes only for internal users.\n\n3.9 Quick processing of literature, making inventory, inclusion in the e-catalog and convenient placement.\n\n3.10 Classification of the Fund according to the internationally recognized Dewey Classification.\n\n3.11 Continuous updating / enrichment of funds to match training syllabi.\n\n3.12 Procurement of relevant scientific journals and databases for learning, introduction to the public, conducting trainings."
+        },
+        "structure": {
+          "title": "4. Library structure",
+          "text": "The library has a librarian appointed by the rector.\n\nLibrarian – staff required to catalog and work in the library service if necessary.\n\nAssistant – A part-time student who works part-time and studies library business.\n\nCopier / Scanner Unit – responsible for digitizing or reproducing resources to simplify the learning process by following the appropriate rules."
+        },
+        "budget": {
+          "title": "5. Library budget",
+          "text": "At the beginning of each academic year, the head of the library presents the necessary budget for the next academic year to the rector of the university and the management team.\n\nThe budget submitted by the head of the library is specified and approved by the higher authorities."
         }
       }
     },
