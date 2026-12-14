@@ -2093,13 +2093,9 @@
       "lede": "The University Library has carried every learning resource since 1995 — now turning a traditional reading room into a modern digital information centre for students, researchers and faculty alike.",
       "about": {
         "heading": "About the library",
-        "body": [
-          "The University Library is an educational unit that meets the needs of students, master's and doctoral candidates and every category of faculty — in both printed and digital form.",
-          "Since the University was founded in 1995 it has held all the resources teaching depends on, and it is equipped with the material and technical base that keeps the learning process flexible and convenient. The library operates within the goals of the University and the framework of national law, and reaches its readers through its website and Facebook page."
-        ],
         "stats": {
           "print": {
-            "value": "28,000",
+            "value": "18,000",
             "label": "print units in the collection"
           },
           "digital": {
@@ -2111,163 +2107,19 @@
             "label": "serving readers since"
           }
         },
-        "note": {
-          "kicker": "Who it serves",
-          "title": "One library, every reader",
-          "body": "A structural unit of the University, supporting teaching, learning and research across the community.",
-          "items": [
-            "Undergraduate & graduate students",
-            "Master's & doctoral candidates",
-            "Academic & administrative staff"
-          ]
-        }
-      },
-      "goals": {
-        "heading": "What we're building toward",
-        "intro": "The library's purpose is to support teaching as it develops — and, in the long run, to become a fully-equipped library space built to international standards.",
-        "items": {
-          "teaching": {
-            "title": "Support the teaching process",
-            "body": "Resources, materials and an environment built to move the University's teaching forward."
-          },
-          "research": {
-            "title": "Advance modern research",
-            "body": "Introducing and developing contemporary methods of research for students and scholars."
-          },
-          "digital": {
-            "title": "Become a digital centre",
-            "body": "Turning the traditional library into a modern digital information centre where every resource is within reach."
-          },
-          "partners": {
-            "title": "Partner & exchange",
-            "body": "Working with library associations at home and abroad to share resources and stay at the centre of what's new."
-          },
-          "service": {
-            "title": "Adequate service, always",
-            "body": "Even in critical periods — disruption, emergencies, a pandemic — readers stay served with adequate support."
-          },
-          "space": {
-            "title": "A space to international standard",
-            "body": "The long-term goal: a new library space, fully equipped with the material and technical base it needs."
-          }
-        }
+        "text": "The International Black Sea University’s Library is an educational unit that provides bachelor, masters, doctoral students and academic staff with all types of print and electronic resources. The library has all the necessary educational resources since the University was established (1995), possessing up to 18 000 items of print and around 2000 electronic resources.",
+        "hoursLabel": "Working hours:",
+        "hours": "Monday-Friday – 09:00 – 20:00\nSaturday – 10:00 – 18:00",
+        "regulations": "Library Regulations",
+        "rulesPdf": "Rules for using the library"
       },
       "services": {
-        "heading": "Services & resources",
-        "intro": "From the electronic catalogue to scientific databases and digitisation — the everyday services that connect readers to the collection.",
         "catalogue": {
           "tag": "Search the collection",
           "title": "Electronic catalogue",
           "body": "Browse and find what the library holds — classified by the internationally recognised Dewey system and kept current with the syllabi.",
           "cta": "Open the catalogue"
-        },
-        "items": {
-          "readers": {
-            "title": "Reader services",
-            "body": "In-person help, borrowing and an environment built to support the way you study."
-          },
-          "databases": {
-            "title": "Scientific databases",
-            "body": "Subscribed journals and research bases, with trainings to help the community use them."
-          },
-          "digitisation": {
-            "title": "Digitisation",
-            "body": "Course materials digitised for teaching purposes, available to internal users."
-          },
-          "copy": {
-            "title": "Copy & scan",
-            "body": "Reproduction and scanning to make working with the collection simpler."
-          }
         }
-      },
-      "functions": {
-        "heading": "What the library does",
-        "items": {
-          "collection": {
-            "kicker": "01 — Collection",
-            "title": "Collections & cataloguing",
-            "points": [
-              "Organise, place and publish the collections held in the fund.",
-              "Process literature quickly, re-inventory it and enter it into the e-catalogue.",
-              "Classify the fund by the internationally recognised Dewey system."
-            ]
-          },
-          "access": {
-            "kicker": "02 — Access",
-            "title": "Access & service",
-            "points": [
-              "Create an innovative environment that supports the teaching process.",
-              "Keep readers served with adequate services even in critical periods.",
-              "Inform readers of what's happening via the website and Facebook."
-            ]
-          },
-          "growth": {
-            "kicker": "03 — Growth",
-            "title": "Growth & standards",
-            "points": [
-              "Continuously update and enrich the funds to match course syllabi.",
-              "Acquire scientific journals and databases, and run trainings on them.",
-              "Account for worn literature and replace lost or unusable units."
-            ]
-          }
-        }
-      },
-      "regulations": {
-        "kicker": "Governance",
-        "heading": "Library regulations",
-        "body": "The library's regulations set out its general provisions, functions and rights, the rules for managing resources, the care and growth of its funds, and the duties of its structural units and staff.",
-        "basis": [
-          "Georgian Law on Librarianship",
-          "The National Library's general scheme",
-          "IBSU's internal university standard"
-        ],
-        "chapters": {
-          "general": {
-            "title": "General provisions",
-            "body": [
-              "The University Library is an educational structure that meets the needs of students, master's and doctoral candidates and all categories of faculty, with both printed and digital resources. Since the University's founding in 1995 it has held every necessary learning resource — up to 28,000 print units and around 2,000 digital resources.",
-              "It is equipped with the material and technical base that keeps the learning process flexible and convenient, operates within the University's goals and national legislation, and serves students, lecturers and academic and administrative staff alike."
-            ]
-          },
-          "functions": {
-            "title": "Functions & duties",
-            "points": [
-              "Organise and publish the collections, and create an innovative environment for teaching.",
-              "Process and re-inventory literature, enter it into the e-catalogue and classify it by Dewey.",
-              "Continuously update the funds to match syllabi; acquire journals and databases and train the community.",
-              "Digitise needed materials for teaching, for internal users only.",
-              "Account for worn literature and replace lost or unusable units; keep readers served in critical periods."
-            ]
-          },
-          "structure": {
-            "title": "Structure",
-            "roles": {
-              "head": {
-                "name": "Head of the library",
-                "text": "appointed by the Rector."
-              },
-              "librarian": {
-                "name": "Librarian",
-                "text": "handles cataloguing and reader service as needed."
-              },
-              "assistant": {
-                "name": "Assistant",
-                "text": "a part-time student who works and learns librarianship."
-              },
-              "copy": {
-                "name": "Copy / scan unit",
-                "text": "digitises and reproduces resources to simplify teaching."
-              }
-            }
-          },
-          "budget": {
-            "title": "Budget",
-            "body": [
-              "At the start of each academic year the head of the library presents the budget needed for the year ahead to the Rector and the management team. That budget is then refined and approved by the University's governing bodies."
-            ]
-          }
-        },
-        "pdf": "Usage rules (PDF)"
       }
     },
     "librarySection": {
@@ -2283,97 +2135,67 @@
         "trainings": "Trainings",
         "ask": "Ask a librarian"
       },
-      "common": {
-        "questions": "In case of further questions, write to us"
-      },
       "rules": {
         "title": "Rules of use",
-        "intro": "When using library resources, readers must follow the library rules, avoid disturbing other users and not interfere with the normal functioning of the library.",
+        "intro": "When using library resources, readers must follow the library rules, avoid disturbing other users, and not interfere with the normal functioning of the library.",
         "items": [
-          "Switch mobile phones and other devices to silent mode before entering the reading room",
-          "Do not bring food into the reading room, except bottled water",
-          "Avoid making noise in the reading room",
-          "To use library resources (except electronic resources), contact the library staff",
-          "Use the group study area for discussions",
-          "Do not leave personal belongings in the library after leaving the reading room. The library is not responsible for any lost items",
-          "When returning a book, please contact the library staff; it is not allowed to return books to the shelves yourself",
-          "You may use the printer and scanner with the help of a librarian for up to 3 (three) pages per day"
+          "Switch mobile phones and other devices to silent mode before entering the reading room;",
+          "Do not bring food into the reading room, except bottled water;",
+          "Avoid making noise in the reading room;",
+          "For using library resources (except electronic resources), contact the library staff;",
+          "Use the group study area for discussions;",
+          "Do not leave personal belongings in the library after leaving the reading room. The library is not responsible for any lost items;",
+          "When returning a book, please contact the library staff. It is not allowed to return books to the shelves on your own;",
+          "You may use the printer and scanner with the help of a librarian for up to 3 (three) pages per day."
         ]
       },
       "reservation": {
         "title": "Book reservation and borrowing",
-        "intro": "You can reserve and borrow books either in person or electronically.",
+        "intro": "You can reserve and borrow books either in person or electronically:",
         "inPerson": {
           "title": "In-person reservation",
           "body": "Visit the library, and the librarian will provide detailed information on:",
           "points": [
-            "Whether the book you are interested in is available",
-            "Whether you are eligible to borrow the book",
-            "The duration for which you can borrow the book",
-            "If the book is not in the library collection, it may be obtained through the [Interlibrary Loan Service](/library/interlibrary-loan-service)"
+            "Whether the book you are interested in is available;",
+            "Whether you are eligible to borrow the book;",
+            "The duration for which you can borrow the book;",
+            "If the book is not available in the library collection, it may be obtained through the Interlibrary Loan Service."
           ]
         },
         "online": {
           "title": "Electronic book request",
-          "body": [
-            "You can also use the electronic book reservation and ordering service.",
-            "Please send your request to the library’s email address."
-          ]
+          "text": "Please send your request to the following email address: [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge)"
         }
       },
       "interlibrary": {
         "title": "Interlibrary loan service",
-        "body": [
-          "If the material you request is not available in our library, you can use the Interlibrary Loan Service: books are brought from partner libraries and made available in our library for on-site use for **one week**.",
-          "Please note that rare items or single-copy materials are not eligible for this service. In all other cases, the requested literature will be available."
-        ],
-        "request": {
-          "title": "How to request a book",
-          "body": [
-            "To use the interlibrary service, readers complete the online form.",
-            "The requested materials are held for the reader for **2 days** from the date of notification."
-          ],
-          "form": "Fill in the online form"
-        },
-        "note": "Please write the book’s author and title in the language you want to read it in."
+        "note": "Please write the book’s author and title in the language you want to read it in.",
+        "text": "If the requested material is not available in our library, you can use the Interlibrary Loan Service. This means that books are brought from partner libraries and made available in our library for on-site use for one week. Please note that rare items or single-copy materials are not eligible for this service. In all other cases, the requested literature will be available.",
+        "form": "To use the interlibrary service, readers must complete the [**Online form.**](https://forms.gle/UZExGbtHmAvWaaQQ9)",
+        "hold": "The requested materials will be held for the reader for 2 days from the date of notification.",
+        "questions": "In case of additional questions, contact us at the e-mail address: [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge)"
       },
       "groupRoom": {
         "title": "Group study room",
         "items": [
           "The Group Study Room is available for reservation and use in the Reading Hall of the International Black Sea University Library.",
-          "The Group Study Room is available to university representatives, academic staff, students and administrative staff.",
-          "The room may be reserved by **two groups** at a time. Each group must have a minimum of two and a maximum of six members.",
-          "The room may be used for a maximum of **three hours** per day.",
-          "The Group Study Room is available **by prior reservation only**."
+          "The Group Study Room is available to university representatives, academic staff, students, and administrative staff.",
+          "The room may be reserved for two group at a time. Each group must consist of a minimum of two and a maximum of six members.",
+          "The room may be used for a maximum of three hours per day.",
+          "The Group Study Room is available by prior reservation only."
         ],
         "book": {
-          "title": "Book the room",
-          "body": [
-            "To reserve the room, please complete the booking form.",
-            "Booking confirmation and related information will be sent to the email address you give in the form."
-          ],
-          "form": "Booking form"
+          "text": "To reserve this service, please complete the **[Booking Form.](https://forms.gle/1QmjLjenvrgoaT4C7)**",
+          "info": "Booking confirmation and related information will be sent to the email address provided in the form."
         },
-        "note": "Please note that all group members must leave their ID cards with the librarian before they start working in the room."
+        "note": "Please note that all group members must leave their ID cards with the librarian before beginning their work in the room."
       },
       "trainings": {
         "title": "Trainings",
-        "heading": "For academic staff and students",
-        "intro": "The library offers a range of training sessions for academic staff and students to help them make effective use of library resources and services. Interested participants can register for the following sessions:",
-        "kicker": "Training · 1 hour",
-        "labels": {
-          "duration": "Duration",
-          "time": "Time",
-          "contents": "Contents",
-          "registration": "Registration",
-          "register": "Registration form"
-        },
+        "heading": "For Academic Staff and Students",
+        "intro": "The Library offers a range of training sessions for academic staff and students to help them make effective use of library resources and services. Interested participants can register for the following training sessions:",
         "general": {
-          "title": "General training: using library services and resources",
-          "body": [
-            "Access to information about library resources and services enables students, researchers and academic staff to independently, quickly and easily locate the educational and scientific literature they need, including books and scholarly articles.",
-            "The training aims to promote the effective use of library resources and services in order to enhance the quality of teaching, learning and research."
-          ],
+          "title": "General Training: Using Library Services and Resources",
           "duration": "1 hour",
           "time": "After registering, you will receive a notification inviting you to choose a convenient time for the training.",
           "contents": [
@@ -2381,38 +2203,33 @@
             "The electronic catalogue and how to use it",
             "Scientific electronic databases"
           ],
-          "registration": "To participate in the training, please complete the registration form."
+          "text": "Access to information about library resources and services enables students, researchers, and academic staff to independently, quickly, and easily locate the educational and scientific literature they need, including books and scholarly articles.\n\n**Training Purpose:** To promote the effective use of library resources and services in order to enhance the quality of teaching, learning, and research.",
+          "durationLabel": "Duration:",
+          "timeLabel": "Time:",
+          "contentsLabel": "Training Contents:",
+          "register": "To participate in the training, please complete the [**Registration Form**.](https://forms.gle/BDzeUCdqWTZjmfYS8)"
         },
         "databases": {
-          "title": "Training: using scientific electronic databases",
-          "body": [
-            "Access to scientific electronic databases promotes the dissemination and sharing of contemporary scientific knowledge and research findings, strengthens the integration of research and teaching, and contributes to improving the quality of teaching and learning.",
-            "The training aims to develop participants’ skills in using the search tools of scientific electronic databases, so that they can independently identify, select and use relevant academic and scientific sources."
-          ],
+          "title": "Training: Using Scientific Electronic Databases",
           "duration": "1 hour",
-          "registration": "To take part, registration in advance is required. Interested participants complete the registration form, in which they can choose one or more scientific electronic databases."
+          "text": "Access to scientific electronic databases promotes the dissemination and sharing of contemporary scientific knowledge and research findings, strengthens the integration of research and teaching, and contributes to improving the quality of teaching and learning.\n\nTraining Purpose: To develop participants skills in using the search tools available in scientific electronic databases, enabling them to independently identify, select, and use relevant academic and scientific information sources.",
+          "durationLabel": "Duration:",
+          "registrationLabel": "Registration:",
+          "register": "In order to participate in the training, it is necessary to register in advance. Interested participants are asked to complete the **[Registration Form](https://forms.gle/ojr6fqZ9yLV7x1aL8).**\n\nThe form allows participants to select one or more scientific electronic databases.",
+          "questions": "In case of additional questions, contact us at the e-mail address: [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge)"
         }
       },
       "ask": {
         "title": "Ask a librarian",
-        "body": [
-          "For any questions about the library — including resource usage, extending loan periods and accessing international academic databases — feel free to write to us at [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge).",
-          "You will receive a response after your request is processed, and if necessary, a meeting with a librarian will be arranged."
-        ],
-        "email": "Email",
-        "phone": "Phone",
-        "phoneValue": "+995 322 800 064 (ext. 178)"
+        "text": "For any questions related to the library- including resource usage, extending loan periods, and accessing international academic databases – feel free to contact us via email at: [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge)\n\nYou will receive a response after your request is processed, and if necessary, a meeting with a librarian will be arranged.",
+        "phoneLine": "You can also contact us for more information on the phone number: [+995 32 2 800 064 (178)](tel:+995322800064)"
       },
       "databases": {
         "title": "Scientific databases",
         "access": {
           "heading": "Access to international scientific databases",
-          "body": [
-            "The electronic databases available through the library include a wide range of peer-reviewed academic journals across various disciplines. Most of these journals are indexed in **Thomson Reuters (Clarivate Analytics) and Scopus**, which ensures their high academic quality and international credibility.",
-            "**Access to international scientific databases** is available directly through the university network, without any authorisation.",
-            "If you wish to access these resources **remotely (off-campus)**, please contact the library at [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge) — we will send you the instructions to activate remote access."
-          ],
-          "video": "Off-campus access to the scientific databases"
+          "video": "Off-campus access to the scientific databases",
+          "text": "The electronic databases available through the library include a wide range of peer-reviewed academic journals across various disciplines.\n\nIt is noteworthy that most of these journals are indexed in Thomson Reuters (Clarivate Analytics) and Scopus, which ensures their high academic quality and international credibility.\n\n**Access to international scientific databases** is available directly through the university network without any authorization.\n\n**If you wish to access these resources remotely (off-campus), please contact the library at [library@ibsu.edu.ge](mailto:library@ibsu.edu.ge) — we will provide you with the necessary instructions to activate remote access.**"
         },
         "list": {
           "heading": "Available databases"
