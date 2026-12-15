@@ -5316,6 +5316,50 @@
         "limit": "Too many applications from here. Please try again in a few minutes.",
         "note": "required fields"
       }
+    },
+    "government": {
+      "title": "Management",
+      "cards": {
+        "rector": "Rector",
+        "administration": "Administration"
+      },
+      "rector": {
+        "title": "LETTER FROM THE RECTOR",
+        "heading": "Letter to IBSU Alumni!",
+        "text": "Greetings!\n\nMy name is Luka Kavtelishvili, and I am the Rector of International Black Sea University.\n\nI would like to address you as IBSU alumni and express how proud we are of each and every one of you. Your successes and professional achievements are part of IBSU’s history and contribute to its growing legacy. We are proud that being an IBSU graduate is an integral part of your educational and professional journey, and we believe that our shared history will continue to be shaped by many more achievements in the years ahead.\n\nOne of our key strengths is our international environment. International exchange programmes, partnerships with universities across the world, and engagement in the global academic community are among the opportunities you had during your studies at IBSU. Your international experiences, exposure to different cultures, and the professional networks you developed played an important role in your academic and personal growth.\n\nAnother important part of your academic experience was the opportunity to learn from highly qualified Georgian and international lecturers. Their knowledge, expertise, and diverse perspectives helped you connect theoretical knowledge with practical application and gain an understanding of international standards, providing a strong foundation for the development of your professional competencies.\n\nWe also place great importance on technological advances and a commitment to continuous development. During your studies at IBSU, you had the opportunity to explore emerging technologies, engage in innovative initiatives, and put new ideas into practice. We believe that this experience continues to play an important role in your professional careers, as success in today’s world requires lifelong learning and the ability to adapt to change.\n\nIBSU alumni remain an integral part of the University community. We want your relationship with the University to extend beyond graduation and for IBSU to remain a place where you can discover new opportunities, strengthen professional connections, and share your knowledge and experience.\n\nThank you for making IBSU part of your academic journey. I wish you continued success in your professional endeavours and look forward to seeing our relationship grow in the years to come.",
+        "signature": "Luka Kavtelishvili\nRector of IBSU"
+      },
+      "administration": {
+        "title": "Administration",
+        "cards": {
+          "prorectors": "Vice-Rectors",
+          "departments": "Administration Departments",
+          "schools": "Schools",
+          "services": "Administration Services",
+          "centers": "Centers",
+          "library": "Library"
+        },
+        "departments": {
+          "title": "Departments",
+          "text": "Department of Student & Alumni Development\nTel: +995 32 2 800 064 (110)\nE-mail: dsad@ibsu.edu.ge\nRoom: A112\n\nDepartment of International Relations\nTel: +995 32 2 800 064 (165)\nE-mail: iro@ibsu.edu.ge\nRoom: A215\n\nFinance Department\nTel: +995 32 2 800 064 (103)\nE-mail: finance@ibsu.edu.ge\nRoom: A111\n\nProcurement\nTel: +995 32 2 800 064 (103)\nE-mail: procurement@ibsu.edu.ge\nRoom: A110\n\nLogistics Department & Security\nTel: +995 32 2 800 064 (200)\nE-mail: logistics@ibsu.edu.ge\nRoom: A510\n\nMarketing & Public Relations Department\nTel: +995 32 2 800 064 (195)\nE-mail: pr@ibsu.edu.ge\nRoom: A104"
+        },
+        "schools": {
+          "title": "Schools",
+          "text": "SCHOOL OF BUSINESS\nDean of the School: Marika Nikolaishvili\nE-mail: bm@ibsu.edu.ge\nT: +995 32 2 800 064 (114)\nRoom: A313\n\nLAW AND STATE GOVERNANCE SCHOOL\nDean of the School: Ioseb Vardzelashvili\nE-mail: lawfaculty@ibsu.edu.ge\nT: +995 32 2 800 064 (118)\nRoom: A312\n\nSCHOOL OF EDUCATION, HUMANITIES AND SOCIAL SCIENCES\nDean of the school: Tamar Shioshvili\nE-mail: ssfaculty@ibsu.edu.ge\nT: +995 32 2 800 064 (118)\nRoom: A302\n\nSCHOOL OF COMPUTER SCIENCE AND ARCHITECTURE\nDean of the School: Marina Razmadze\nE-mail: scsa@ibsu.edu.ge\nT: +995 32 2 800 064 (173)\nRoom: A325\n\nMEDICINE SCHOOL\nDean of the School: Nana Nikolaishvili\nE-mail: nana.nikolaishvili@ibsu.edu.ge\nT: +995 32 2 800 064"
+        },
+        "services": {
+          "title": "Administrative Services",
+          "text": "Student Services & Registry Office\nT: +995 32 2 800 064 (130)\nE-mail: studentaffairs@ibsu.edu.ge\nRoom: A208\n\nLearning Process Monitoring Office\nT: +995 32 2 800 064 (104)\nE-mail: study@ibsu.edu.ge\nRoom: A111\n\nOffice of Student Extracurricular Activities\nT: +995 32 2 800 064 (174)\nE-mail: ecs@ibsu.edu.ge\nRoom: A112\n\nStudent Financial Services Office\nT: +995 32 2 800 064 (126 ; 311)\nE-mail: finance@ibsu.edu.ge\nRoom: A111\n\nAlumni Relations Office\nT: +995 32 2 800 064 (105)\nE-mail: alumni@ibsu.edu.ge\nRoom: A112\n\nCareer Planning and Development Service\nT: +995 32 2 800 064 (192)\nE-mail: careerplanning@ibsu.edu.ge\nRoom: A114\n\nStrategic Development Service\nT: +995 32 2 800 064 (173)\nE-mail: strategy@ibsu.edu.ge\nRoom: A209\n\nHuman Resources Management and Development Service\nT: +995 32 2 800 064 (123)\nE-mail: hr@ibsu.edu.ge\nRoom: A217\n\nAffairs/Case Management Service\nT: +995 32 2 800 064 (157)\nE-mail: info@ibsu.edu.ge\nRoom: A210\n\nInformation Technology Service\nT: +995 32 2 800 064 (127)\nE-mail: itdepartment@ibsu.edu.ge\nRoom: A105\n\nResearch Promotion & Project Management Service\nT: +995 32 2 800 064 (121)\nE-mail: research@ibsu.edu.ge\nRoom: A219\n\nLegal Service\nT: +995 32 2 800 064 (144)\nE-mail: legaloffice@ibsu.edu.ge\nRoom: A110\n\nQuality Assurance Service\nT: +995 32 2 800 064 (149)\nE-mail: quality@ibsu.edu.ge\nRoom: A213\n\nInternal Quality Assurance Service\nT: +995 32 2 800 064 (149)\nE-mail: quality@ibsu.edu.ge\nRoom: A213\n\nIBSU Academy\nT: +995 32 2 800 064 (207)\nE-mail: training@ibsu.edu.ge\nRoom: A207\n\nInnovation & Entrepreneurship Center\nT: +995 32 2 800 064 (205)\nE-mail: iec@ibsu.edu.ge\nRoom: A205\n\nCleaning Service\nT: +995 32 2 800 064 (170)\nRoom: A510"
+        },
+        "centers": {
+          "title": "Centers",
+          "text": "Language center\nHead of the Center: Ekaterine Archvadze\nE-mail: earchvadze@ibsu.edu.ge\nTel: +995 32 2 800 064 (176)\n\nCenter for Innovation and Entrepreneurship\nHead of Center: Levan Tserekashvili\nE-mail: l.tserekashvili@ibsu.edu.ge\nTel: +995 32 2 800 064\n\nMedia Center\nHead of Center: Giorgi Parkosadze\nE-mail: media@ibsu.edu.ge\nTel: +995 32 2 800 064"
+        },
+        "library": {
+          "title": "Library",
+          "text": "Head of the Library: Sopio Papuashvili\nE-mail: library@ibsu.edu.ge\nT: +995 32 2 800 064 (178)"
+        }
+      }
     }
   }
 }
