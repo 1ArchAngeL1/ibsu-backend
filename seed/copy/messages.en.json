@@ -441,77 +441,6 @@
     "about": {
       "crumb": "About Us",
       "title": "About Us",
-      "lede": "A private research university in Tbilisi since 1995 — Georgia's first English-language institution.",
-      "overview": {
-        "heading": "About the University",
-        "body": [
-          "The International Black Sea University has been engaged in teaching and research since 1995. It is the first English-language institution of higher education in Georgia, delivering programmes at all three levels — bachelor's, master's and doctoral — in both English and Georgian.",
-          "Today the University runs close to 50 accredited educational programmes across five schools and publishes six peer-reviewed academic journals. Teaching draws on local and internationally invited professors in a multicultural, student-centred environment built around transferable skills."
-        ],
-        "pill": "Read the full page"
-      },
-      "facts": {
-        "since": "Years of teaching and research",
-        "programmes": "Accredited programmes",
-        "schools": "Schools in one courtyard",
-        "journals": "Peer-reviewed journals"
-      },
-      "pillars": {
-        "heading": "What the University is built on",
-        "mission": {
-          "title": "Mission, vision & values",
-          "body": "Higher education grounded in the best practice of teaching, learning and research — preparing a qualified, competitive generation with democratic values."
-        },
-        "quality": {
-          "title": "Quality assurance",
-          "body": "Institutional authorisation and the accreditation of every educational programme, safeguarded by the Internal Quality Assurance Service."
-        },
-        "research": {
-          "title": "Research activity",
-          "body": "Six peer-reviewed journals, regular conferences, scholarly books and funded projects — produced across all five schools."
-        },
-        "international": {
-          "title": "International relations",
-          "body": "Admission for international students, Erasmus+ and bilateral exchange, double-degree routes and partners across four continents."
-        },
-        "careers": {
-          "title": "Careers & vacancies",
-          "body": "The Career Service supports students and graduates toward employment, in partnership with local and international employers."
-        },
-        "library": {
-          "title": "The library",
-          "body": "One collection at the heart of the courtyard, serving every school with printed and digital resources."
-        }
-      },
-      "quality": {
-        "heading": "Quality assurance",
-        "pill": "Quality assurance hub",
-        "lede": "The Internal Quality Assurance Service safeguards standards across the University — through institutional authorisation and the accreditation of every educational programme — while the Strategic Development Service plans where the University goes next.",
-        "cards": {
-          "service": {
-            "tag": "Internal service",
-            "title": "Quality Assurance Service",
-            "body": "Coordinates self-evaluation, monitoring and the continuous improvement of teaching and programmes.",
-            "cta": "About the service"
-          },
-          "authorization": {
-            "tag": "Institutional",
-            "title": "Authorisation",
-            "body": "The state recognition that allows the University to operate and award qualifications in Georgia.",
-            "cta": "How authorisation works"
-          },
-          "accreditation": {
-            "tag": "Programme-level",
-            "title": "Accreditation",
-            "body": "Independent confirmation that each programme meets national standards of quality and content.",
-            "cta": "Accredited programmes"
-          }
-        }
-      },
-      "cta": {
-        "heading": "Come and see the place",
-        "label": "Contact us"
-      },
       "tabs": {
         "about": "About us",
         "partners": "International Partners",
@@ -3193,21 +3122,13 @@
       "title": "Events calendar",
       "lede": "What's on across campus — lectures, conferences, workshops, open days and culture.",
       "intro": {
-        "heading": "Upcoming events",
-        "body": [
-          "Everything the University has scheduled, in date order. Conferences, workshops, public lectures, open days and cultural events are all listed here."
-        ]
+        "heading": "Upcoming events"
       },
       "meta": {
         "time": "Time",
         "place": "Place",
         "date": "Date"
-      },
-      "cta": {
-        "heading": "Plan the whole semester",
-        "label": "Academic calendar"
-      },
-      "past": "Past events"
+      }
     },
     "research": {
       "crumb": "Research",
