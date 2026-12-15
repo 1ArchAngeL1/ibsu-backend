@@ -511,6 +511,20 @@
       "cta": {
         "heading": "Come and see the place",
         "label": "Contact us"
+      },
+      "tabs": {
+        "about": "About us",
+        "partners": "International Partners",
+        "documentation": "Documentation",
+        "honorary": "Honorary Doctors"
+      },
+      "cards": {
+        "university": "About University",
+        "mission": "Mission, Vision, Values",
+        "strategy": "Strategy Development",
+        "quality": "Quality Assurance",
+        "research": "Science Activities",
+        "government": "Government"
       }
     },
     "documentation": {
