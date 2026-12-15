@@ -543,132 +543,11 @@
       }
     },
     "aboutQuality": {
-      "crumb": "Quality assurance",
-      "title": "Standards we can prove",
-      "lede": "Quality assurance underpins everything the University does — coordinated by the Internal Quality Assurance Service and confirmed through institutional authorisation and the accreditation of every programme.",
-      "pillars": {
-        "heading": "Three pillars of quality",
-        "lede": "The institutional licence that lets the University operate, the programme-by-programme accreditation that proves each degree meets national standards — and the Strategic Development Service that plans where the University goes next.",
-        "items": [
-          {
-            "title": "Authorisation",
-            "body": "The institutional licence that allows IBSU to operate and award qualifications in Georgia.",
-            "cta": "How it works"
-          },
-          {
-            "title": "Accreditation",
-            "body": "Independent confirmation that each educational programme meets national standards.",
-            "cta": "Programme accreditation"
-          },
-          {
-            "title": "Strategic Development",
-            "body": "Institutional strategic planning — the seven-year strategy, the three-year action plans and the monitoring of both."
-          }
-        ]
-      },
-      "authorization": {
-        "heading": "Authorisation",
-        "tag": "Institutional",
-        "lede": "Authorisation is the state’s confirmation that an institution meets the standards required to deliver higher education and award recognised qualifications in Georgia. IBSU holds institutional authorisation as a higher education institution.",
-        "stats": {
-          "status": {
-            "value": "Authorised",
-            "label": "Higher education institution"
-          },
-          "standards": {
-            "value": "3",
-            "label": "Authorisation standards met"
-          },
-          "agency": {
-            "value": "NCEQE",
-            "label": "National centre for quality"
-          },
-          "since": {
-            "value": "1995",
-            "label": "Operating since"
-          }
-        },
-        "criteria": [
-          {
-            "title": "Mission & resources",
-            "body": "The institution’s mission, governance, finances and material resources are assessed against national standards."
-          },
-          {
-            "title": "Educational programmes",
-            "body": "The capacity to design and deliver quality programmes at every level is reviewed."
-          },
-          {
-            "title": "Staff & students",
-            "body": "Academic staff, student support and the learning environment are evaluated as a whole."
-          },
-          {
-            "title": "External review",
-            "body": "An independent expert panel visits the University and reports to the authorisation council."
-          }
-        ]
-      },
-      "accreditation": {
-        "heading": "Accredited programmes",
-        "pill": "Programme catalogue",
-        "lede": "Where authorisation covers the institution, accreditation covers each educational programme. Every IBSU programme is independently assessed against national standards of content, learning outcomes, staffing and resources — and reaccredited on a cycle.",
-        "cards": {
-          "catalog": {
-            "tag": "Programme-level",
-            "title": "Accredited programmes",
-            "body": "Close to 50 accredited bachelor’s, master’s and doctoral programmes — browse the full catalogue.",
-            "cta": "Open the catalogue"
-          },
-          "schools": {
-            "tag": "Across five schools",
-            "title": "Schools & standards",
-            "body": "Business, law, education & humanities, computing & architecture, and medicine — each accredited in its field.",
-            "cta": "Explore the schools"
-          },
-          "evidence": {
-            "tag": "Evidence",
-            "title": "Self-evaluation & reports",
-            "body": "The self-evaluation reports and documents that support each accreditation decision.",
-            "cta": "See documentation"
-          }
-        }
-      },
-      "strategy": {
-        "heading": "Strategic development",
-        "tag": "Strategic Development Service",
-        "lede": "Quality assurance answers how well the University works today; strategic planning sets where it goes next. The Strategic Development Service manages institutional strategic planning with the involvement of every stakeholder — the seven-year strategy, the three-year action plans and the monitoring of their delivery.",
-        "aimsHeading": "The aim of the service",
-        "aims": [
-          "Manage institutional strategic planning and its related processes with the involvement of all interested parties, guided by the strategic-planning methodology.",
-          "Develop the seven-year strategic-development plan and the three-year action plans, and support, control and monitor their implementation.",
-          "Drive the University’s continuous development by finding and adopting the best modern approaches in education, locally and internationally.",
-          "Carry out the research and data analysis the University needs to function."
-        ],
-        "functionsHeading": "Functions of the service",
-        "functions": [
-          "In agreement with the structural units and schools, define and develop the strategic-planning methodology.",
-          "Develop the monitoring mechanisms for the strategic and action plans.",
-          "Define the University’s mission, vision and values with the involvement of interested parties.",
-          "Organise the processes needed for strategic planning in line with the authorisation standards for higher-education institutions.",
-          "Develop the draft University action plan with stakeholder involvement, in line with the requirements of Georgian law.",
-          "Support the structural units’/schools’ development of their action plans in line with the University’s normative documentation.",
-          "Oversee how the University’s structural units and schools deliver the strategic and action plans.",
-          "Develop the reports and documents the strategic and action plans require (action-plan delivery and monitoring reports, and others).",
-          "Modify the strategic and action plans where necessary.",
-          "Coordinate development of the University’s business-continuity plan, involve the relevant structural units, and plan activities for its periodic renewal.",
-          "At the end of each semester, review the activity reports submitted by structural units and, where needed, submit the results to the pro-rector for administration to present to the management board.",
-          "At the end of the academic year, review the annual activity reports from units/schools, on the basis of which — together with the administrative pro-rector — the goals, indicators and activities of the strategic and action plans are evaluated and modified.",
-          "Take part in meetings with University management to discuss the strategic and action plans.",
-          "Where needed, seek out local and international best practice for the strategic and action plans, with the involvement of the relevant units/schools.",
-          "Carry out all additional measures directly or indirectly connected to performing its functions under this regulation.",
-          "The service is authorised — in agreement with the administrative pro-rector and with the involvement of the relevant units and schools — to plan and carry out the activities the University’s strategic planning requires."
-        ],
-        "regulationHeading": "Regulation",
-        "regulation": "Strategic Development Service regulation — full text"
-      },
-      "documents": {
-        "heading": "Quality documents",
-        "pill": "All University documents",
-        "lede": "The regulations and reports that govern quality assurance at the University."
+      "title": "Quality Assurance",
+      "cards": {
+        "office": "QUALITY ASSURANCE OFFICE",
+        "authorization": "AUTHORIZATION",
+        "accreditation": "ACCREDITATION"
       }
     },
     "aboutUniversity": {
@@ -676,165 +555,12 @@
       "text": "International Black Sea University is a legal entity under private law – a limited liability company.\n\nUniversity identification code: 229275405\n\nInternational Black Sea University has been engaged in educational and scientific activities since 1995. The university is the first English-language educational institution in Georgia, which offers programs in both English and Georgian languages at all three levels of education.\n\nCurrently, the university operates 50 bachelor’s, master’s, and doctoral accredited educational programs. Six refereed scientific journals are published.\n\nThe university offers a multicultural, and student-oriented learning environment. The high level of teaching is ensured by local and visiting professors from different countries; educational programs and activities are focused on developing transferable skills.\n\nThe educational process is conducted using modern teaching methods and is based on the latest technologies. In the process of development and implementation of training programs, the role of modern technologies and their impact on the employment market, as well as the need for analytical thinking, teamwork, decision-making, planning and prioritization skills are taken into account.\n\nAs a result, educational programs are focused on the demands of both – local and international employment markets.\n\nIn terms of student and staff exchange, the university cooperates with leading educational institutions of Europe, Asia and America.\n\n**Employment, Student Life and Services**\n\nThe university has more than 20 student clubs of various fields. University students are actively involved in social, cultural and sports activities.\n\nCareer Development Service helps students in career planning. The university has a high rate of employment of its graduates.\n\nThe International Black Sea University has a library. Electronic library databases and electronic resources are also available, providing students with continuous access to high quality educational and scientific materials.\n\n**Grant Policy**\n\nThe university’s grant policy is focused on supporting successful students. It has a variety of internal funding sources. Every year, the number of students with high academic performance who are awarded state training grants, gold medals, is increasing.\n\nClick **[here](/applicants/grants-calculator)** for grant policy details."
     },
     "qualityAuthorization": {
-      "crumb": "Authorisation",
-      "title": "Licensed to teach",
-      "lede": "Authorisation is the state’s confirmation that IBSU meets the standards required to deliver higher education and award recognised qualifications in Georgia.",
-      "overview": {
-        "heading": "Authorisation",
-        "pill": "Back to quality",
-        "lede": "IBSU holds institutional authorisation as a higher education institution, granted after an independent external review against national standards.",
-        "stats": [
-          {
-            "value": "Authorised",
-            "label": "Higher education institution"
-          },
-          {
-            "value": "NCEQE",
-            "label": "National quality centre"
-          },
-          {
-            "value": "Institutional",
-            "label": "Standards met"
-          },
-          {
-            "value": "1995",
-            "label": "Operating since"
-          }
-        ]
-      },
-      "focus": {
-        "heading": "What authorisation assesses",
-        "tag": "01 · Institutional",
-        "items": [
-          {
-            "title": "Mission & resources",
-            "body": "The institution’s mission, governance, finances and material resources."
-          },
-          {
-            "title": "Educational programmes",
-            "body": "The capacity to design and deliver quality programmes at every level."
-          },
-          {
-            "title": "Staff & students",
-            "body": "Academic staff, student support and the learning environment."
-          },
-          {
-            "title": "Governance & integrity",
-            "body": "Effective, fair and transparent governance and ethics."
-          },
-          {
-            "title": "Quality mechanisms",
-            "body": "The internal systems that safeguard and improve quality."
-          },
-          {
-            "title": "External review",
-            "body": "An independent expert panel visits and reports to the council."
-          }
-        ]
-      },
-      "related": {
-        "heading": "Related at IBSU",
-        "pill": "All of quality assurance",
-        "items": {
-          "accreditation": {
-            "title": "Accreditation",
-            "note": "Programme-level recognition that complements authorisation."
-          },
-          "documentation": {
-            "title": "Documentation",
-            "note": "Statutes, regulations and reports."
-          }
-        }
-      },
-      "team": {
-        "heading": "The team",
-        "tag": "Quality",
-        "lede": "The people responsible for quality at the University.",
-        "kicker": "Institutional",
-        "note": "Profiles are illustrative placeholders."
-      }
+      "title": "Authorization",
+      "text": "Limited liability company – International Black Sea University, a legal entity under private law, was founded and started functioning on August 31, 1995, based on license No. 01-17-08/1277 of the Ministry of Education.\n\nIn 2024, the university underwent an external quality assurance process (re-authorization) and was granted university status for a 6-year term by the Authorization Council of Higher Education Institutions of the National Center for Educational Quality Enhancement (NCEQE). The decision (No. MES 8 24 0001627344) was made on December 18, 2024, and came into effect on December 6, 2024.\n\nIn 2011, it passed the process of external quality assurance (authorization) and was awarded the status of a higher educational institution by the decision of June 21, 2011, No. 71 of the Council of Authorization of Educational Institutions of the National Center for Education Quality Enhancement, a legal entity under public law.\n\nIn 2018, it passed re-authorization and was granted the status of a higher educational institution (university) for a period of 6 years by decision No. 93 of the National Center for the Development of Education Quality of the National Center for Education Quality Enhancement."
     },
     "qualityAccreditation": {
-      "crumb": "Accredited programmes",
-      "title": "Every programme, proven",
-      "lede": "Where authorisation covers the institution, accreditation covers each educational programme — independently assessed against national standards and reaccredited on a cycle.",
-      "overview": {
-        "heading": "Accredited programmes",
-        "pill": "Programme catalogue",
-        "lede": "Every IBSU programme is assessed against national standards of content, learning outcomes, staffing and resources.",
-        "stats": [
-          {
-            "value": "50–",
-            "label": "Accredited programmes"
-          },
-          {
-            "value": "3",
-            "label": "Levels: BA · MA · PhD"
-          },
-          {
-            "value": "5",
-            "label": "Schools"
-          },
-          {
-            "value": "Cyclic",
-            "label": "Reaccreditation"
-          }
-        ],
-        "cta": "See all accredited programmes",
-        "back": "Back to quality",
-        "note": "Close to 50 accredited bachelor’s, master’s and doctoral programmes, each with its own accreditation validity date."
-      },
-      "focus": {
-        "heading": "How accreditation works",
-        "tag": "02 · Programme-level",
-        "items": [
-          {
-            "title": "Self-evaluation",
-            "body": "The programme team prepares a self-evaluation against the standards."
-          },
-          {
-            "title": "Documentation",
-            "body": "Curriculum, outcomes, staffing and resources are documented."
-          },
-          {
-            "title": "Expert panel",
-            "body": "An independent panel of peers reviews the programme."
-          },
-          {
-            "title": "Site visit",
-            "body": "The panel visits, meets staff and students, and gathers evidence."
-          },
-          {
-            "title": "Decision",
-            "body": "The accreditation council issues its decision and recommendations."
-          },
-          {
-            "title": "Reaccreditation",
-            "body": "Programmes are reviewed again on a regular cycle."
-          }
-        ]
-      },
-      "related": {
-        "heading": "Related at IBSU",
-        "pill": "All of quality assurance",
-        "items": {
-          "catalog": {
-            "title": "Accredited programmes",
-            "note": "Browse the full catalogue of accredited programmes."
-          },
-          "schools": {
-            "title": "The five schools",
-            "note": "Each school accredited in its field."
-          }
-        }
-      },
-      "team": {
-        "heading": "The team",
-        "tag": "Quality",
-        "lede": "The people responsible for quality at the University.",
-        "kicker": "Programme-level",
-        "note": "Profiles are illustrative placeholders."
-      }
+      "title": "ACCREDITATION",
+      "table": "School | Educational Program | Awarded Qualification | Next accreditation | Duration\n## BACHELOR`s\nBusiness | Accounting and Audit (English) | Bachelor of Business Administration in Accounting | 17/01/2032 | 3 Years\nBusiness | Accounting and Audit | Bachelor of Business Administration in Accounting | 17/01/2032 | 3 Years\nBusiness | Finances (English) | Bachelor of Business Administration in Finances | 17/01/2032 | 3 Years\nBusiness | Finances | Bachelor of Business Administration in Finances | 17/01/2032 | 3 Years\nBusiness | Management (English) | Bachelor of Business Administration in Management | 17/01/2032 | 3 Years\nBusiness | Management | Bachelor of Business Administration in Management | 17/01/2032 | 3 Years\nBusiness | Marketing (English) | Bachelor of Business Administration in Marketing | 17/01/2032 | 3 Years\nBusiness | Marketing | Bachelor of Business Administration in Marketing | 17/01/2032 | 3 Years\nBusiness | Tourism (English) | Bachelor of Business Administration in Tourism | 01/07/2030 | 4 Years\nBusiness | Tourism | Bachelor of Business Administration in Tourism | 01/07/2030 | 4 Years\nComputer Science and Architecture | Architecture (English) | Bachelor of Architecture | 28/12/2028 | 4 Years\nComputer Science and Architecture | Architecture (Georgian) | Bachelor of Architecture | 31/12/2026 | 4 Years\nComputer Science and Architecture | Graphic Design (English) | Bachelor of Graphic Design | 31/12/2030 | 3 Years\nComputer Science and Architecture | Computer Sciences (English) | Bachelor of Computer Science | 31/12/2032 | 4 Years\nComputer Science and Architecture | Computer Sciences | Bachelor of Computer Science | 31/12/2032 | 4 Years\nBusiness | Economics (English) | Bachelor of Economics | 31/12/2028 | 4 Years\nBusiness | Economics | Bachelor of Economics | 31/12/2028 | 4 Years\nEducation, Humanities and Social Sciences | International Relations (English) | Bachelor of International Relations | 31/12/2028 | 4 Years\nEducation, Humanities and Social Sciences | International Relations | Bachelor of International Relations | 31/12/2028 | 4 Years\nLaw and State Governance | Law | Bachelor of Law (LLB) | 01/07/2026 | 4 Years\nLaw and State Governance | Public Administration and State Governance | Bachelor of Public Governance | 28/01/2032 | 3 Years\nEducation, Humanities and Social Sciences | Journalism | Bachelor of Journalism | 01/07/2028 | 4 Years\nEducation, Humanities and Social Sciences | American Studies (English) | Bachelor of American Studies | 31/12/2028 | 4 Years\nEducation, Humanities and Social Sciences | English Philology (English) | Bachelor of Humanities in Philology | 07/02/2030 | 4 Years\nEducation, Humanities and Social Sciences | Public Relations (Georgian) | Bachelor of Public Relations | 04/12/2031 | 3 Years\nEducation, Humanities and Social Sciences | Psychology (Georgian) | Bachelor of Psychology | 31/12/2028 | 4 Years\nEducation, Humanities and Social Sciences | Psychology (English) | Bachelor of Psychology | 31/12/2028 | 4 Years\n## MASTER`s\nBusiness | Finances (English) | Master of Business Administration in Finances | 31/12/2032 | 2 Years\nBusiness | Finances | Master of Business Administration in Finances | 31/12/2032 | 2 Years\nBusiness | Marketing (English) | Master of Business Administration in Marketing | 31/12/2031 | 2 Years\nBusiness | Management (English) | Master of Business Administration in Management | 31/12/2031 | 2 Years\nComputer Science and Architecture | Computer Sciences (English) | Master of Computer Science | 31/12/2032 | 2 Years\nEducation, Humanities and Social Sciences | International Relations (English) | Master of International Relations | 31/12/2028 | 2 Years\nLaw and State Governance | Comparative Business Law | Master of Laws (LLM) | 01/07/2026 | 2 Years\nEducation, Humanities and Social Sciences | US Foreign Affairs (English) | Master of American Studies | 31/12/2028 | 2 Years\nEducation, Humanities and Social Sciences | Education Administration (English) | Master of Education in Education Administration | 01/09/2025 | 2 Years\nEducation, Humanities and Social Sciences | Education Administration | Master of Education Administration | 01/09/2025 | 2 Years\nEducation, Humanities and Social Sciences | Digital Media and Communication (Georgian Language) | Master of Mass Communication | 01/07/2028 | 2 Years\nComputer Science and Architecture | Management and Information Technology (Double degree) | Master of Science in Management and Information Technology (M.Sc.) | 30/09/2028 | 2 Years\n## DOCTORATE\nBusiness | Business Administration (English) | Doctor of Business Administration | 04/12/2031 | At least 3 years\nComputer Science and Architecture | Computer Sciences (English) | Doctor of Computer Science | 31/12/2032 | At least 3 years\nEducation, Humanities and Social Sciences | American Studies (English) | Doctor of American Studies | 31/12/2028 | At least 3 years\nEducation, Humanities and Social Sciences | Education Sciences (English) | Doctor of Education Sciences | 01/09/2025 | At least 3 years\n## TEACHER TRAINING EDUCATIONAL PROGRAM\nEducation, Humanities and Social Sciences | Teacher Training Program (English) | Not Awarded | 01/09/2025 | 1 Year\n## ONE-CYCLE PROGRAM\nMedicine School | Educational Program of Medical Doctor (English) | Medical Doctor | 31/12/2027 | 6 Years"
     },
     "schools": {
       "crumb": "Schools",
@@ -5225,6 +4951,17 @@
     "strategicDevelopment": {
       "title": "Strategic Development",
       "text": "The purpose of the strategic development office is to ensure the organization of institutional strategic planning and related processes. Office Provides information retrieval based on institutional research, for which it maintains an electronic platform for information related to university management; Provides standardization of basic and auxiliary processes and for the continuous development of the University runs an electronic quality management platform (tqm.ibsu.edu.ge), which includes all the main activities of the University;\n\nFor this purpose, office:\n\n- Together with the Electronic Information Systems Service, it ensures the implementation of relevant activities for the development of the University Information Systems;\n\n- Defines and develops the University’s mission and vision, as well as values, with the involvement of its stakeholders;\n\n- Provides processes necessary for strategic planning;\n\n- Ensures the drafting of the University Action Plan in accordance with the requirements of the legislation, including the involvement of stakeholders;\n\n- Provides support for the development of an action plan for structural units;\n\n- Participates in the university budget planning process;\n\n- Provides information on relevant international certifications (such as ISO and EFQM) and offers suggestions regarding improvement of the university management systems to the relevant persons;\n\n- Ensures the implementation of internal audit, if necessary and submits the relevant report to the governing body of the University;\n\n- Ensures the implementation of all additional measures that are directly or indirectly related to the performance of its functions defined by this Regulation.\n\n- Provides coordination for the implementation of the University Business Continuity Plan, conducting relevant activities for planning the testing and annual updating.\n\n- Supervises the implementation of strategic and action plans by the structural units of the University. At the end of each semester, the reports submitted by the structural units are transfered to the top management for further consideration;\n\n- Participates in the University Management Meetings to discuss strategic and action plans (meetings are held periodically, where strategic and action plans are reviewed and updated based on institutional data, according to the Planning-Implementation-Inspection-Development (PDCA) cycle)."
+    },
+    "qualityOffice": {
+      "title": "QUALITY ASSURANCE",
+      "tabs": {
+        "about": "About office",
+        "aims": "Aims",
+        "reports": "Reports"
+      },
+      "about": "The Quality Assurance Office of Ltd International Black Sea University is an independent structural unit which fulfills its functions in accordance with the regulations of the Quality Assurance Office, internal regulations of the University, other internal acts of the University and with current Georgian legislation.\n\nThe Office is oriented to provide an access to the high-quality education based on academic freedom and democratic principles, as well as support students to prepare for the future career, to develop personally and be the active citizens of democratic the society.\n\nA ‘Quality Box’ has been placed in the university foyer to enhance internal quality assurance mechanisms and promote student participation in quality assurance processes. Students can use this box to submit any concerns or issues that need addressing. All submissions are anonymous and are gradually reviewed and addressed. Updates on actions taken in response to submissions are displayed on the notice board above the box.",
+      "aims": "The aim of the Office is to take relevant measures for systematic improvement of the quality of teaching and scientific-research work, to support constant increase of the academic staff’s professional level, to implement and develop modern methods of teaching, learning and evaluation; to carry out institutional research of the university and deliver results to the Rector and responsible people of the University for further consideration, together with appropriate recommendations.\n\nFor the realization of the set-out purposes, the Quality Assurance Office uses “Plan-Do-Check-Act (PDCA)” cycle approach:\n\nThe elaborated quality assurance mechanisms provide the continuous assessment of the University activities and resources to permanently develop them. Evaluation results shall be considered by all management levels of the University and further decisions for the planning and developing of the educational activities in the University shall be made based on these results.\n\nContact information: [quality@ibsu.edu.ge](mailto:quality@ibsu.edu.ge)\n+ 995 32 259 50 08 (132/133)",
+      "reports": "**[The 2018-19 year report](https://ibsu.edu.ge/storage/2020/02/IBSU_R01F02.E_Activity-Report_QA-2018-2019.pdf)**\n\n**[2021-2022 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2021-2022-Ac.Performance-Report.-ALL-Faculties-1.pdf)**\n\n**[2022-2023 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2022-2023.-Academic-performance-report.-GE.-EN.pdf)**\n\n**[2022-2023 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2023-2024-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%A1%E1%83%90%E1%83%A5%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1-%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98-.pdf)**"
     }
   }
 }
