@@ -496,53 +496,48 @@
       }
     },
     "aboutMission": {
-      "title": "Mission, Vision & Values",
-      "lede": "What the University stands for — the mission that shapes its teaching and research, the vision it works towards, and the seven values that guide how IBSU teaches, researches and is governed.",
-      "heading": "Mission & vision",
+      "title": "Mission, Vision, Values",
       "mission": {
-        "kicker": "Mission",
-        "title": "Education built on the best practice in teaching and research",
-        "body": "To offer higher education grounded in the best practice of teaching, learning and research — preparing a qualified, competitive generation with democratic values, matched to the needs of the local and international labour market."
+        "title": "Mission",
+        "body": "The Mission of the International Black Sea University is to offer higher education that is based on the best practices of teaching, learning, and research and to prepare a highly-qualified, competitive generation with democratic values to meet the requirements of the national and international labor market."
       },
       "vision": {
-        "kicker": "Vision",
-        "title": "A modern, international environment built on diversity and equality",
-        "body": "To build a high-quality, innovative, international and modern teaching and research environment founded on diversity and equal rights — one that earns the University both local and international recognition."
+        "title": "Vision",
+        "body": "The Vision of the International Black Sea University is to form a high-quality, innovative, international, and contemporary academic and scientific environment where diversity and equity are fundamental, in order to bring local and international recognition to the university."
       },
       "values": {
-        "intro": "Seven values guide how we teach, research and govern.",
+        "title": "Values",
         "items": {
           "freedom": {
-            "title": "Academic freedom",
-            "body": "A free academic environment that encourages research and the sharing of scholarly experience."
+            "title": "Academic Freedom",
+            "body": "creates a free academic environment, promotes research, shares academic experience, and implements it in teaching."
           },
           "inclusion": {
-            "title": "Inclusiveness",
-            "body": "Respect for each person’s unique abilities; an inclusive setting where education is equally accessible to all."
+            "title": "Inclusion",
+            "body": "respects each person as an individual with unique abilities and values, creates an inclusive study environment for diverse learner needs, where the education is equally available to everyone without any discrimination."
           },
           "equality": {
-            "title": "Equality & diversity",
-            "body": "Respect for human rights and for ethnic, cultural and religious difference, in both Georgian and English."
+            "title": "Equity and Diversity",
+            "body": "respects human rights and values, while admiring the diversity of ethnic, cultural, religious, and international consciousness, creates an equitable environment; offers various educational programs in English and Georgian languages as well as the possibility of learning foreign languages."
           },
           "transparency": {
             "title": "Transparency",
-            "body": "Effective, fair and transparent governance for students and staff alike, upholding ethics and integrity."
+            "body": "effectively manages by creating a just and transparent environment for both students and staff, focuses on team-building, promotes stakeholder engagement, awareness, and mutual respect, preserves the norms of ethics and integrity."
           },
           "innovation": {
             "title": "Innovation",
-            "body": "New academic and scientific methods, fresh approaches and internationalisation, to local and global standards."
+            "body": "considering local and international standards, is focused on introducing educational and scientific innovations, modern methods, new approaches and internationalization."
           },
           "sustainability": {
-            "title": "Sustainable development",
-            "body": "Stable, efficient functioning of the institution, mindful of the goals of sustainable development."
+            "title": "Sustainability",
+            "body": "ensures the sustainable, stable, and efficient function of the institution, considers sustainable development goals."
           },
           "responsibility": {
-            "title": "Social responsibility",
-            "body": "A contribution to civil society and the country, rooted in democratic principles and lifelong learning."
+            "title": "Social Responsibility",
+            "body": "respects democratic and ethical principles, contributes to the development of civil society and the country, while considering social responsibility, lifelong learning and civic needs."
           }
         },
         "fullText": {
-          "kicker": "— full text",
           "body": "The mission, vision and values are set out in the University’s founding documents."
         }
       }
