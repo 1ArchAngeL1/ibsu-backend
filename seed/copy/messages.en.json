@@ -3899,98 +3899,38 @@
     },
     "contact": {
       "crumb": "Contact",
-      "title": "Get in touch",
-      "lede": "One campus, one switchboard, twenty-one departments. Find the office you need, see when we are open, or simply write to us — we will route your message to the right team.",
-      "visit": {
-        "heading": "Visit the campus",
-        "body": [
-          "IBSU sits on the David Aghmashenebeli Alley, on Tbilisi's green northern edge — a single walled courtyard that holds all five schools, the library and the administration."
-        ]
+      "title": "Contact",
+      "tabs": {
+        "contacts": "Contact Information",
+        "hours": "Working/Consultation Hours",
+        "write": "Text Us",
+        "anonymous": "Anonymous Feedback"
       },
-      "details": {
-        "address": "Address",
-        "phone": "Phone",
-        "email": "Email",
-        "emis": "Student portal"
-      },
-      "hours": {
-        "heading": "Working hours",
-        "closed": "Closed",
-        "admin": {
-          "title": "Administration",
-          "rows": {
-            "weekdays": "Monday–Friday",
-            "lunch": "Lunch break",
-            "weekend": "Saturday–Sunday"
-          },
-          "note": "Reception, the chancellery and most offices keep these hours throughout the academic year."
-        },
-        "library": {
-          "title": "Library",
-          "rows": {
-            "weekdays": "Monday–Friday",
-            "saturday": "Saturday",
-            "sunday": "Sunday"
-          },
-          "note": "Reading rooms and the electronic resources desk stay open later than the administration block."
-        }
-      },
-      "directory": {
-        "heading": "Department directory",
-        "count": "{count, plural, one {# office} other {# offices}}",
-        "switchboard": "Every office shares one switchboard — <tel>+995 322 800 064</tel>. Dial the listed extension once you are connected, or email the team directly.",
-        "search": "Search departments, schools or services…",
-        "searchLabel": "Search departments",
-        "filterLabel": "Show departments",
-        "filters": {
-          "all": "All",
-          "admin": "Administration",
-          "schools": "Schools",
-          "students": "Student services",
-          "centers": "Centers"
-        },
-        "ext": "ext.",
-        "room": "Room",
-        "empty": "No departments match your search."
-      },
-      "message": {
-        "heading": "Write to us",
-        "body": "Send a message and it reaches the relevant team. For admissions, study or general enquiries this is the quickest way to reach a real person.",
+      "offices": "School of Business\nT: +995 32 2 800 064 (192)\nE-mail: bmfaculty@ibsu.edu.ge\n\nSchool of Education, Humanities & Social Sciences\nT: +995 32 2 800 064 (113)\nE-mail: bss@ibsu.edu.ge\n\nSchool of Law & State Governance\nT: +995 32 2 800 064 (118)\nE-mail: lawfaculty@ibsu.edu.ge\n\nSchool of Computer Science & Architecture\nT: +995 32 2 800 064\nE-mail: scsa@ibsu.edu.ge\n\nMedicine School\nT: +995 32 2 800 064 (206)\nE-mail: bsm@ibsu.edu.ge\n\nLearning Process Office\nT: +995 32 2 800 064 (185)\nE-mail: study@ibsu.edu.ge\n\nStudent Services Office\nT: +995 32 2 800 064 (181)\nE-mail: study@ibsu.edu.ge\n\nCareer Planning & Development Service\nT: +995 32 2 800 064 (104)\nE-mail: study@ibsu.edu.ge\n\nStudent Financial Services Office\nT: +995 32 2 800 064 (126 ; 311)\nE-mail: finance@ibsu.edu.ge\nRoom: A111\n\nLibrary\nT: +995 32 2 800 064 (178)\nE-mail: library@ibsu.edu.ge\n\nCareer Planning & Development Service\nT: +995 32 2 800 064 (192)\nE-mail: careerplanning@ibsu.edu.ge\n\nDepartment of Student & Alumni Development\nT: +995 32 2 800 064 (110)\nE-mail: alumni@ibsu.edu.ge\n\nInternational Relations Office\nT: +995 32 2 800 064 (165)\nE-mail: iro@ibsu.edu.ge\n\nIBSU Academy\nT: 995 32 2 800 064 (207)\nE-mail: training@ibsu.edu.ge\n\nLegal Service\nT: +995 32 2 800 064 (144)\n\nHuman Resources Management & Development Department\nT: +995 32 2 800 064 (123)\nE-mail: hr@ibsu.edu.ge\n\nChancellery\nT: +995 32 2 800 064 (120)\nE-mail: chancellery@ibsu.edu.ge\n\nAccounting\nT: +995 32 2 800 064 (131)\nE-mail: accountingoffice@ibsu.edu.ge\n\nMarketing & PR Department\nT: +995 32 2 800 064 (195)\nE-mail: pr@ibsu.edu.ge\n\nData Protection Officer of the International Black Sea University LLC\nT: +995 555 50 51 58\nE: info@dpo.ge\nWebsite: www.dpo.ge",
+      "hours": "Administration working hours:\nMonday-Friday: 09:00-18:00\nBreak: 13:00-14:00\n\nTelephone:\nMonday-Friday: 09:00 – 17:30\n\nLibrary Services:\nMonday-Friday: 09:00-21:00\nSaturday: 10:00 – 18:00",
+      "write": {
+        "heading": "Text Us",
         "form": {
           "first": "First name",
-          "firstPlaceholder": "Your first name",
           "last": "Last name",
-          "lastPlaceholder": "Your last name",
           "email": "Email",
-          "emailPlaceholder": "you@example.com",
           "subject": "Subject",
-          "subjectPlaceholder": "What is your message about?",
           "message": "Message",
-          "messagePlaceholder": "Write your message…",
-          "submit": "Send message",
-          "note": "By sending you agree that IBSU may contact you about your enquiry.",
+          "submit": "Send",
           "sent": "Thank you — your message has been received. We will reply to the email you provided."
-        },
-        "anon": {
-          "title": "Anonymous feedback",
-          "body": "Prefer not to leave your name? Share a concern, a complaint or an idea through our confidential feedback form — no account, no email required.",
-          "link": "Open the form",
-          "general": "General email",
-          "switchboard": "Switchboard",
-          "find": "Find us"
         }
       },
-      "newsletter": {
-        "eyebrow": "Stay in the loop",
-        "title": "Get every IBSU story in your inbox",
-        "body": "News, announcements, events and research from across the five schools — one short email, no more than twice a month.",
-        "label": "Email address",
-        "submit": "Subscribe",
-        "consent": "By subscribing you agree to our <privacy>privacy policy</privacy>. Unsubscribe anytime.",
-        "invalid": "Please enter a valid email address.",
-        "okTitle": "You're subscribed",
-        "okBody": "Thanks — we'll send IBSU news to",
-        "again": "Use a different email"
+      "anonymous": {
+        "label": "For anonymous feedback please go to the link",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLScj5tAdiycnYXOXljvm6GOmk4cl2AlI1TAfM8jOnvcSs-VK1g/viewform?vc=0&c=0&w=1&flr=0"
+      },
+      "side": {
+        "addressLabel": "Address:",
+        "address": "Davit Aghmashenebeli Alley, 13th km, 2, Tbilisi",
+        "phoneLabel": "Telephone:",
+        "phone": "+995 322 800 064",
+        "emailLabel": "E-mail:",
+        "email": "info@ibsu.edu.ge"
       }
     },
     "vacancies": {
