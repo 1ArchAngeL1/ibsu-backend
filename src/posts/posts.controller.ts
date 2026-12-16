@@ -41,13 +41,6 @@ export class PostsController {
     );
   }
 
-  /** the website's search over the news — see PostsService.searchPublished */
-  @Get("search")
-  @Public()
-  search(@Query("q") q?: string, @Query("limit") limit?: string, @Query("skip") skip?: string) {
-    return this.posts.searchPublished(q ?? "", numberOr(limit, 20), numberOr(skip, 0));
-  }
-
   @Get("tags/popular")
   popularTags(@Query("limit") limit?: string) {
     return this.posts.popularTags(limit ? Number(limit) : 20);

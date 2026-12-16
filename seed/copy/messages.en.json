@@ -4851,10 +4851,16 @@
     "title": "Search",
     "placeholder": "Search...",
     "pages": "Pages",
-    "news": "News",
     "all": "All results",
     "empty": "Nothing found",
     "close": "Close",
-    "count": "{count} results"
+    "content": "Content",
+    "allKinds": "All",
+    "kinds": {
+      "post": "Article",
+      "event": "Event",
+      "staff": "Staff",
+      "story": "Media Centre"
+    }
   }
 }

@@ -18,6 +18,7 @@ import { RevisionsModule } from "./revisions/revisions.module";
 import { PublishModule } from "./publish/publish.module";
 import { SiteModule } from "./site/site.module";
 import { FormsModule } from "./forms/forms.module";
+import { SearchModule } from "./search/search.module";
 
 @Module({
   imports: [
@@ -47,6 +48,7 @@ import { FormsModule } from "./forms/forms.module";
     PublishModule,
     SiteModule,
     FormsModule,
+    SearchModule,
   ],
   providers: [
     { provide: APP_GUARD, useClass: ThrottlerGuard },
