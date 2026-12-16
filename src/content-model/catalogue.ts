@@ -1632,6 +1632,34 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   {
     /*
+     * The site's menus (16.12, client: WordPress's Appearance → Menus): the
+     * main menu behind the burger, three layers deep; the header's links;
+     * the quick links panel; and the footer's links, social accounts,
+     * phone and email.
+     *
+     * Each one is a tree of a known shape, edited on the admin's Menus
+     * screen, so the fields are `json` rather than a form. A label is
+     * either a copy key (`nav.about` — the page's own name, renamed once
+     * in Page copy for everywhere) or the editor's own `{ ka, en }`.
+     */
+    name: "siteMenus",
+    label: "Menus",
+    group: "Site",
+    kind: "singleton",
+    hidden: true,
+    description: "The main menu, the header links, the quick links and the footer.",
+    titleField: "main",
+    tags: [],
+    routes: ["/"],
+    fields: [
+      { name: "main", label: "Main menu", kind: "json", help: "Sections, each with links and groups of links." },
+      { name: "header", label: "Header links", kind: "json" },
+      { name: "quick", label: "Quick links", kind: "json" },
+      { name: "footer", label: "Footer", kind: "json" },
+    ],
+  },
+  {
+    /*
      * The site's pages as an editor arranges them (16.12, client: "make the
      * whole website dynamic like WordPress").
      *

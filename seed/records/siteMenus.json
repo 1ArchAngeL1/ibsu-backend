@@ -1,0 +1,576 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "main": [
+        {
+          "key": "about",
+          "label": "nav.about",
+          "href": "/about",
+          "accent": "var(--color-amber)",
+          "image": "/photos/hero-building.webp",
+          "imagePosition": "50% 35%",
+          "items": [
+            {
+              "kind": "group",
+              "key": "about.ibsu",
+              "label": "menu.groups.aboutIbsu",
+              "items": [
+                {
+                  "kind": "link",
+                  "label": "menu.links.aboutUniversity",
+                  "href": "/about/university"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.governance",
+                  "href": "/about/government"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.mission",
+                  "href": "/about/mission"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.strategy",
+                  "href": "/about/strategic-development"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.quality",
+                  "href": "/about/quality"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.researchActivity",
+                  "href": "/research"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.honoraryDoctors",
+                  "href": "/about/honorary-doctors"
+                }
+              ]
+            },
+            {
+              "kind": "link",
+              "label": "pages.international.crumb",
+              "href": "/international"
+            },
+            {
+              "kind": "link",
+              "label": "pages.contact.crumb",
+              "href": "/contact"
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.documentation",
+              "href": "/about#documentation"
+            }
+          ]
+        },
+        {
+          "key": "study",
+          "label": "nav.study",
+          "href": "/study",
+          "accent": "var(--color-action)",
+          "image": "/photos/audience.webp",
+          "imagePosition": "50% 30%",
+          "items": [
+            {
+              "kind": "group",
+              "key": "study.programs",
+              "label": "menu.groups.programs",
+              "href": "/study/catalog",
+              "items": [
+                {
+                  "kind": "link",
+                  "label": "pages.studyBachelor.crumb",
+                  "href": "/study/bachelor"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.studyMaster.crumb",
+                  "href": "/study/master"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.studyDoctorate.crumb",
+                  "href": "/study/doctorate"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.studyMedical.crumb",
+                  "href": "/study/medical"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.studyTeacher.crumb",
+                  "href": "/study/teacher"
+                }
+              ]
+            },
+            {
+              "kind": "group",
+              "key": "study.schools",
+              "label": "pages.schools.crumb",
+              "href": "/schools",
+              "items": [
+                {
+                  "kind": "link",
+                  "label": "pages.schools.items.business.title",
+                  "href": "/schools/business"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.schools.items.eduhum.title",
+                  "href": "/schools/eduhum"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.schools.items.computing.title",
+                  "href": "/schools/computing"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.schools.items.law.title",
+                  "href": "/schools/law"
+                },
+                {
+                  "kind": "link",
+                  "label": "pages.schools.items.medicine.title",
+                  "href": "/schools/medicine"
+                }
+              ]
+            },
+            {
+              "kind": "link",
+              "label": "pages.studyAcademy.crumb",
+              "href": "/study/academy"
+            },
+            {
+              "kind": "link",
+              "label": "pages.library.crumb",
+              "href": "/library"
+            }
+          ]
+        },
+        {
+          "key": "applicants",
+          "label": "nav.applicants",
+          "href": "/applicants",
+          "accent": "var(--color-amber)",
+          "image": "/photos/desk-blue.webp",
+          "imagePosition": "50% 45%",
+          "items": [
+            {
+              "kind": "link",
+              "label": "pages.applicantsApply.crumb",
+              "href": "/applicants/apply"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsTuition.crumb",
+              "href": "/applicants/tuition"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsCalculator.crumb",
+              "href": "/applicants/grants-calculator"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsOpenDay.crumb",
+              "href": "/applicants/open-day"
+            },
+            {
+              "kind": "link",
+              "label": "quickLinks.admission",
+              "href": "/international/admission"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsTrainings.crumb",
+              "href": "/applicants/seasonal-schools"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsNavigator.crumb",
+              "href": "/applicants/navigator"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsChooseProfession.crumb",
+              "href": "/applicants/choose-profession"
+            },
+            {
+              "kind": "link",
+              "label": "pages.applicantsCareerGuide.crumb",
+              "href": "/applicants/career-guide"
+            },
+            {
+              "kind": "link",
+              "label": "quickLinks.brochure",
+              "href": "https://ibsu.edu.ge/wp-content/uploads/2026/06/brochure.pdf",
+              "external": true
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.catalog",
+              "href": "https://ibsu.edu.ge/wp-content/uploads/2025/03/საბაკალავრო-პროგრამების-კატალოგი-ქართულენოვანი.pdf",
+              "hrefEn": "https://ibsu.edu.ge/wp-content/uploads/2025/03/კატალოგი-ENG-პროგრამები-BA.pdf",
+              "external": true
+            }
+          ]
+        },
+        {
+          "key": "student",
+          "label": "nav.student",
+          "href": "/student",
+          "accent": "var(--color-way)",
+          "image": "/photos/group.webp",
+          "imagePosition": "50% 45%",
+          "items": [
+            {
+              "kind": "link",
+              "label": "pages.student.sections.emis.title",
+              "href": "https://emis.ibsu.edu.ge/login",
+              "external": true
+            },
+            {
+              "kind": "link",
+              "label": "pages.studentCalendar.crumb",
+              "href": "/student/calendar"
+            },
+            {
+              "kind": "group",
+              "key": "student.exchange",
+              "label": "quickLinks.exchange",
+              "href": "/international/exchange",
+              "items": [
+                {
+                  "kind": "link",
+                  "label": "menu.links.erasmus",
+                  "href": "/international/exchange#erasmus"
+                },
+                {
+                  "kind": "link",
+                  "label": "menu.links.bilateral",
+                  "href": "/international/exchange#bilateral"
+                }
+              ]
+            },
+            {
+              "kind": "link",
+              "label": "quickLinks.tec",
+              "href": "/tec"
+            },
+            {
+              "kind": "link",
+              "label": "pages.studentCareer.crumb",
+              "href": "/student/career"
+            },
+            {
+              "kind": "link",
+              "label": "quickLinks.studentLife",
+              "href": "/student/life"
+            },
+            {
+              "kind": "link",
+              "label": "pages.studentAlumni.crumb",
+              "href": "/student/alumni"
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.freshmanGuide",
+              "href": "/docs/freshman-guide.pdf",
+              "external": true
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.blog",
+              "href": "/student/blog"
+            }
+          ]
+        },
+        {
+          "key": "mit",
+          "label": "nav.mit",
+          "href": "/mit",
+          "accent": "var(--color-amber)",
+          "image": "/photos/hero-meeting.webp",
+          "imagePosition": "50% 50%",
+          "items": [
+            {
+              "kind": "link",
+              "label": "quickLinks.tec",
+              "href": "/tec"
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.mit",
+              "href": "/mit"
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.gleen",
+              "href": "/mit#gleen"
+            }
+          ]
+        },
+        {
+          "key": "news",
+          "label": "nav.news",
+          "href": "/news",
+          "accent": "var(--color-action)",
+          "image": "/photos/notebook-pink.webp",
+          "imagePosition": "50% 50%",
+          "items": [
+            {
+              "kind": "link",
+              "label": "pages.news.desks.ibsu.title",
+              "href": "/news/university"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.schools.title",
+              "href": "/news/schools"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.international.title",
+              "href": "/news/international"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.scientific.title",
+              "href": "/news/scientific"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.student.title",
+              "href": "/news/student"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.media.title",
+              "href": "/news/in-the-media"
+            }
+          ]
+        },
+        {
+          "key": "research",
+          "label": "nav.research",
+          "href": "/research",
+          "accent": "var(--color-amber)",
+          "image": "/photos/model.webp",
+          "imagePosition": "50% 55%",
+          "items": [
+            {
+              "kind": "link",
+              "label": "quickLinks.conferences",
+              "href": "/research/conferences"
+            },
+            {
+              "kind": "link",
+              "label": "quickLinks.journals",
+              "href": "/research/journals"
+            },
+            {
+              "kind": "link",
+              "label": "pages.news.desks.scientific.title",
+              "href": "/research/news"
+            },
+            {
+              "kind": "link",
+              "label": "menu.links.books",
+              "href": "/research/books"
+            },
+            {
+              "kind": "link",
+              "label": "pages.research.outputs.projects.title",
+              "href": "/research/projects"
+            }
+          ]
+        }
+      ],
+      "header": [
+        {
+          "key": "applicants",
+          "label": "nav.applicants",
+          "href": "/applicants"
+        },
+        {
+          "key": "international",
+          "label": "nav.international",
+          "href": "/international"
+        },
+        {
+          "key": "mit",
+          "label": "nav.mit",
+          "href": "/mit"
+        }
+      ],
+      "quick": [
+        {
+          "key": "announcements",
+          "label": "quickLinks.announcements",
+          "href": "/news/announcements",
+          "icon": "announcements"
+        },
+        {
+          "key": "vacancies",
+          "label": "quickLinks.vacancies",
+          "href": "/vacancies",
+          "icon": "vacancies"
+        },
+        {
+          "key": "conferences",
+          "label": "quickLinks.conferences",
+          "href": "/research/conferences",
+          "icon": "conferences"
+        },
+        {
+          "key": "journals",
+          "label": "quickLinks.journals",
+          "href": "/research/journals",
+          "icon": "journals"
+        },
+        {
+          "key": "academy",
+          "label": "quickLinks.academy",
+          "href": "/study/academy",
+          "icon": "academy"
+        },
+        {
+          "key": "tec",
+          "label": "quickLinks.tec",
+          "href": "/tec",
+          "icon": "tec"
+        },
+        {
+          "key": "media",
+          "label": "quickLinks.media",
+          "href": "/news/media",
+          "icon": "media"
+        },
+        {
+          "key": "career",
+          "label": "quickLinks.career",
+          "href": "/student/career",
+          "icon": "career"
+        },
+        {
+          "key": "exchange",
+          "label": "quickLinks.exchange",
+          "href": "/international/exchange",
+          "icon": "exchange"
+        },
+        {
+          "key": "admission",
+          "label": "quickLinks.admission",
+          "href": "/international/admission",
+          "icon": "admission"
+        },
+        {
+          "key": "mobility",
+          "label": "quickLinks.mobility",
+          "href": "/student/mobility",
+          "icon": "mobility"
+        },
+        {
+          "key": "alumni",
+          "label": "quickLinks.alumni",
+          "href": "/student/alumni",
+          "icon": "alumni"
+        },
+        {
+          "key": "emis",
+          "label": "quickLinks.emis",
+          "href": "https://emis.ibsu.edu.ge/login",
+          "external": true,
+          "icon": "emis"
+        },
+        {
+          "key": "calendar",
+          "label": "quickLinks.calendar",
+          "href": "/student/calendar",
+          "icon": "calendar"
+        },
+        {
+          "key": "studentLife",
+          "label": "quickLinks.studentLife",
+          "href": "/student/life",
+          "icon": "studentLife"
+        },
+        {
+          "key": "brochure",
+          "label": "quickLinks.brochure",
+          "href": "https://ibsu.edu.ge/wp-content/uploads/2026/06/brochure.pdf",
+          "external": true,
+          "icon": "brochure"
+        }
+      ],
+      "footer": {
+        "explore": [
+          {
+            "label": "nav.about",
+            "href": "/about"
+          },
+          {
+            "label": "nav.study",
+            "href": "/study"
+          },
+          {
+            "label": "nav.student",
+            "href": "/student"
+          },
+          {
+            "label": "nav.news",
+            "href": "/news"
+          }
+        ],
+        "legal": [
+          {
+            "label": "footer.faq",
+            "href": "/faq"
+          },
+          {
+            "label": "footer.privacy",
+            "href": "/privacy"
+          },
+          {
+            "label": "footer.cookies",
+            "href": "/cookies"
+          }
+        ],
+        "socials": [
+          {
+            "network": "youtube",
+            "href": "https://www.youtube.com/user/IBSUniversity"
+          },
+          {
+            "network": "facebook",
+            "href": "https://www.facebook.com/ibsu1995/"
+          },
+          {
+            "network": "instagram",
+            "href": "https://www.instagram.com/ibsu1995/"
+          },
+          {
+            "network": "linkedin",
+            "href": "https://www.linkedin.com/company/internationalblackseauniversity"
+          },
+          {
+            "network": "tiktok",
+            "href": "https://www.tiktok.com/@ibsu1995"
+          }
+        ],
+        "phone": "+995322800064",
+        "email": "info@ibsu.edu.ge"
+      }
+    }
+  }
+]
