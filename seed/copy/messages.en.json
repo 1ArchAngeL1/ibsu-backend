@@ -334,24 +334,6 @@
         }
       }
     },
-    "navigator": {
-      "heading": "Three recurring series",
-      "lede": "A library of short, honest guides for future students. Each program gets explained across three recurring series — read them before you weigh scores and tuition.",
-      "steps": {
-        "advantage": {
-          "title": "Program advantage",
-          "body": "Why a given program is worth choosing at IBSU specifically — the teaching, the practice and the edge it gives you."
-        },
-        "anatomy": {
-          "title": "Anatomy of a profession",
-          "body": "The traits, daily reality and mindset a profession demands — so you can picture yourself in it before you commit."
-        },
-        "hired": {
-          "title": "Where you'll get hired",
-          "body": "The fields, roles and sectors each diploma opens — a clear map from program to career."
-        }
-      }
-    },
     "profession": {
       "heading": "Decide what you want to be — then who you want to study with",
       "lede": "Register and take a test that reads your interests and shows you which profession suits you.",
@@ -4194,11 +4176,7 @@
     "applicantsNavigator": {
       "crumb": "IBSU Navigator",
       "title": "IBSU Navigator",
-      "lede": "Choosing is easier when someone explains.",
-      "cta": {
-        "heading": "Found the field?",
-        "label": "Open the programme catalog"
-      }
+      "tags": "Tags"
     },
     "applicantsQuiz": {
       "crumb": "Choose a profession",
