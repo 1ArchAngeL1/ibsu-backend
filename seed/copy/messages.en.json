@@ -4295,150 +4295,195 @@
       "lede": "Seasonal schools, masterclasses and group visits let school students try a field before they commit — taught by IBSU faculty, on the real campus, free to attend."
     },
     "applicantsSeasonalSchools": {
-      "crumb": "Seasonal schools",
-      "title": "Try a field before you choose it",
-      "lede": "Seasonal schools are short, hands-on trainings run by IBSU faculty on the real campus. Free to attend — a way to test a profession before you ever sit an exam.",
-      "about": {
-        "heading": "What seasonal schools are",
-        "body": "Each winter and spring, IBSU opens its classrooms, studios and courtroom to school students. You pick a field that interests you, spend a few sessions inside it — debating, coding, designing, reporting, arguing a case — and leave knowing whether it fits, taught by the lecturers you'd actually study with.",
-        "stats": {
-          "schools": {
-            "value": "15",
-            "label": "seasonal schools across every faculty"
+      "title": "Trainings for pupils",
+      "schools": {
+        "debate": {
+          "card": "Debate Championship",
+          "title": "Debate Championship",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik_edit_The-style-is-candid-image-photography-with-natural-1024x764.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "register": "Registration"
           },
-          "grades": {
-            "value": "9–12",
-            "label": "school grades welcome to take part"
+          "about": "The project is designed for 10th, 11th, and 12th-graders, who wish to develop critical thinking, logical reasoning, and effective communication skills.\n\n**Project Objective:**\n\n- to teach participants debate techniques;\n\n- strengthen their analytical and argumentative reasoning skills;\n\n- enhance their quick thinking abilities;",
+          "trainers": "Salome Lomidze\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_1046111.webp\n\nAleksandre Ghibradze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_1036111.webp\n\nMariam Pertaia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_1054111.webp\n\nMariam Karchava\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A5%E1%83%90%E1%83%A0%E1%83%A9%E1%83%90%E1%83%95%E1%83%90-702x702.webp"
+        },
+        "architecture": {
+          "card": "First Step in Architecture",
+          "title": "School Of Architecture",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik_edit_The-style-is-candid-image-photography-with-natural-2-2.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "assistants": "Assistants",
+            "register": "Registration"
           },
-          "free": {
-            "value": "Free",
-            "label": "no fee to attend any program"
+          "about": "**The First Step in Architecture**, the brainchild of the IBSU Architecture Program, aims to introduce the basics of the architecture profession. The project helps participants understand the design steps from concept to realization. As part of the project, successful and active students of the architecture program teach various architectural courses to 10th – 12th graders.\n\nThe project offers 6 courses to school students, including AutoCAD (bilingual), Basics of Design (Georgian), Architectural Drawing (English), Interior Design (English), and Free Sketching (English).\n\nWithin the framework of the training, the school’s students will learn:\n\n- **The fundamentals of the architecture profession and its historical development** – what responsibilities an architect has and how this field has evolved over time.\n\n- **Architectural sketches and the techniques of their creation** – how initial sketches are developed and how the idea is transformed into reality.\n\n- **Architectural drawing and its corresponding techniques** – how precise blueprints should be produced, what tools are used, and what the stages of work are.\n\n- **The basic principles of architectural composition and practical approaches** – how space is properly planned, how forms and scales are integrated, and how colors and structures are chosen.\n\n- **Model making** – how a three-dimensional model is created, which materials are best, and how the architectural idea can be visually presented through a model.",
+          "video": "6gIZOkMxBFw",
+          "trainers": "Elene Guraspashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%94%E1%83%9A%E1%83%94%E1%83%9C%E1%83%94-%E1%83%92%E1%83%A3%E1%83%A0%E1%83%90%E1%83%A1%E1%83%9E%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98.webp\n\nDavit Asanidze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/08/Davit-Asanidze_Trainer.webp\n\nTatia Zakaraia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%97%E1%83%90%E1%83%97%E1%83%98%E1%83%90-%E1%83%96%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%90%E1%83%98%E1%83%90-1.webp\n\nMariam Skhirtladze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/08/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A1%E1%83%AE%E1%83%98%E1%83%A0%E1%83%A2%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94.webp",
+          "assistants": "Eli kharbedia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/1920-scaled.webp\n\nGvantsa Chincharauli\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%92%E1%83%95%E1%83%90%E1%83%9C%E1%83%AA%E1%83%90-%E1%83%AD%E1%83%98%E1%83%9C%E1%83%AD%E1%83%90%E1%83%A0%E1%83%90%E1%83%A3%E1%83%9A%E1%83%98-1.webp\n\nNatali Khoroshvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%90%E1%83%A2%E1%83%90%E1%83%9A%E1%83%98-%E1%83%AE%E1%83%9D%E1%83%A0%E1%83%9D%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98-1.webp\n\nKhatia lobzhanidze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%AE%E1%83%90%E1%83%A2%E1%83%98%E1%83%90-%E1%83%9A%E1%83%9D%E1%83%91%E1%83%9F%E1%83%90%E1%83%9C%E1%83%98%E1%83%AB%E1%83%94.webp\n\nNino Bliadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%98%E1%83%9C%E1%83%9D-%E1%83%91%E1%83%9A%E1%83%98%E1%83%90%E1%83%AB%E1%83%94.webp\n\nNia Saldadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%98%E1%83%90-%E1%83%A1%E1%83%90%E1%83%9A%E1%83%93%E1%83%90%E1%83%AB%E1%83%94-1.webp\n\nAni Berikashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9162111-1.webp",
+          "closed": "Registration is closed. Thank you for your interest!"
+        },
+        "digital": {
+          "card": "Digital School",
+          "title": "Digital School",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik_edit_Digital-training-theme-A-detailed-wireframe-model-.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "register": "Registration"
           },
-          "campus": {
-            "value": "On campus",
-            "label": "in real IBSU classrooms and studios"
-          }
+          "about": "How do you see yourself amid emerging technologies?\n\nIBSU offers a free digital school for X-XI-XII graders. The project allows you to learn about Web Development (html5, css3) and 3D graphics (Blender). The courses will be taught by IBSU’s successful computer science students.\n\nFrom May 20 to June 25, the lectures will be delivered on the weekends at the IBSU campus. Each lecture will last 1.5 to 2 hours and have both an academic and practical component.",
+          "video": "fMLGlip_Igw",
+          "trainers": "Ana Gachechiladze\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_0885111.webp\n\nGuram Mamadashvili\n(Web Development mentor)\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_0880111.webp\n\nAleksandre Jikia\n(Web Development mentor)\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_0891111.webp\n\nGiorgi Maisuradze\n(3D modeling mentor)\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%98-%E1%83%9B%E1%83%90%E1%83%98%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%90%E1%83%AB%E1%83%94.webp\n\nMariam Baramadze\n(3D Modeling mentor)\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_0896111.webp",
+          "closed": "Registration is completed"
+        },
+        "american": {
+          "card": "American Studies",
+          "title": "American Studies",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/study-in-usa.jpg",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "The American Studies program offers students the opportunity to explore the United States indepth 🇺🇸\n\n**Throughout the training, participants will examine:**\n\n- The global influence of the United States;\n\n- American history and culture;\n\n- American contemporary society;\n\n- The connections between America and Georgia.\n\nThe lectures are enriched with real-life examples, engaging facts, and thematic interactive activities that transform theoretical knowledge into practical experience, making the learning process more dynamic and enjoyable.\n\nThe project is conducted by outstanding students from the American Studies program at the International Black Sea University.",
+          "trainers": "Dachi Kakalashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%93%E1%83%90%E1%83%A9%E1%83%98-%E1%83%99%E1%83%90%E1%83%99%E1%83%90%E1%83%9A%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98-691x691.webp\n\nKristine Janashia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%A5%E1%83%A0%E1%83%98%E1%83%A2%E1%83%98%E1%83%9C%E1%83%94-%E1%83%AF%E1%83%90%E1%83%9C%E1%83%90%E1%83%A8%E1%83%98%E1%83%90-694x694.webp\n\nMariam Gabunia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%92%E1%83%90%E1%83%91%E1%83%A3%E1%83%9C%E1%83%98%E1%83%90-683x683.webp",
+          "assistants": "Nini Giorgadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%98%E1%83%9C%E1%83%98-%E1%83%92%E1%83%98%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%AB%E1%83%94-683x683.webp\n\nMariam Gventsadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%92%E1%83%95%E1%83%94%E1%83%9C%E1%83%AA%E1%83%90%E1%83%AB%E1%83%94-683x683.webp"
+        },
+        "business": {
+          "card": "Basics Of Business",
+          "title": "Basics of Business",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/06/Rectangle-400.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "**Basics of Business** is the School of Business project, which aims to inform schoolchildren’s knowledge of business.\n\nThe course is designed for 10th, 11th and 12 th- grade students.\n\n**Training provide in the following areas:**\n\n- Marketing;\n\n- Finances;\n\n- Accounting;\n\n- Management;\n\n- Tourism;\n\nThe project has been running successfully since 2014 and has been approved by the Ministry of Education. More than 4,000 students have already participated in it. Trainings are held both on campus and in the Georgian regions.",
+          "trainers": "Mariam Shubitidze\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A8%E1%83%A3%E1%83%91%E1%83%98%E1%83%97%E1%83%98%E1%83%AB%E1%83%94-scaled.jpeg\n\nLika Buzaladze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/%E1%83%9A%E1%83%98%E1%83%99%E1%83%90-%E1%83%91%E1%83%A3%E1%83%96%E1%83%90%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94-scaled.jpeg\n\nMeri Natadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/%E1%83%9B%E1%83%94%E1%83%A0%E1%83%98-%E1%83%9C%E1%83%90%E1%83%97%E1%83%90%E1%83%AB%E1%83%94-1-scaled.jpg\n\nNutsa Khurtsilava\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/%E1%83%9C%E1%83%A3%E1%83%AA%E1%83%90-%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%AA%E1%83%98%E1%83%9A%E1%83%90%E1%83%95%E1%83%90-scaled.jpg\n\nNana Darsalia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/01/%E1%83%9C%E1%83%90%E1%83%9C%E1%83%90-%E1%83%93%E1%83%90%E1%83%A0%E1%83%A1%E1%83%90%E1%83%9A%E1%83%98%E1%83%90-scaled.jpg\n\nLika Machablishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/%E1%83%9A%E1%83%98%E1%83%99%E1%83%90-%E1%83%9B%E1%83%90%E1%83%A9%E1%83%90%E1%83%91%E1%83%9A%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98-scaled.jpg\n\nNino Sisauri\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/10/%E1%83%9C%E1%83%A3%E1%83%AA%E1%83%90-%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%AA%E1%83%98%E1%83%9A%E1%83%90%E1%83%95%E1%83%90-scaled.jpg",
+          "assistants": "Gvantsa Gvetenadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%92%E1%83%95%E1%83%90%E1%83%9C%E1%83%AA%E1%83%90-%E1%83%92%E1%83%95%E1%83%94%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%AB%E1%83%94.webp\n\nLizi Dzebniauri\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9A%E1%83%98%E1%83%96%E1%83%98-%E1%83%AB%E1%83%94%E1%83%91%E1%83%9C%E1%83%98%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98.webp\n\nMariam Geladze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%92%E1%83%94%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94.webp"
+        },
+        "journalism": {
+          "card": "Journalism For Pupils",
+          "title": "Journalism For Pupils",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik__upload__19115.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainers",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "“Journalism for Pupils” offers free training course to 9th, 10th, 11th, and 12th graders, interested in journalism.\n\n**Trainig will cover topics such as:**\n\n- Journalism as a Profession;\n\n- Journalism Ethics;\n\n- News/Interview Preparation;\n\n- Fact-Checking & Information Verification;\n\nDuring the project, students participate in role-playing activities in the ibsu Media Centre, including television and radio studios, to get insight into students’ working environment.",
+          "trainers": "Mari Letodiani\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98-%E1%83%9A%E1%83%94%E1%83%97%E1%83%9D%E1%83%93%E1%83%98%E1%83%90%E1%83%9C%E1%83%98-scaled.webp\n\nSalome Kevlishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/04/%E1%83%A1%E1%83%90%E1%83%9A%E1%83%9D%E1%83%9B%E1%83%94-%E1%83%99%E1%83%94%E1%83%95%E1%83%9A%E1%83%98%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98.webp\n\nTekla Gvaramia\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/04/IMG_1031111-1.webp",
+          "assistants": "Lika Shvangiradze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_1493.webp\n\nTiko Makharashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%AE%E1%83%90%E1%83%A0%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98-%E1%83%97%E1%83%98%E1%83%99%E1%83%9D.webp\n\nMariam Tvauri\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%97%E1%83%95%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B%E1%83%98.webp\n\nGvantsa Latsabidze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%92%E1%83%95%E1%83%90%E1%83%9C%E1%83%AA%E1%83%90-%E1%83%9A%E1%83%90%E1%83%AA%E1%83%90%E1%83%91%E1%83%98%E1%83%AB%E1%83%94.webp\n\nMariam Turava\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%90%E1%83%95%E1%83%90-%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B%E1%83%98.webp"
+        },
+        "psychology": {
+          "card": "Ask the Psychologist",
+          "title": "Ask the Psychologist",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/freepik_edit.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainer",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "Ask the Psychologist is a free project designed for 10th, 11th, and 12th-grade students. It will be led by Teona Gubianuri, the head of the Psychology Program and a lecturer at IBSU, alongside the program’s accomplished students. Within the framework of this project, participants will engage in interactive and enjoyable activities, followed by a discussion session. During this segment, they will have the opportunity to ask thematic questions of interest and receive comprehensive answers.",
+          "trainers": "Teona Gubianuri\nLecturer and Head of the Psychology program\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%97%E1%83%94%E1%83%9D%E1%83%9C%E1%83%90-%E1%83%92%E1%83%A3%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%A3%E1%83%A0%E1%83%98-713x713.webp",
+          "assistants": "Nutsa Merabashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%A3%E1%83%AA%E1%83%90-%E1%83%9B%E1%83%94%E1%83%A0%E1%83%90%E1%83%91%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98.webp\n\nNia Ninoshvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%98%E1%83%90-%E1%83%9C%E1%83%98%E1%83%9C%E1%83%9D%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98.webp\n\nNia Abramashvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9C%E1%83%98%E1%83%90-%E1%83%90%E1%83%91%E1%83%A0%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%95%E1%83%98%E1%83%9A%E1%83%98.webp\n\nIza Zoidze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%98%E1%83%96%E1%83%90-%E1%83%96%E1%83%9D%E1%83%98%E1%83%AB%E1%83%94.webp\n\nTatia Tsetskhaldze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%97%E1%83%90%E1%83%97%E1%83%98%E1%83%90-%E1%83%AA%E1%83%94%E1%83%AA%E1%83%AE%E1%83%9A%E1%83%90%E1%83%AB%E1%83%94.webp"
+        },
+        "geopolitics": {
+          "card": "Geopolitical Games",
+          "title": "Geopolitical Games",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/freepik_edit-3.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainer",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "**Geopolitical Games** is a free educational project designed for 10th, 11th, and 12th-grade students. The initiative is led by Nino Samkharadze, a lecturer in the International Relations program at IBSU, alongside the program’s top-performing students.\n\n**Within the framework of the project, participants will explore:**\n\n- International Relations as an academic discipline;\n\n- Diplomacy as a profession;\n\n- The adventures of the founding fathers of diplomacy;\n\n- The logic and practice of conducting international relations;\n\nFollowing the theoretical sessions, students will engage in a practical, educational, and interactive activity—“Geopolitical Games.” This segment features an exciting, thematic competition held in the university courtyard, fostering both knowledge and engagement.",
+          "trainers": "Nino Samkharadze\nhttps://ibsu.edu.ge/core/modules/041dc5d622/assets/vc/no_image.png",
+          "assistants": "Mariam Karchava\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A5%E1%83%90%E1%83%A0%E1%83%A9%E1%83%90%E1%83%95%E1%83%90-702x702.webp\n\nNata Megrelishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9569111-684x684.webp\n\nIa Kadaria\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9579111-676x676.webp\n\nNia Ivanishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9583111-1-695x695.webp\n\nAnamaria Saakadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9585111-1-711x711.webp"
+        },
+        "mockTrial": {
+          "card": "Law in Films",
+          "title": "Law in Films",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/06/Rectangle-398.png",
+          "tabs": {
+            "about": "About Project",
+            "register": "Registration"
+          },
+          "about": "The project is designed for 10th, 11th, and 12th grade students who are interested in law and wish to develop their legal reasoning and critical thinking skills through film analysis.\n\nProject Objectives:\n\n- Introduce participants to the relationship between law and morality;\n\n- Develop participants’ legal reasoning and critical thinking skills;\n\n- Explore the legal aspects of crime, prevention, and liability through the analysis of a film;\n\n- Create an interactive environment where participants can share their opinions, engage in reasoned argumentation, and take part in discussions."
+        },
+        "negotiation": {
+          "card": "Art of Negotiation",
+          "title": "Art of Negotiation",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik__the-style-is-3d-model-with-octane-render-volumetri__86533.jpg",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainer",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "The project is led by David Bragvadze, a lecturer at the International Black Sea University, who possesses extensive experience in conflict management and shares his expertise with participants.\n\n**Within the framework of the training, participants will explore:**\n\n- established principles and methods of problem-solving;\n\n- negotiation strategies employed by diplomats;\n\n- etiquette and related topics;\n\nThe sessions will be supplemented with real-world examples and case studies to enhance practical understanding.The project also includes a thematic film screening, followed by a structured discussion. During the discussion panel, participants will have the opportunity to pose questions of interest and receive in-depth responses from a qualified expert.",
+          "trainers": "Davit Bragvadze\nLecturer\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_0446-705x705.webp",
+          "assistants": "Mariam Karchava\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A5%E1%83%90%E1%83%A0%E1%83%A9%E1%83%90%E1%83%95%E1%83%90-702x702.webp\n\nNata Megrelishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9569111-684x684.webp\n\nIa Kadaria\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9579111-676x676.webp\n\nNia Ivanishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9583111-1-695x695.webp\n\nAnamaria Saakadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9585111-1-711x711.webp"
+        },
+        "state": {
+          "card": "State organization",
+          "title": "State organization",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/02/freepik_edit_The-style-is-candid-image-photography-with-natural-5.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainer",
+            "assistants": "Assistants",
+            "register": "Registration"
+          },
+          "about": "“State Organization” is a free project by the International Black Sea University for 10th, 11th, and 12th-grade students. The project will be led by distinguished students of International Relations alongside their lecturer – Ana Gogoladze.\n\nWithin the framework of the project, participants will explore:\n\n- The fundamental characteristics of a state;\n\n- Its symbolism, state forms and governance systems;\n\n- The principle of power distribution;\n\n- Economic organization, the significance of local self-governance, and international relations;\n\nIn addition to the theoretical component, students will engage in a practical assignment, where they will create their own state based on the theoretical knowledge acquired.",
+          "trainers": "Ana Gogoladze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/04/IMG_1354-712x712.webp",
+          "assistants": "Mariam Karchava\nCoordinator\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%90%E1%83%9B-%E1%83%A5%E1%83%90%E1%83%A0%E1%83%A9%E1%83%90%E1%83%95%E1%83%90-702x702.webp\n\nNata Megrelishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9569111-684x684.webp\n\nIa Kadaria\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/IMG_9579111-676x676.webp\n\nNia Ivanishvili\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9583111-1-695x695.webp\n\nAnamaria Saakadze\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/IMG_9585111-1-711x711.webp"
+        },
+        "step": {
+          "card": "From Manager to Leader – STEP",
+          "title": "From Manager to Leader - STEP",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/freepik_edit_Faceless-man-with-six-arms-holding-pen-documents-a-scaled.png",
+          "tabs": {
+            "about": "About Project",
+            "register": "Registration"
+          },
+          "about": "The project is designed for 10th, 11th and 12th-grade students who are interested in management and leadership and wish to explore the essential skills of a 21st-century leader, modern management principles and the experiences of leaders of successful companies.\n\n**Project Objectives:**\n\nIntroduce participants to the essential skills and leadership principles relevant to 21st-century managers;\n\nExplore leadership and modern management practices through the examples of leaders of well-known companies;\n\nCreate an interactive environment where participants can engage in discussions, role-playing activities and a case analysis competition, share their ideas and gain practical experience."
+        },
+        "speaking": {
+          "card": "Public Speaking Championship",
+          "title": "Public Speaking Championship",
+          "image": "https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/freepik_edit_A-white-woman-with-curly-brown-hair-35-years-old-g-scaled.png",
+          "tabs": {
+            "about": "About Project",
+            "trainers": "Trainer",
+            "assistants": "Assistant",
+            "register": "Registration"
+          },
+          "about": "The project is designed for 10th, 11th, and 12th-grade students who wish to improve their communication and presentation skills. The aim of the project is to help participants build confidence, present their ideas clearly and convincingly, and conduct effective public speeches.\n\n**Project Tasks:**\n\n- Assist participants in preparing logically structured and engaging speeches;\n\n- Enhance their ability to address an audience and use body language effectively;\n\n- Create a practical setting where students can practice public speaking through real-life scenarios.\n\n**Contact:**\n\n**E-mail:** [salolomidze311@gmail.com](mailto:salolomidze311@gmail.com)\n\n**TEL:** +995 592 44 17 44",
+          "trainers": "Irakli Shamatava\nDean of Law and State Governance School\nLecturer\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/03/Irakli-Shamatava.webp",
+          "assistants": "Maka Kachiuri\nhttps://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2025/05/%E1%83%9B%E1%83%90%E1%83%99%E1%83%90-%E1%83%A7%E1%83%90%E1%83%AD%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98.webp"
         }
       },
-      "programmes": {
-        "heading": "Choose a seasonal school",
-        "catalog": "See degree programs",
-        "categories": {
-          "hum": "Humanities & social",
-          "biz": "Business",
-          "law": "Law & governance",
-          "tech": "Tech & design"
-        },
-        "fields": {
-          "humanities": "Humanities",
-          "architecture": "Architecture",
-          "computing": "Computing",
-          "american": "American studies",
-          "business": "Business",
-          "journalism": "Journalism",
-          "psychology": "Psychology",
-          "ir": "Int. relations",
-          "law": "Law",
-          "governance": "Governance",
-          "management": "Management",
-          "communication": "Communication",
-          "economics": "Economics"
-        },
-        "seasons": {
-          "winter": "Winter",
-          "spring": "Spring",
-          "yearRound": "Year-round"
-        },
-        "signUp": "Sign up",
-        "items": {
-          "debate": {
-            "title": "Debate Championship",
-            "body": "Build an argument, think on your feet and compete in IBSU's school debate league."
-          },
-          "architecture": {
-            "title": "First Step in Architecture",
-            "body": "Sketch, model and design your first space alongside the architecture studio."
-          },
-          "digital": {
-            "title": "Digital School",
-            "body": "Code, design and build digital products — a hands-on introduction to IT."
-          },
-          "american": {
-            "title": "American Studies",
-            "body": "US history, politics and culture — a taster course taught in English."
-          },
-          "business": {
-            "title": "Business ABC",
-            "body": "How a company works, from idea to market — the building blocks of business."
-          },
-          "journalism": {
-            "title": "Journalism for Pupils",
-            "body": "Report, interview and publish — make real media in the student newsroom."
-          },
-          "psychology": {
-            "title": "Ask the Psychologist",
-            "body": "Talk through stress, motivation and choices with IBSU psychologists."
-          },
-          "geopolitics": {
-            "title": "Geopolitical Games",
-            "body": "Negotiate crises and alliances in a live geopolitics simulation."
-          },
-          "moot": {
-            "title": "Moot Court",
-            "body": "Argue a case in a real courtroom format — as counsel, witness or judge."
-          },
-          "negotiation": {
-            "title": "Art of Negotiation",
-            "body": "Win-win tactics, persuasion and deal-making you can use anywhere."
-          },
-          "state": {
-            "title": "State Structure",
-            "body": "How a state is built and governed — institutions, powers and rights."
-          },
-          "projects": {
-            "title": "Project Management",
-            "body": "Plan, run and deliver a project from first brief to final result."
-          },
-          "speaking": {
-            "title": "Public Speaking Championship",
-            "body": "Find your voice on stage and compete in public speaking."
-          },
-          "economind": {
-            "title": "EconoMind",
-            "body": "Economic thinking through games, puzzles and real-world cases."
-          },
-          "mun": {
-            "title": "Model UN",
-            "body": "Represent a country and debate global issues, UN-style."
-          }
-        }
-      },
-      "how": {
-        "heading": "How it works",
-        "pick": {
-          "title": "Pick a school",
-          "body": "Choose a field from the list above. Most run as a short series over winter or spring."
-        },
-        "register": {
-          "title": "Register free",
-          "body": "Sign up from the school's card above, or write to admissions at <email>info@ibsu.edu.ge</email>. There's no fee, and places are first-come."
-        },
-        "learn": {
-          "title": "Learn on campus",
-          "body": "Attend the sessions in real IBSU classrooms, with the faculty who teach the degree."
-        },
-        "certificate": {
-          "title": "Earn a certificate",
-          "body": "Finish the program and take home a certificate of completion from IBSU."
-        }
-      },
-      "signUp": {
-        "heading": "Sign up or ask a question",
-        "intro": "Tell us which seasonal school interests you and we'll send the dates and how to join. Schools and teachers can register a group, too.",
-        "choice": "Seasonal school",
-        "message": "Your question (optional)",
-        "note": "Or write to admissions: <email>info@ibsu.edu.ge</email>",
-        "thanksNote": "Thanks — admissions will be in touch with the dates and how to join."
+      "form": {
+        "name": "Full name",
+        "email": "E-mail",
+        "personalId": "Personal ID number",
+        "phone": "Mobile number",
+        "school": "School",
+        "grade": "Grade",
+        "heard": "How did you hear about us?",
+        "heardOther": "Other",
+        "consentContact": "I agree that International Black Sea University may use my personal information to contact me, on condition that it is not passed to third parties.",
+        "consentMedia": "I agree that photo/video material taken at the training may be published by the university on its online communication channels.",
+        "submit": "Send"
       }
     },
     "applicantsLecturers": {
