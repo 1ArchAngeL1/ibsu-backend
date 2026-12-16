@@ -2633,18 +2633,7 @@
       "count": "{count} სიახლე"
     },
     "newsInTheMedia": {
-      "title": "IBSU მედიაში",
-      "lede": "როგორ აშუქებს ქართული პრესა IBSU-ს — ინტერვიუები, სტატიები და რეპორტაჟები ეროვნული მედიიდან. გაფილტრე გამოცემის მიხედვით ან წაიკითხე უახლესი ქვემოთ.",
-      "filterLabel": "გაშუქების ფილტრი გამოცემის მიხედვით",
-      "filters": {
-        "all": "მთელი გაშუქება",
-        "ipn": "IPN",
-        "bmg": "BMG / BM.GE",
-        "entrepreneur": "Entrepreneur Georgia",
-        "aris": "edu.aris.ge",
-        "other": "სხვა გამოცემები"
-      },
-      "count": "{count} პუბლიკაცია"
+      "title": "IBSU მედიაში"
     },
     "events": {
       "crumb": "ღონისძიებები",

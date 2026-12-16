@@ -2633,18 +2633,7 @@
       "count": "{count, plural, one {# story} other {# stories}}"
     },
     "newsInTheMedia": {
-      "title": "IBSU in the media",
-      "lede": "How Georgia's press covers IBSU — interviews, features and reports from across the national media. Filter by outlet or read the latest below.",
-      "filterLabel": "Filter the coverage by outlet",
-      "filters": {
-        "all": "All coverage",
-        "ipn": "IPN",
-        "bmg": "BMG / BM.GE",
-        "entrepreneur": "Entrepreneur Georgia",
-        "aris": "edu.aris.ge",
-        "other": "Other outlets"
-      },
-      "count": "{count, plural, one {# item} other {# items}}"
+      "title": "IBSU in the media"
     },
     "events": {
       "crumb": "Events",
