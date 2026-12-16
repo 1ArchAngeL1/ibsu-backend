@@ -3081,73 +3081,38 @@
       }
     },
     "researchProjects": {
-      "title": "Research in motion",
-      "lede": "Funded and ongoing research projects led across IBSU’s five schools — from Erasmus+ and Horizon collaborations to nationally-funded studies and applied work with partners.",
-      "about": {
-        "heading": "Projects at a glance",
-        "back": "Back to research",
-        "body": [
-          "IBSU’s research projects turn questions into funded, time-bound work — often with partner universities abroad. They are coordinated through the research centres and reported through the journals and conferences."
-        ],
-        "stats": {
-          "erasmus": {
-            "value": "Erasmus+",
-            "label": "& Horizon collaborations"
-          },
-          "schools": {
-            "value": "5",
-            "label": "Schools leading projects"
-          },
-          "partners": {
-            "value": "Partners",
-            "label": "Across Europe & the region"
-          },
-          "applied": {
-            "value": "Applied",
-            "label": "& fundamental research"
+      "title": "Projects",
+      "pages": {
+        "international": {
+          "title": "International Projects",
+          "text": "**Pankisi Community Links**\n\nIBSU participated and its academic staff conducted online training in “Junior Achievement Georgia” (NGO) and USAID project: “Pankisi Community Links” sub-project “Teaching Business Concepts in Schools of Pankisi Valley”; Within the framework of the project, the “Junior Achievement” program “Be an Entrepreneur” was implemented in all seven schools of Pankisi Valley in the tenth, eleventh and twelfth grades.\n\nAlso, the university implements the program “Be an Entrepreneur” aiming to promote entrepreneurial initiatives by students in the upper classes by studying the main components of a business plan.\n\n**Computational Social Sciences for Development**\n\nIn February 2023, International Black Sea University won the first grant competition announced by the “Competitive Innovation Fund (CIF)” with the project: “Computational Social Sciences for Development” The following universities involved in the project: Ivane Javakhishvili Tbilisi State University, International Black Sea University and Akaki Tsereteli State University (Kutaisi).\n\nThe purpose of CIF is to develop specific directions for higher educational institutions, modernize academic programs and learning environments, and strengthen connections with the labor market; The project is jointly implemented by the Ministry of Education and Science of Georgia and the World Bank.\n\n**Digital Literacy and Multimedia Journalism**\n\nThe project “Digital Literacy and Multimedia Journalism” sponsored by the US Embassy took place from April 15 to November 15, 2022.\n\nThe main goal of the project was to develop students’ skills in fact-checking and creating multimedia journalistic products.\n\nIn April 2022, the administration of schools of journalism of the four universities involved in the project (GIPA, CU, UG, and IBSU) selected three students each to undergo internships at the Media Development Fund (MDF), in particular, at the fund’s “Laboratory of Myths” project. The first orientation meeting with the interns was held in MDF on May 11, 2022. After that, students worked remotely from home. Their work process was coordinated by MDF fact-checkers.\n\nFinally, 8 analytical materials were published on the website of the Laboratory of Myths. Out of these, 3 materials revealed disinformation and 5 materials revealed manipulation.",
+          "tabs": {
+            "about": {
+              "label": "About HERD",
+              "text": "- **Project Title –** Raising Research Capacity of Georgian HEIs through Developing R&D Units\n\n- **Source of funding –** EU EACEA ERASMUS+ KA2 ACTION (Capacity Building in the Field of Higher Education)\n\n- **Coordinating Institution –** Ivane Javakhishvili Tbilisi State University\n\n- **Project Coordinator –** Prof. Marine Chitashvili\n\n- **Institutional Coordinator –** Assoc.Prof.Dr. M. Murat Erguvan, Vice Rector for Science and Research\n\n- **Project Number –** 598207-EPP-1-2018-1- GE-EPPKA2-CBHE-SP\n\n- **Agreement Number –** 2018-2578\n\n- **Website ** – herd.tsu.ge, **Value ** –  €931,648.00, **Funds managed by IBSU** – €25,105.00"
+            },
+            "goal": {
+              "label": "Goal",
+              "text": "**The general aims of the project are as follows:**\n\n- To establish a joint research platform that would facilitate the planning, implementation and evaluation of research activities in the target universities.\n\n- To create an Online Georgian Research Portal that will display the state-of-the art information on the activities, human resources and infrastructure of the academic institutions in Georgia.\n\n- To upgrade the research management and data analysis skills of university administrative personnel for producing high quality research management, analyzing institutional research data and providing ground for further forecasting and strategic planning.\n\n- To enhance the capacity of the target universities in respect to research transfer and university-industry collaboration."
+            },
+            "partners": {
+              "label": "Partners",
+              "text": "**Project Partners from “Program Countries”:**\n\n- Technische Universitaet Dresden (TUD) – Germany\n\n- Université Clermont Auvergne (UCA) – France\n\n- University of Nice Sophia Antipolis (UNS) – France\n\n**Georgian Partners:**\n\n- Ivane Javakhishvili Tbilisi State University (TSU) (HERD Project Coordinator)\n\n- Ilia State University (ISU)\n\n- Georgian Technical University (GTU)\n\n- Tbilisi State Medical University (TSMU)\n\n- Akaki Tsereteli State University (ATSU)\n\n- Batumi Shota Rustaveli State University (BSU)\n\n- Iakob Gogebashvili Telavi State University (TESAU)\n\n- V.Sarajishvili Tbilisi State Conservatoire (TSC)\n\n- Caucasus University (CU)\n\n- David Tvildiani Medical University (DTMU)\n\n- International Black Sea University (IBSU)\n\n- Georgian Institute of Public Affairs (GIPA)\n\n- Ministry of Education, Science, Culture and Sport of Georgia (MESCS)\n\n- Shota Rustaveli National Science Foundation of Georgia (SRNSFG)\n\n- National Center for Education Quality Enhancement (NCEQE)\n\n- Georgian Innovation and Technology Agency (GITA)\n\n- National Intellectual Property Center of Georgia (IPCG)"
+            },
+            "activities": {
+              "label": "Activities",
+              "text": "HERD -ის პროექტში ჩართულ აკადემიურ პერსონალთან შემაჯამებელი შეხვედრა გაიმართა – [იხილეთ ბმული](/posts/herd-is-proektshi-chartul-akademiur-personaltan-shemajamebeli-shekhvedra-gaimart)\n\nდასრულდა ევროკავშირის მიერ დაფინანსებული „Erasmus+“-ის KA2-ის პროგრამის პროექტი ,,საქართველოს უმაღლეს საგანმანათლებლო დაწესებულებებში სამეცნიერო კვლევების განვითარების ხელშეწყობა“ – [იხილეთ ბმული](/posts/erasmus-ka2-is-programis-proekti-dasrulda)"
+            }
           }
-        }
-      },
-      "projects": {
-        "heading": "Selected projects",
-        "filterLabel": "Show projects",
-        "filters": {
-          "all": "All",
-          "ongoing": "Ongoing",
-          "completed": "Completed",
-          "international": "International"
         },
-        "status": {
-          "ongoing": "Ongoing",
-          "completed": "Completed"
+        "local": {
+          "title": "Local Projects",
+          "text": "**Georgia at the Crossroads of Empires**\n\nPolitics, Society, Time, Narratives of Georgian Integration\n\nOn February 23, 2023, the multidisciplinary research center received funding from the Shota Rustaveli National Science Foundation for the project application “Georgia at the Crossroads of Empires: Politics, Society, Time, Narratives of Georgian Integration”.\n\nThe project aims to: analyze the processes of Georgia’s integration with empires and global states in the pre-capitalist and capitalist eras, study the processes of Georgia’s integration into international global political networks and its results, and cover the political-social and cultural orientation of the Georgian state.\n\n**Explore the Caucasus, at the Crossroads of Empires**\n\nThe interdisciplinary summer school – “Explore the Caucasus, at the Crossroads of Empires” aims to prepare a new course of lectures for students of master’s and doctoral programs, which will be led by Georgian, Caucasian, and foreign scientists. The project is led by International Black Sea University’s associate professor, vice-rector for academic affairs, and invited lecturer.\n\n**The role of local action groups (LAGs) in rural governance**\n\nPolitical participation and decision-making at the municipal level\n\nOut of 463 project applications registered for the 2023 State Scientific Grants competition for fundamental research, in cooperation with Ivane Javakhishvili Tbilisi State University (leading organization), International Black Sea University project: “The Role of Local Action Groups (LAGs) in Rural Governance: political participation and decision-making process at the municipal level” took the 3rd place;\n\nThe participation of International Black Sea University was initiated by the assistant professor of the university, Temur Gugushvili; Affiliated associate professor of the same university, Dr. Tamar Kakutia, also participates in the project; Undergraduate and graduate students will also be involved in the research."
         },
-        "note": "Projects shown are illustrative of the kinds of work IBSU leads."
-      },
-      "how": {
-        "heading": "How a project runs",
-        "all": "All of research",
-        "steps": {
-          "idea": {
-            "title": "Idea & partners",
-            "body": "A research question is shaped into a proposal, often with partner universities abroad."
-          },
-          "funding": {
-            "title": "Funding",
-            "body": "The project applies to Erasmus+, Horizon, national grants or institutional support."
-          },
-          "delivery": {
-            "title": "Delivery",
-            "body": "The centres coordinate the work, the budget, mobility and reporting across its lifetime."
-          },
-          "results": {
-            "title": "Results",
-            "body": "Findings are published in the journals and presented at the University’s conferences."
-          }
+        "university": {
+          "title": "University Projects",
+          "text": "**Multidisciplinary Research**\n\nOn the initiative of the multidisciplinary research center, a round table seminar “Multidisciplinary research in humanities and social sciences” was held in May 2023.\n\n**Spring School Development of Imperial and Global Studies**\n\nIn 2022, on the initiative of the multidisciplinary center and with the funding of an internal university grant, foreign researchers were invited to a scientific event held within the spring school – project – “Spring School Development of Imperial and Global Studies”; The school was intended for young scientists."
         }
-      },
-      "propose": {
-        "heading": "Propose a project",
-        "body": "Have an idea, a partner or a call you’d like to apply to? The research office helps shape proposals, find partners and manage funded projects. Write to <email>research@ibsu.edu.ge</email>."
       }
     },
     "international": {
