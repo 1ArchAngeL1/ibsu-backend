@@ -2262,18 +2262,7 @@
     },
     "studentBlog": {
       "title": "IBSU Blog",
-      "lede": "Students in their own words — exchange diaries, study tips, internship stories and what it’s really like to study in Tbilisi.",
-      "feed": {
-        "filterLabel": "Filter posts",
-        "all": "All posts",
-        "categories": {
-          "exchange": "Exchange diaries",
-          "tips": "Study tips",
-          "career": "Internships & career",
-          "life": "Life in Tbilisi"
-        },
-        "count": "{count, plural, one {# post} other {# posts}}"
-      }
+      "search": "Search..."
     },
     "news": {
       "crumb": "News",
