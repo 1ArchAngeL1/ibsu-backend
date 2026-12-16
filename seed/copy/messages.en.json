@@ -3469,7 +3469,11 @@
         "gleen": {
           "title": "Co-founding GLEEN",
           "body": "IBSU is a co-founder of MIT's Global Leaders of the Entrepreneurship Educators Network."
-        }
+        },
+        "body": [
+          "**Universal AI** is the artificial-intelligence programme IBSU opens to its whole community through the MIT partnership. Every student and every member of the academic staff gets unlimited access — whatever school, whatever year, whatever background.",
+          "The programme starts from zero. It teaches what artificial intelligence actually is, how models are built and where they fail, the ethical questions they raise, and how to put AI to work in a real professional field — **without asking you to write a line of code first**."
+        ]
       },
       "platforms": {
         "heading": "A platform for commercialising ideas",
