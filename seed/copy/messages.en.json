@@ -4857,5 +4857,15 @@
       "aims": "The aim of the Office is to take relevant measures for systematic improvement of the quality of teaching and scientific-research work, to support constant increase of the academic staff’s professional level, to implement and develop modern methods of teaching, learning and evaluation; to carry out institutional research of the university and deliver results to the Rector and responsible people of the University for further consideration, together with appropriate recommendations.\n\nFor the realization of the set-out purposes, the Quality Assurance Office uses “Plan-Do-Check-Act (PDCA)” cycle approach:\n\nThe elaborated quality assurance mechanisms provide the continuous assessment of the University activities and resources to permanently develop them. Evaluation results shall be considered by all management levels of the University and further decisions for the planning and developing of the educational activities in the University shall be made based on these results.\n\nContact information: [quality@ibsu.edu.ge](mailto:quality@ibsu.edu.ge)\n+ 995 32 259 50 08 (132/133)",
       "reports": "**[The 2018-19 year report](https://ibsu.edu.ge/storage/2020/02/IBSU_R01F02.E_Activity-Report_QA-2018-2019.pdf)**\n\n**[2021-2022 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2021-2022-Ac.Performance-Report.-ALL-Faculties-1.pdf)**\n\n**[2022-2023 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2022-2023.-Academic-performance-report.-GE.-EN.pdf)**\n\n**[2022-2023 წლის აკადემიური საქმიანობის ანგარიშების შეფასება](https://pub-3b9c629f59504444b8db3be982c59050.r2.dev/wordpress/2024/12/2023-2024-%E1%83%90%E1%83%99%E1%83%90%E1%83%93%E1%83%94%E1%83%9B%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98-%E1%83%A1%E1%83%90%E1%83%A5%E1%83%9B%E1%83%98%E1%83%90%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1-%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98-.pdf)**"
     }
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search...",
+    "pages": "Pages",
+    "news": "News",
+    "all": "All results",
+    "empty": "Nothing found",
+    "close": "Close",
+    "count": "{count} results"
   }
 }

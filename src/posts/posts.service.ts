@@ -278,6 +278,49 @@ export class PostsService {
     return docs.map((doc) => (brief ? summary(doc) : full(doc)));
   }
 
+  /**
+   * The website's search over the news (16.12, client: "search all the
+   * content, live, as ibsu.edu.ge does"): live public posts whose title or
+   * standfirst, in either language, holds every word of the query —
+   * case-insensitive, in any order — newest first. The bodies stay out of
+   * the match and out of the answer: the standfirst is what a result
+   * shows, and a regular expression over 1,300 bodies on every keystroke
+   * of a live search is a cost the title and standfirst do not have.
+   */
+  async searchPublished(
+    q: string,
+    limit = 20,
+    skip = 0,
+  ): Promise<{ total: number; items: (PostSummary & { excerpt: PostFull["excerpt"] })[] }> {
+    const words = q
+      .trim()
+      .split(/\s+/)
+      .filter((w) => w.length > 0)
+      .slice(0, 6);
+    if (!words.length) return { total: 0, items: [] };
+    const fields = ["title.ka", "title.en", "excerpt.ka", "excerpt.en"];
+    const filter: Record<string, unknown> = {
+      status: "published",
+      visibility: { $nin: ["private", "password"] },
+      publishedAt: { $lte: new Date() },
+      $and: words.map((w) => {
+        const rx = new RegExp(escapeRegExp(w), "i");
+        return { $or: fields.map((f) => ({ [f]: rx })) };
+      }),
+    };
+    const [total, docs] = await Promise.all([
+      this.posts.countDocuments(filter).exec(),
+      this.posts
+        .find(filter)
+        .select("-body")
+        .sort({ publishedAt: -1 })
+        .skip(Math.max(skip, 0))
+        .limit(Math.min(Math.max(limit, 1), 50))
+        .exec(),
+    ]);
+    return { total, items: docs.map((doc) => ({ ...summary(doc), excerpt: doc.excerpt })) };
+  }
+
   /** One live post by slug, for the website's post page. Null if not public. */
   async publishedBySlug(slug: string): Promise<PostFull | null> {
     const doc = await this.posts
