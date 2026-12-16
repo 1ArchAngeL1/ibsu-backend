@@ -2271,9 +2271,6 @@
       "desks": {
         "heading": "Across the newsroom",
         "all": "All university news",
-        "body": [
-          "Five desks, one newsroom. University-wide stories, school news colour-coded across all five schools, international and scientific news, and student life — each opens onto its own feed."
-        ],
         "ibsu": {
           "title": "IBSU news"
         },
