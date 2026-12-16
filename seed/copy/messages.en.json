@@ -2754,7 +2754,7 @@
     },
     "researchJournals": {
       "crumb": "Journals",
-      "title": "Scientific journals",
+      "title": "Journals",
       "lede": "Six peer-reviewed journals, each accepting original research from IBSU researchers and the wider academic community.",
       "about": {
         "heading": "The six journals"
@@ -3034,51 +3034,7 @@
       }
     },
     "researchBooks": {
-      "title": "Research between covers",
-      "lede": "Scholarly books, monographs and edited volumes authored across IBSU’s five schools — the longer-form side of the University’s research output.",
-      "about": {
-        "heading": "Books at a glance",
-        "back": "Back to research",
-        "body": [
-          "Where journal articles carry a single result, books carry whole arguments. IBSU’s scholars author monographs, textbooks and edited volumes — many of them held in the University library and used in teaching."
-        ],
-        "stats": {
-          "monographs": {
-            "value": "Monographs",
-            "label": "Single-author research books"
-          },
-          "edited": {
-            "value": "Edited",
-            "label": "Volumes & collections"
-          },
-          "schools": {
-            "value": "5",
-            "label": "Schools authoring"
-          },
-          "library": {
-            "value": "Library",
-            "label": "Held & catalogued"
-          }
-        }
-      },
-      "featured": {
-        "heading": "Featured title"
-      },
-      "catalogue": {
-        "heading": "Selected books",
-        "library": "In the library",
-        "note": "Titles shown are illustrative of IBSU’s book output."
-      },
-      "formats": {
-        "monograph": "Monograph",
-        "textbook": "Textbook",
-        "collection": "Collection",
-        "editedVolume": "Edited volume"
-      },
-      "publish": {
-        "heading": "Publish a book",
-        "body": "Working on a monograph, textbook or edited volume? The research office can advise on peer review, the publication process and depositing your title in the library. Write to <email>research@ibsu.edu.ge</email>."
-      }
+      "title": "Books"
     },
     "researchProjects": {
       "title": "Projects",
