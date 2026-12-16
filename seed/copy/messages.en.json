@@ -347,30 +347,6 @@
         "fineprint": "Your details are used only to contact you and are not shared with third parties."
       }
     },
-    "careerGuide": {
-      "heading": "Three steps",
-      "lede": "The International Black Sea University offers advice and recommendations from specialists who have succeeded in a range of professions, together with practical exercises for planning your career.",
-      "steps": {
-        "read": {
-          "title": "Read yourself",
-          "body": "Short exercises that surface your strengths, interests and the way you like to work."
-        },
-        "meet": {
-          "title": "Meet the professions",
-          "body": "Sessions with practitioners on what a working day in a field really looks like."
-        },
-        "map": {
-          "title": "Map it to a program",
-          "body": "Match your subjects and scores to IBSU programs — and a route from program to first job."
-        }
-      },
-      "register": "Get the career guide",
-      "form": {
-        "heading": "Get the career guide",
-        "intro": "Fill in the registration form to get access to the career guide's materials.",
-        "thanksNote": "Thanks — we've saved your details, and you'll get access to the career guide's materials shortly."
-      }
-    },
     "mockExam": {
       "kicker": "Mock exam",
       "heading": "Sit the real thing — before it counts",
@@ -4586,12 +4562,20 @@
       }
     },
     "applicantsCareerGuide": {
-      "crumb": "Career guide",
-      "title": "Career guide",
-      "lede": "A guided mini-course from IBSU's career team, built around people who actually work in the fields you are weighing up.",
-      "cta": {
-        "heading": "Not sure where to start?",
-        "label": "Take the profession test"
+      "crumb": "Career Guidance",
+      "title": "Career Guidance",
+      "heading": "Description",
+      "text": "International Black Sea University offers the advice, recommendations and practical exercises of successful specialists in various professions for career planning.",
+      "access": "In order to get access to the relevant material, please fill in the registration form.",
+      "note": "*If you want to open the link again, you can use the link sent to your e-mail without registering.",
+      "form": {
+        "name": "Full name",
+        "email": "E-mail",
+        "phone": "Mobile number",
+        "grade": "Grade",
+        "consentContact": "I agree that International Black Sea University may use my personal information to contact me, on condition that it is not passed to third parties.",
+        "consentMedia": "I agree that photo/video material taken at the training may be published by the university on its online communication channels.",
+        "submit": "Send"
       }
     },
     "applicantsMockExam": {
