@@ -4247,21 +4247,6 @@
       "crumb": "Choose a profession",
       "title": "Choose a profession",
       "lede": "Find out which field fits your interests — before you choose a programme.",
-      "how": {
-        "heading": "How it works",
-        "register": {
-          "title": "Register",
-          "body": "Your name, grade, personal ID and mobile number."
-        },
-        "test": {
-          "title": "Take the test",
-          "body": "Sixty-eight quick yes-or-no questions, about five minutes."
-        },
-        "result": {
-          "title": "Get your result",
-          "body": "The IBSU school and the programmes that match how you think."
-        }
-      },
       "cta": {
         "heading": "From profession to career",
         "label": "Career guide"
