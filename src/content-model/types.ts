@@ -133,6 +133,12 @@ export interface CollectionDef {
   label: string;
   /** the admin sidebar group this sits under */
   group: string;
+  /**
+   * Edited on a screen of its own (the page builder, the menu editor), so
+   * the Collections list leaves it out. Its records are served and saved
+   * like any other collection's.
+   */
+  hidden?: boolean;
   kind: CollectionKind;
   /** one line in the admin explaining what this feeds */
   description?: string;

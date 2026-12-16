@@ -138,6 +138,7 @@ export class ContentService {
         snapshot: existing.draft ?? existing.data,
         action: "save",
         actor,
+        coalesceMinutes: 10,
       });
       existing.draft = clean;
       existing.updatedBy = actor?.id;

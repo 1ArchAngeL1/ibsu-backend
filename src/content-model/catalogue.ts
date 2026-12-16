@@ -1630,6 +1630,80 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
       },
     ],
   },
+  {
+    /*
+     * The site's pages as an editor arranges them (16.12, client: "make the
+     * whole website dynamic like WordPress").
+     *
+     * One record per address. For a page the site draws in code — /about,
+     * /schools/[school] — it holds that page's arrangement: which of its
+     * designed sections show, in what order, and the blocks an editor has
+     * put between them. For any other address it is a page of its own,
+     * built from blocks alone, served by the website's catch-all route.
+     *
+     * The key is the address with its slashes turned to `~` (`about~mission`,
+     * `index` for the home page), because a key travels in URL path segments
+     * and an encoded slash does not survive every hop.
+     *
+     * Hidden from the Collections list: the admin's Pages screen is its
+     * editor, and the raw JSON form would only be a way to break a page.
+     */
+    name: "sitePages",
+    label: "Site pages",
+    group: "Site",
+    kind: "list",
+    hidden: true,
+    description:
+      "Every page of the site as an editor arranges it: its sections, their order, the blocks added between them, and its search and sharing details.",
+    titleField: "route",
+    keyField: "route",
+    sortField: "route",
+    sortDirection: "asc",
+    tags: [],
+    routes: ["/[...slug]"],
+    fields: [
+      { name: "route", label: "Address", kind: "text", required: true, listColumn: true },
+      {
+        name: "custom",
+        label: "Built here",
+        kind: "boolean",
+        help: "A page made in the page builder, at an address the site does not draw in code. Off for a designed page's arrangement.",
+      },
+      {
+        name: "title",
+        label: "Title",
+        kind: "text",
+        localized: true,
+        listColumn: true,
+        help: "The page's heading. A page the site draws in code takes its heading from Page copy; this is for pages built here.",
+      },
+      {
+        name: "hero",
+        label: "Banner",
+        kind: "image",
+        nullable: true,
+        help: "The photograph behind the heading, for a page built here.",
+      },
+      {
+        name: "seo",
+        label: "Search and sharing",
+        kind: "object",
+        fields: [
+          { name: "title", label: "Title in search results", kind: "text", localized: true },
+          { name: "description", label: "Description", kind: "textarea", localized: true, rows: 3 },
+          { name: "image", label: "Sharing image", kind: "image", nullable: true },
+          { name: "noindex", label: "Keep out of search engines", kind: "boolean" },
+        ],
+      },
+      {
+        name: "sections",
+        label: "Sections",
+        kind: "json",
+        nullable: true,
+        help: "The page's sections in order — the site's own, by name, and the blocks added here, with their content.",
+      },
+    ],
+  },
 ];
 
 function patch(collection: CollectionDef): CollectionDef {
@@ -1723,6 +1797,9 @@ export function findCollection(name: string): CollectionDef | undefined {
 export function collectionGroups(): { group: string; collections: CollectionDef[] }[] {
   const groups: { group: string; collections: CollectionDef[] }[] = [];
   for (const collection of COLLECTIONS) {
+    // A collection with a screen of its own (Pages, Menus) is not listed
+    // again as a raw form under Collections.
+    if (collection.hidden) continue;
     let group = groups.find((g) => g.group === collection.group);
     if (!group) {
       group = { group: collection.group, collections: [] };
