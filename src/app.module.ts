@@ -19,6 +19,7 @@ import { PublishModule } from "./publish/publish.module";
 import { SiteModule } from "./site/site.module";
 import { FormsModule } from "./forms/forms.module";
 import { SearchModule } from "./search/search.module";
+import { MailModule } from "./mail/mail.module";
 
 @Module({
   imports: [
@@ -49,6 +50,7 @@ import { SearchModule } from "./search/search.module";
     SiteModule,
     FormsModule,
     SearchModule,
+    MailModule,
   ],
   providers: [
     { provide: APP_GUARD, useClass: ThrottlerGuard },

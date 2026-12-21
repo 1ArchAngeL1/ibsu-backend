@@ -1,6 +1,7 @@
 import {
   BadRequestException,
   Injectable,
+  Logger,
   NotFoundException,
   type OnModuleInit,
 } from "@nestjs/common";
@@ -11,17 +12,25 @@ import { StorageService } from "../storage/storage.service";
 import {
   FormSubmission,
   type FormSubmissionDocument,
-  type SubmissionStatus,
+  type SubmissionMeta,
 } from "../schemas/form-submission.schema";
 import { ContentRecord, type ContentRecordDocument } from "../schemas/content-record.schema";
+import { Form, type FormDocument } from "../schemas/form.schema";
+import { Counter, type CounterDocument } from "../schemas/setting.schema";
+import { MailService } from "../mail/mail.service";
+import { PublishService } from "../publish/publish.service";
 import {
   FORMS,
   SCHOOLS,
+  isDisplay,
   type FieldDef,
   type FormDef,
   type InputDef,
+  type L,
   type Option,
 } from "./definitions";
+import { renderNotification } from "./notify";
+import { DEFAULT_SETTINGS } from "./templates";
 
 /** How long one value may be: a line, or a passage. */
 const MAX_LINE = 300;
@@ -43,6 +52,13 @@ export interface UploadedForm {
   buffer: Buffer;
 }
 
+/** What the website passes on about the person answering. */
+export interface ClientInfo {
+  ip: string;
+  agent: string;
+  url: string;
+}
+
 /**
  * Submissions from one address, per form, inside the window. Generous for
  * a person — the office's own staff fill these in from one office network —
@@ -52,7 +68,11 @@ const PER_CLIENT = 8;
 const WINDOW_MS = 10 * 60_000;
 
 /**
- * The site's application forms: what each one asks, and what was sent.
+ * The site's forms, as the website reads and answers them.
+ *
+ * Two kinds, answered the same way: the forms written in code
+ * (definitions.ts — the clubs office's and the conferences'), and the forms
+ * made in the admin (Forms → New form), kept in the `forms` collection.
  *
  * A form is answered only through the website's own server (see the
  * controller), which is why there is no captcha: a browser never reaches
@@ -61,12 +81,17 @@ const WINDOW_MS = 10 * 60_000;
  */
 @Injectable()
 export class FormsService implements OnModuleInit {
+  private readonly log = new Logger(FormsService.name);
   private recent = new Map<string, number[]>();
 
   constructor(
     @InjectModel(FormSubmission.name) private readonly submissions: Model<FormSubmissionDocument>,
     @InjectModel(ContentRecord.name) private readonly records: Model<ContentRecordDocument>,
+    @InjectModel(Form.name) private readonly forms: Model<FormDocument>,
+    @InjectModel(Counter.name) private readonly counters: Model<CounterDocument>,
     private readonly storage: StorageService,
+    private readonly mail: MailService,
+    private readonly publish: PublishService,
   ) {}
 
   onModuleInit() {
@@ -75,16 +100,112 @@ export class FormsService implements OnModuleInit {
     setInterval(() => this.prune(Date.now()), WINDOW_MS).unref();
   }
 
-  definition(id: string): FormDef {
-    const form = FORMS.find((f) => f.id === id);
-    if (!form) throw new NotFoundException(`No form called ${id}.`);
-    return form;
+  /**
+   * The next number in a running count ("form", "submission"), never below
+   * `atLeast` — so numbers brought over from elsewhere are not handed out
+   * again.
+   */
+  async next(name: string, atLeast = 0): Promise<number> {
+    if (atLeast > 0) {
+      await this.counters
+        .updateOne({ _id: name }, { $max: { seq: atLeast } }, { upsert: true })
+        .catch(() => undefined);
+    }
+    const row = await this.counters
+      .findOneAndUpdate({ _id: name }, { $inc: { seq: 1 } }, { upsert: true, new: true })
+      .lean();
+    return row?.seq ?? 1;
   }
 
-  /** A form with its read-at-request-time options filled in. */
+  /* ------------------------------------------------------------ reading */
+
+  /** A form in code, by id, or undefined. */
+  code(id: string): FormDef | undefined {
+    return FORMS.find((f) => f.id === id);
+  }
+
+  /** Throws a 404 unless a form of this name takes answers at all. */
+  async assertExists(id: string): Promise<void> {
+    if (this.code(id)) return;
+    const found = await this.forms.exists({ key: id, builtin: false, status: "active" });
+    if (!found) throw new NotFoundException(`No form called ${id}.`);
+  }
+
+  /**
+   * A form as the website draws it: a code form with its read-at-request-
+   * time options filled in, or one made in the admin — but only while it is
+   * active, and with `closed` set when its schedule or its limit says it
+   * takes no answers now.
+   */
   async resolved(id: string): Promise<FormDef> {
-    const form = this.definition(id);
-    const clubs = await this.clubOptions();
+    const code = this.code(id);
+    if (code) return this.fillOptions(code);
+    const doc = await this.forms.findOne({ key: id, builtin: false }).lean<Form>();
+    if (!doc || doc.status !== "active") throw new NotFoundException(`No form called ${id}.`);
+    return this.toDef(doc, await this.closedFor(doc, false));
+  }
+
+  /** A form for the admin to read answers against, active or not. */
+  async forAdmin(id: string): Promise<FormDef> {
+    const code = this.code(id);
+    if (code) return this.fillOptions(code);
+    const doc = await this.forms.findOne({ key: id, builtin: false }).lean<Form>();
+    if (!doc) throw new NotFoundException(`No form called ${id}.`);
+    return this.toDef(doc, null);
+  }
+
+  toDef(doc: Form, closed: L | null): FormDef {
+    const settings = { ...DEFAULT_SETTINGS, ...(doc.settings ?? {}) };
+    const confirmation = { ...DEFAULT_SETTINGS.confirmation, ...(settings.confirmation ?? {}) };
+    const s = settings.schedule;
+    return {
+      id: doc.key,
+      title: doc.title,
+      intro: doc.intro ?? { ka: "", en: "" },
+      fields: doc.fields ?? [],
+      submit: doc.submit,
+      thanks: confirmation.message,
+      editable: true,
+      confirmation: { type: confirmation.type, url: confirmation.url, after: confirmation.after },
+      closed,
+      schedule: s?.enabled
+        ? {
+            start: s.start,
+            end: s.end,
+            pending: pickMessage(s.pending, CLOSED_PENDING),
+            expired: pickMessage(s.expired, CLOSED_EXPIRED),
+          }
+        : null,
+    };
+  }
+
+  /**
+   * Why a form takes no answers now, in its own words — or null. The
+   * schedule is left to the browser when drawing (`withSchedule` false: the
+   * page is cached, and a cached "not open yet" would outlive the opening);
+   * an answer checks it here.
+   */
+  private async closedFor(doc: Form, withSchedule = true): Promise<L | null> {
+    const settings = { ...DEFAULT_SETTINGS, ...(doc.settings ?? {}) };
+    const now = Date.now();
+    const s = settings.schedule;
+    if (withSchedule && s?.enabled) {
+      const start = s.start ? Date.parse(s.start) : NaN;
+      const end = s.end ? Date.parse(s.end) : NaN;
+      if (Number.isFinite(start) && now < start) return pickMessage(s.pending, CLOSED_PENDING);
+      if (Number.isFinite(end) && now > end) return pickMessage(s.expired, CLOSED_EXPIRED);
+    }
+    const l = settings.limit;
+    if (l?.enabled && l.max > 0) {
+      const count = await this.submissions.countDocuments({ form: doc.key, status: { $nin: ["spam", "trash"] } });
+      if (count >= l.max) return pickMessage(l.message, CLOSED_FULL);
+    }
+    return null;
+  }
+
+  async fillOptions(form: FormDef): Promise<FormDef> {
+    const needsClubs = JSON.stringify(form.fields).includes('"optionsFrom":"clubs"');
+    const clubs = needsClubs ? await this.clubOptions() : [];
     const fill = (field: InputDef): InputDef =>
       field.optionsFrom === "clubs"
         ? { ...field, options: clubs }
@@ -98,7 +219,9 @@ export class FormsService implements OnModuleInit {
           ? { ...field, fields: field.fields.map(fill) }
           : field.kind === "rows"
             ? { ...field, columns: field.columns.map(fill) }
-            : fill(field),
+            : isDisplay(field)
+              ? field
+              : fill(field),
       ),
     };
   }
@@ -147,7 +270,7 @@ export class FormsService implements OnModuleInit {
    * guess, and the answer that follows carries that address (`value`).
    */
   async upload(id: string, file: UploadedForm | undefined): Promise<{ url: string; name: string; size: number }> {
-    const form = this.definition(id);
+    const form = await this.resolved(id);
     const takesFiles = form.fields.some((f) => f.kind === "file");
     if (!takesFiles) throw new BadRequestException("This form takes no files.");
     if (!file || !file.buffer?.length) throw new BadRequestException("No file was sent.");
@@ -170,25 +293,65 @@ export class FormsService implements OnModuleInit {
     return { url, name: file.originalname, size: file.size };
   }
 
-  async submit(id: string, input: unknown, locale: string): Promise<{ ok: true }> {
+  async submit(id: string, input: unknown, locale: string, client: ClientInfo): Promise<{ ok: true }> {
     const form = await this.resolved(id);
+    const doc = form.editable ? await this.forms.findOne({ key: id }).lean<Form>() : null;
+    const closed = doc ? await this.closedFor(doc) : null;
+    if (closed) {
+      throw new BadRequestException({ message: "closed", closed, errors: {} });
+    }
     const errors: Record<string, string> = {};
     const data = this.clean(form.fields, input, errors, "", id);
     if (Object.keys(errors).length > 0) {
       throw new BadRequestException({ message: "Some answers need another look.", errors });
     }
-    await this.submissions.create({ form: id, data, locale: locale === "en" ? "en" : "ka" });
+    const serial = await this.next("submission");
+    const meta: SubmissionMeta = { ip: client.ip, url: client.url, ...describeAgent(client.agent) };
+    const row = await this.submissions.create({
+      form: id,
+      serial,
+      data,
+      locale: locale === "en" ? "en" : "ka",
+      meta,
+      text: searchText(data),
+    });
+    // the one that fills the form: pages showing it should now say it is full
+    if (doc?.settings?.limit?.enabled && (await this.closedFor(doc, false))) {
+      void this.publish.revalidate([PublishService.tagFor("forms")]);
+    }
+    // the answer is kept whatever the mail server does
+    void this.notify(id, form, row.toObject() as FormSubmission & { _id: unknown }).catch((error: Error) =>
+      this.log.warn(`notifications for ${id} failed: ${error.message}`),
+    );
     return { ok: true };
+  }
+
+  /**
+   * Sends the form's enabled email notifications for one answer — or, with
+   * `only`, just those (the entry screen's "Resend"), enabled or not.
+   */
+  async notify(id: string, form: FormDef, row: FormSubmission & { _id: unknown }, only?: string[]): Promise<number> {
+    const doc = await this.forms.findOne({ key: id }).lean<Form>();
+    const notes = (doc?.notifications ?? []).filter((n) => (only ? only.includes(n.id) : n.enabled));
+    let sent = 0;
+    for (const note of notes) {
+      const mail = renderNotification(note, form, row);
+      if (!mail) continue;
+      const result = await this.mail.send({ ...mail, source: `form:${id}` });
+      if (result.ok) sent += 1;
+    }
+    return sent;
   }
 
   /**
    * The answer as the form's fields describe it, and nothing else: an
    * unknown key is dropped, every value is a trimmed string of bounded
-   * length, a choice must be one of its options. `errors` collects what is
-   * missing or malformed, keyed by the field's path (`president.email`,
-   * `founders.2.name`), which is how the website marks the input.
+   * length (a list of them for ticked boxes), a choice must be one of its
+   * options. `errors` collects what is missing or malformed, keyed by the
+   * field's path (`president.email`, `founders.2.name`), which is how the
+   * website marks the input.
    */
-  private clean(
+  clean(
     fields: FieldDef[],
     input: unknown,
     errors: Record<string, string>,
@@ -199,6 +362,7 @@ export class FormsService implements OnModuleInit {
     const out: Record<string, unknown> = {};
     for (const field of fields) {
       const path = `${prefix}${field.name}`;
+      if (isDisplay(field)) continue;
       if (field.kind === "group") {
         out[field.name] = this.clean(field.fields, source[field.name], errors, `${path}.`, formId);
       } else if (field.kind === "rows") {
@@ -213,6 +377,13 @@ export class FormsService implements OnModuleInit {
           );
         if (field.required && kept.length === 0) errors[path] = "required";
         out[field.name] = kept.map((row, i) => this.clean(field.columns, row, errors, `${path}.${i}.`, formId));
+      } else if (field.kind === "checkbox") {
+        const raw = source[field.name];
+        const list = (Array.isArray(raw) ? raw : typeof raw === "string" && raw ? [raw] : []).map((v) => String(v));
+        const ok = list.every((v) => field.options?.some((o) => o.value === v));
+        if (!ok) errors[path] = "invalid";
+        else if (field.required && list.length === 0) errors[path] = "required";
+        out[field.name] = ok ? [...new Set(list)] : [];
       } else {
         const value = this.value(field, source[field.name], formId);
         if (value === null) {
@@ -228,7 +399,10 @@ export class FormsService implements OnModuleInit {
 
   /** One value, cleaned; `null` when it is present but not acceptable. */
   private value(field: InputDef, raw: unknown, formId = ""): string | null {
-    if (raw === undefined || raw === null) return "";
+    if (field.kind === "consent") {
+      return raw === true || raw === "yes" || raw === "on" || raw === "true" ? "yes" : "";
+    }
+    if (raw === undefined || raw === null) return field.kind === "hidden" ? (field.default ?? "") : "";
     if (typeof raw !== "string" && typeof raw !== "number") return null;
     const text = String(raw).trim();
     if (text === "") return "";
@@ -239,7 +413,12 @@ export class FormsService implements OnModuleInit {
       case "tel":
         return /^[+\d][\d\s()-]{4,24}$/.test(text) ? text : null;
       case "number":
-        return /^\d{1,6}$/.test(text) ? text : null;
+        // a count, a personal number, a phone number typed into a number
+        // field (the old site's forms did that): digits, perhaps a sign or
+        // a decimal part
+        return /^[+-]?\d[\d\s]{0,24}([.,]\d+)?$/.test(text) ? text : null;
+      case "url":
+        return /^https?:\/\/\S+$/i.test(text) ? text : null;
       case "date":
         return /^\d{4}-\d{2}-\d{2}$/.test(text) ? text : null;
       case "time":
@@ -255,59 +434,69 @@ export class FormsService implements OnModuleInit {
         return text;
     }
   }
+}
 
-  /* ------------------------------------------------------------- admin */
+const CLOSED_PENDING: L = {
+  ka: "ფორმა ჯერ არ არის გახსნილი.",
+  en: "This form is not open yet.",
+};
+const CLOSED_EXPIRED: L = {
+  ka: "ფორმა დახურულია.",
+  en: "This form is closed.",
+};
+const CLOSED_FULL: L = {
+  ka: "ადგილები შევსებულია — ფორმა აღარ იღებს განაცხადებს.",
+  en: "This form has all the answers it can take.",
+};
 
-  /** Every form, with how many answers wait unread. */
-  async overview() {
-    const counts = await this.submissions.aggregate<{ _id: { form: string; status: string }; n: number }>([
-      { $group: { _id: { form: "$form", status: "$status" }, n: { $sum: 1 } } },
-    ]);
-    const count = (form: string, status: string) =>
-      counts.find((c) => c._id.form === form && c._id.status === status)?.n ?? 0;
-    return FORMS.map((f) => ({
-      id: f.id,
-      title: f.title,
-      new: count(f.id, "new"),
-      read: count(f.id, "read"),
-      archived: count(f.id, "archived"),
-    }));
-  }
+function pickMessage(given: L | undefined, fallback: L): L {
+  return given && (given.ka?.trim() || given.en?.trim()) ? given : fallback;
+}
 
-  async list(form: string, status: SubmissionStatus | undefined, skip: number, limit: number) {
-    const filter: Record<string, unknown> = { form };
-    filter.status = status ?? { $ne: "archived" };
-    const [rows, total] = await Promise.all([
-      this.submissions
-        .find(filter)
-        .sort({ createdAt: -1 })
-        .skip(skip)
-        .limit(Math.min(limit, 200))
-        .lean(),
-      this.submissions.countDocuments(filter),
-    ]);
-    return {
-      form: await this.resolved(form),
-      total,
-      rows: rows.map((r) => ({
-        id: String(r._id),
-        data: r.data,
-        locale: r.locale,
-        status: r.status,
-        createdAt: r.createdAt,
-      })),
-    };
-  }
+/** Every value of an answer in one lower-case line, for searching. */
+export function searchText(data: unknown): string {
+  const parts: string[] = [];
+  const walk = (v: unknown) => {
+    if (typeof v === "string") parts.push(v);
+    else if (typeof v === "number") parts.push(String(v));
+    else if (Array.isArray(v)) v.forEach(walk);
+    else if (v && typeof v === "object") Object.values(v).forEach(walk);
+  };
+  walk(data);
+  return parts.join(" ").toLowerCase().slice(0, 20000);
+}
 
-  async setStatus(id: string, status: SubmissionStatus) {
-    const row = await this.submissions.findByIdAndUpdate(id, { status }, { new: true }).lean();
-    if (!row) throw new NotFoundException("No such submission.");
-    return { ok: true };
-  }
-
-  async remove(id: string) {
-    const row = await this.submissions.findByIdAndDelete(id).lean();
-    if (!row) throw new NotFoundException("No such submission.");
-    return { ok: true };
-  }
+/** The browser, system and kind of device a user-agent string names. */
+export function describeAgent(agent: string): { browser: string; os: string; device: string } {
+  const ua = agent || "";
+  const browser = /Edg\//.test(ua)
+    ? "Edge"
+    : /OPR\/|Opera/.test(ua)
+      ? "Opera"
+      : /SamsungBrowser/.test(ua)
+        ? "Samsung Internet"
+        : /Firefox\//.test(ua)
+          ? "Firefox"
+          : /Chrome\/|CriOS/.test(ua)
+            ? "Chrome"
+            : /Safari\//.test(ua)
+              ? "Safari"
+              : ua
+                ? "Other"
+                : "";
+  const os = /Windows/.test(ua)
+    ? "Windows"
+    : /iPhone|iPad|iPod/.test(ua)
+      ? "iOS"
+      : /Android/.test(ua)
+        ? "Android"
+        : /Mac OS X|Macintosh/.test(ua)
+          ? "macOS"
+          : /Linux/.test(ua)
+            ? "Linux"
+            : ua
+              ? "Other"
+              : "";
+  const device = /iPad|Tablet/.test(ua) ? "Tablet" : /Mobi|iPhone|Android/.test(ua) ? "Mobile" : ua ? "Desktop" : "";
+  return { browser, os, device };
 }

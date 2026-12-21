@@ -2,7 +2,7 @@
  * The clubs office's application forms, ported from clubs.ibsu.edu.ge
  * (2.12, client): join a club, start a club, an activity application and a
  * goods request. The portal submitted them into its own back office; here
- * they are stored as submissions and read in the admin (Clubs → Applications).
+ * they are stored as submissions and read in the admin (Forms → Entries).
  *
  * The fields are the portal's, in its order and with its Georgian labels;
  * the English is ours, as the portal's /en/ pages were untranslated. Three
@@ -29,10 +29,31 @@ export interface Option {
   label: L;
 }
 
+/** How much of the form's row a field takes. */
+export type Width = "full" | "half" | "third" | "twoThirds";
+
+export const INPUT_KINDS = [
+  "text",
+  "email",
+  "tel",
+  "number",
+  "date",
+  "time",
+  "textarea",
+  "select",
+  "radio",
+  "checkbox",
+  "url",
+  "file",
+  "consent",
+  "hidden",
+] as const;
+export type InputKind = (typeof INPUT_KINDS)[number];
+
 export interface InputDef {
   name: string;
   label: L;
-  kind: "text" | "email" | "tel" | "number" | "date" | "time" | "textarea" | "select" | "radio" | "file";
+  kind: InputKind;
   required?: boolean;
   options?: Option[];
   /**
@@ -45,6 +66,27 @@ export interface InputDef {
   placeholder?: L;
   /** a short line under the label */
   help?: L;
+  /** forms made in the admin: how much of the row it takes (full when unset) */
+  width?: Width;
+  /** a starting value — a hidden field's whole value */
+  default?: string;
+  /** `consent` only: the sentence beside the tick box */
+  text?: L;
+}
+
+/**
+ * Something a form shows but nobody answers: a heading that breaks a long
+ * form into parts (`section`) or a passage of text (`html`). Forms made in
+ * the admin only.
+ */
+export interface DisplayDef {
+  kind: "section" | "html";
+  name: string;
+  /** the section's heading */
+  label?: L;
+  /** the passage, as HTML, or the line under a section's heading */
+  text?: L;
+  width?: Width;
 }
 
 /** Several inputs under one heading, answered as one object. */
@@ -66,7 +108,10 @@ export interface RowsDef {
   addLabel: L;
 }
 
-export type FieldDef = InputDef | GroupDef | RowsDef;
+export type FieldDef = InputDef | GroupDef | RowsDef | DisplayDef;
+
+export const isDisplay = (field: FieldDef): field is DisplayDef =>
+  field.kind === "section" || field.kind === "html";
 
 export interface FormDef {
   id: string;
@@ -76,6 +121,18 @@ export interface FormDef {
   submit: L;
   /** shown in place of the form once it is sent */
   thanks: L;
+  /** made in the admin (Forms), rather than here */
+  editable?: boolean;
+  /** forms made in the admin: what happens once it is sent */
+  confirmation?: { type: "message" | "page" | "url"; url?: string; after: "hide" | "reset" };
+  /** set when the form takes no answers now — not open yet, closed, or full */
+  closed?: L | null;
+  /**
+   * forms made in the admin: when it takes answers. The page is cached, so
+   * the browser checks this against its own clock; the API checks it again
+   * on every answer.
+   */
+  schedule?: { start: string; end: string; pending: L; expired: L } | null;
 }
 
 const req = true;
@@ -315,8 +372,8 @@ export const FORMS: FormDef[] = [
  * sends the file first (FormsService.upload) and the answer carries its
  * address.
  *
- * The answers land beside the clubs' in the admin (Applications), under
- * each form's title. Nothing is mailed: the organisers read them there.
+ * The answers land beside the clubs' in the admin (Forms → Entries), under
+ * each form's title, and are emailed only if a notification is set up there.
  */
 const en = (text: string): L => ({ ka: text, en: text });
 const ABSTRACT = ".pdf,.doc,.docx";
