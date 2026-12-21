@@ -2,10 +2,11 @@ import { Module } from "@nestjs/common";
 import { ConfigModule, ConfigService } from "@nestjs/config";
 import { MongooseModule } from "@nestjs/mongoose";
 import { APP_GUARD } from "@nestjs/core";
-import { ThrottlerGuard, ThrottlerModule } from "@nestjs/throttler";
+import { ThrottlerModule } from "@nestjs/throttler";
 import { loadConfig, type AppConfig } from "./config/configuration";
 import { JwtAuthGuard } from "./common/guards/jwt-auth.guard";
 import { RolesGuard } from "./common/guards/roles.guard";
+import { SiteThrottlerGuard } from "./common/guards/site-throttler.guard";
 import { AuthModule } from "./auth/auth.module";
 import { UsersModule } from "./users/users.module";
 import { CopyModule } from "./copy/copy.module";
@@ -35,7 +36,8 @@ import { MailModule } from "./mail/mail.module";
         uri: config.get("app", { infer: true }).mongoUri,
       }),
     }),
-    // A floor under the whole API. The sign-in route sets its own, stricter.
+    // A floor under the whole API, for everybody but the website's own server
+    // (SiteThrottlerGuard). The sign-in route sets its own, stricter.
     ThrottlerModule.forRoot([{ ttl: 60_000, limit: 300 }]),
     AuthModule,
     UsersModule,
@@ -53,7 +55,7 @@ import { MailModule } from "./mail/mail.module";
     MailModule,
   ],
   providers: [
-    { provide: APP_GUARD, useClass: ThrottlerGuard },
+    { provide: APP_GUARD, useClass: SiteThrottlerGuard },
     // Order matters: authenticate, then check the role.
     { provide: APP_GUARD, useClass: JwtAuthGuard },
     { provide: APP_GUARD, useClass: RolesGuard },

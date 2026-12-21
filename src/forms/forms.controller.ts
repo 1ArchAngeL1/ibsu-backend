@@ -16,11 +16,11 @@ import {
 } from "@nestjs/common";
 import { FileInterceptor } from "@nestjs/platform-express";
 import { ConfigService } from "@nestjs/config";
-import { timingSafeEqual } from "node:crypto";
 import { Public } from "../common/decorators/public.decorator";
 import { Roles } from "../common/decorators/roles.decorator";
 import { CurrentUser, type AuthUser } from "../common/decorators/current-user.decorator";
 import type { AppConfig } from "../config/configuration";
+import { sameSecret } from "../common/site-secret";
 import { FormsService, MAX_FILE_BYTES, type UploadedForm } from "./forms.service";
 import { FormsAdminService, isEntryAction, type EntryQuery, type EntryTab } from "./forms-admin.service";
 
@@ -50,7 +50,7 @@ export class FormsController {
 
   private gate(secret: string | undefined) {
     const expected = this.config.get("app", { infer: true }).previewSecret;
-    if (!secret || !same(secret, expected)) {
+    if (!sameSecret(secret, expected)) {
       throw new ForbiddenException("Forms are answered through the website.");
     }
   }
@@ -238,8 +238,3 @@ function ids(value: unknown): string[] {
   return Array.isArray(value) ? value.map(String) : [];
 }
 
-function same(a: string, b: string): boolean {
-  const x = Buffer.from(a);
-  const y = Buffer.from(b);
-  return x.length === y.length && timingSafeEqual(x, y);
-}
