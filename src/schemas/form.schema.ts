@@ -1,6 +1,7 @@
 import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
 import { HydratedDocument, SchemaTypes } from "mongoose";
 import type { FieldDef, L } from "../forms/definitions";
+import type { FormStyle } from "../forms/style";
 
 export const FORM_STATUSES = ["active", "inactive"] as const;
 export type FormStatus = (typeof FORM_STATUSES)[number];
@@ -60,8 +61,16 @@ export class Form {
   @Prop({ type: Number, default: null })
   number!: number | null;
 
+  /**
+   * Retired 21.12: a form whose fields were in code. Every such form is now
+   * a `system` form with its fields here; the flag stays false.
+   */
   @Prop({ type: Boolean, default: false })
   builtin!: boolean;
+
+  /** one a page of the site is built around: editable, not deletable */
+  @Prop({ type: Boolean, default: false })
+  system!: boolean;
 
   @Prop({ type: SchemaTypes.Mixed, default: () => ({ ka: "", en: "" }) })
   title!: L;
@@ -83,6 +92,14 @@ export class Form {
 
   @Prop({ type: SchemaTypes.Mixed, default: () => [] })
   notifications!: FormNotification[];
+
+  /** Appearance (style.ts) */
+  @Prop({ type: SchemaTypes.Mixed, default: () => ({}) })
+  style!: Partial<FormStyle>;
+
+  /** small print under the button */
+  @Prop({ type: SchemaTypes.Mixed, default: () => ({ ka: "", en: "" }) })
+  footnote!: L;
 
   /** the old site's Fluent Forms id, for a form brought over from it */
   @Prop({ type: Number, default: null })

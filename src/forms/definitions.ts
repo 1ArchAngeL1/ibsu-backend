@@ -22,6 +22,8 @@
  * every answer already given to it.
  */
 
+import type { FormStyle } from "./style";
+
 export type L = { ka: string; en: string };
 
 export interface Option {
@@ -61,8 +63,12 @@ export interface InputDef {
    * API takes PDF and Word files whatever this says — see FILE_TYPES.
    */
   accept?: string;
-  /** options read at request time instead of written here */
-  optionsFrom?: "clubs" | "schools";
+  /**
+   * options read at request time instead of written here: the club
+   * register, the five schools, or ones the page drawing the form hands it
+   * (the masterclasses on offer) — those are taken as typed
+   */
+  optionsFrom?: "clubs" | "schools" | "page";
   placeholder?: L;
   /** a short line under the label */
   help?: L;
@@ -72,6 +78,12 @@ export interface InputDef {
   default?: string;
   /** `consent` only: the sentence beside the tick box */
   text?: L;
+  /** radio and checkbox: in a row, as buttons, or one under another */
+  display?: "list" | "pills" | "column";
+  /** `number` only: exactly this many digits (11 for a personal ID) */
+  digits?: number;
+  /** a class on the field's box, for the form's custom CSS */
+  className?: string;
 }
 
 /**
@@ -87,6 +99,7 @@ export interface DisplayDef {
   /** the passage, as HTML, or the line under a section's heading */
   text?: L;
   width?: Width;
+  className?: string;
 }
 
 /** Several inputs under one heading, answered as one object. */
@@ -95,6 +108,7 @@ export interface GroupDef {
   name: string;
   label: L;
   fields: InputDef[];
+  className?: string;
 }
 
 /** A table the applicant adds rows to, answered as a list of objects. */
@@ -106,6 +120,7 @@ export interface RowsDef {
   columns: InputDef[];
   /** the button that adds a row */
   addLabel: L;
+  className?: string;
 }
 
 export type FieldDef = InputDef | GroupDef | RowsDef | DisplayDef;
@@ -133,6 +148,10 @@ export interface FormDef {
    * on every answer.
    */
   schedule?: { start: string; end: string; pending: L; expired: L } | null;
+  /** how it looks (style.ts) */
+  style?: FormStyle;
+  /** a line of small print under the button */
+  footnote?: L;
 }
 
 const req = true;

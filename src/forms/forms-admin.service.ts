@@ -23,10 +23,10 @@ import {
 } from "../schemas/form.schema";
 import { PublishService } from "../publish/publish.service";
 import {
-  FORMS,
   INPUT_KINDS,
   type FieldDef,
   type FormDef,
+  type InputDef,
   type L,
   type Option,
   type Width,
@@ -34,6 +34,8 @@ import {
 import { FormsService, searchText } from "./forms.service";
 import { SMART_CODES } from "./notify";
 import { DEFAULT_SETTINGS, TEMPLATES, adminNotification } from "./templates";
+import { SEED_FORMS, SYSTEM_PAGES } from "./seeds";
+import { cleanStyle, withDefaults } from "./style";
 
 const WIDTHS: Width[] = ["full", "half", "third", "twoThirds"];
 const ENTRY_ACTIONS = ["read", "unread", "favorite", "unfavorite", "spam", "trash", "restore"] as const;
@@ -54,13 +56,6 @@ export interface EntryQuery {
   limit?: number;
 }
 
-/** Where the website draws each code form. */
-function builtinWhere(key: string): string[] {
-  if (["join", "start", "activity", "goods"].includes(key)) return [`/student/clubs/${key}`];
-  if (key.startsWith("conf-")) return [`/research/conferences/${key.slice(5)}`];
-  return [];
-}
-
 /**
  * Forms, as the admin keeps them: the list, the editor, the settings, and
  * every answer — the old site's Fluent Forms screens, rebuilt.
@@ -79,36 +74,68 @@ export class FormsAdminService implements OnModuleInit {
 
   async onModuleInit() {
     try {
-      await this.ensureBuiltins();
+      await this.ensureForms();
       await this.migrateSubmissions();
     } catch (error) {
       this.log.error(`forms start-up: ${(error as Error).message}`);
     }
   }
 
-  /** A settings record for each form in code, so its emails can be set up. */
-  private async ensureBuiltins() {
-    for (const f of FORMS) {
-      await this.forms.updateOne(
-        { key: f.id },
-        {
-          $setOnInsert: {
-            key: f.id,
-            builtin: true,
-            number: null,
-            intro: f.intro,
-            status: "active",
-            fields: [],
-            submit: f.submit,
-            settings: { ...DEFAULT_SETTINGS, confirmation: { ...DEFAULT_SETTINGS.confirmation, message: f.thanks } },
-            notifications: [],
+  /**
+   * Every form the website draws is in the collection (seeds.ts): written
+   * once from its seed, then the admin's. A record left by the first version
+   * of this (21.12 morning) — `builtin`, with its fields still in code — is
+   * turned into a full one, its emails and confirmation kept.
+   */
+  private async ensureForms() {
+    for (const seed of SEED_FORMS) {
+      const doc = await this.forms.findOne({ key: seed.id }).lean<Form>();
+      const confirmation = {
+        ...DEFAULT_SETTINGS.confirmation,
+        message: seed.thanks,
+        ...(seed.confirmation ?? {}),
+      };
+      if (!doc) {
+        await this.forms.create({
+          key: seed.id,
+          number: await this.nextNumber(),
+          builtin: false,
+          system: true,
+          title: seed.title,
+          intro: seed.intro ?? { ka: "", en: "" },
+          status: "active",
+          fields: seed.fields,
+          submit: seed.submit,
+          settings: { ...DEFAULT_SETTINGS, confirmation },
+          notifications: [],
+          style: withDefaults(seed.style),
+          footnote: seed.footnote ?? { ka: "", en: "" },
+          updatedBy: "",
+        });
+        this.log.log(`form ${seed.id} written from its seed`);
+      } else if (doc.builtin || !doc.system) {
+        const settings = mergeSettings(doc.settings);
+        await this.forms.updateOne(
+          { key: seed.id },
+          {
+            $set: {
+              builtin: false,
+              system: true,
+              number: doc.number ?? (await this.nextNumber()),
+              ...(doc.builtin
+                ? {
+                    fields: seed.fields,
+                    intro: seed.intro ?? doc.intro ?? { ka: "", en: "" },
+                    style: withDefaults(seed.style),
+                    footnote: seed.footnote ?? { ka: "", en: "" },
+                    settings: { ...settings, confirmation: { ...settings.confirmation, ...(seed.confirmation ?? {}) } },
+                  }
+                : {}),
+            },
           },
-          // the title is the code's, always
-          $set: { title: f.title },
-        },
-        // the start-up itself is not an edit: "last updated" stays the editors'
-        { upsert: true, timestamps: false },
-      );
+          { timestamps: false },
+        );
+      }
     }
   }
 
@@ -164,17 +191,16 @@ export class FormsAdminService implements OnModuleInit {
       key: d.key,
       number: d.number,
       builtin: d.builtin,
+      system: Boolean(d.system),
       title: d.title,
       status: d.status,
       entries: count(d.key, ["new", "read"]),
       unread: count(d.key, ["new"]),
       updatedAt: d.updatedAt ?? d.createdAt ?? null,
-      where: d.builtin ? builtinWhere(d.key) : (usage.get(d.key) ?? []),
+      where: [...new Set([...(SYSTEM_PAGES.get(d.key) ?? []), ...(usage.get(d.key) ?? [])])],
     }));
-    // newest made-here forms first, as Fluent Forms listed them; then the code's
-    return rows.sort((a, b) =>
-      a.builtin !== b.builtin ? (a.builtin ? 1 : -1) : (b.number ?? 0) - (a.number ?? 0) || a.key.localeCompare(b.key),
-    );
+    // newest first, as Fluent Forms listed them
+    return rows.sort((a, b) => (b.number ?? 0) - (a.number ?? 0) || a.key.localeCompare(b.key));
   }
 
   async unread() {
@@ -188,8 +214,7 @@ export class FormsAdminService implements OnModuleInit {
   async forEdit(key: string) {
     const doc = await this.forms.findOne({ key }).lean<Form>();
     if (!doc) throw new NotFoundException(`No form called ${key}.`);
-    const code = doc.builtin ? this.site.code(key) : undefined;
-    const fields = code ? (await this.site.fillOptions(code)).fields : (doc.fields ?? []);
+    const fields = doc.fields ?? [];
     const [entries, usage] = await Promise.all([
       this.submissions.countDocuments({ form: key, status: { $in: ["new", "read"] } }),
       this.usage(),
@@ -198,8 +223,11 @@ export class FormsAdminService implements OnModuleInit {
       key: doc.key,
       number: doc.number,
       builtin: doc.builtin,
+      system: Boolean(doc.system),
       title: doc.title,
       intro: doc.intro ?? { ka: "", en: "" },
+      style: withDefaults(doc.style),
+      footnote: doc.footnote ?? { ka: "", en: "" },
       status: doc.status,
       fields,
       submit: doc.submit,
@@ -208,7 +236,7 @@ export class FormsAdminService implements OnModuleInit {
       updatedAt: doc.updatedAt ?? null,
       updatedBy: doc.updatedBy ?? "",
       entries,
-      where: doc.builtin ? builtinWhere(key) : (usage.get(key) ?? []),
+      where: [...new Set([...(SYSTEM_PAGES.get(key) ?? []), ...(usage.get(key) ?? [])])],
       smartCodes: SMART_CODES,
     };
   }
@@ -254,22 +282,24 @@ export class FormsAdminService implements OnModuleInit {
       if (body.intro !== undefined) set.intro = cleanL(body.intro, 2000);
       if (body.submit !== undefined) set.submit = cleanL(body.submit, 80);
       if (body.fields !== undefined) set.fields = cleanFields(body.fields);
+      if (body.style !== undefined) set.style = cleanStyle(body.style);
+      if (body.footnote !== undefined) set.footnote = cleanL(body.footnote, 2000);
     }
     await this.forms.updateOne({ key }, { $set: set });
-    if (!doc.builtin) void this.publish.revalidate([PublishService.tagFor("forms")]);
+    void this.publish.revalidate([PublishService.tagFor("forms"), PublishService.tagFor("clubs")]);
     return this.forEdit(key);
   }
 
   async setStatus(key: string, status: FormStatus) {
     const res = await this.forms.updateOne({ key, builtin: false }, { $set: { status } });
-    if (res.matchedCount === 0) throw new BadRequestException("Only a form made here can be switched off.");
-    void this.publish.revalidate([PublishService.tagFor("forms")]);
+    if (res.matchedCount === 0) throw new NotFoundException(`No form called ${key}.`);
+    void this.publish.revalidate([PublishService.tagFor("forms"), PublishService.tagFor("clubs")]);
     return { ok: true };
   }
 
   async duplicate(key: string, by: string) {
     const doc = await this.forms.findOne({ key, builtin: false }).lean<Form>();
-    if (!doc) throw new BadRequestException("Only a form made here can be duplicated.");
+    if (!doc) throw new NotFoundException(`No form called ${key}.`);
     const number = await this.nextNumber();
     await this.forms.create({
       key: String(number),
@@ -282,6 +312,10 @@ export class FormsAdminService implements OnModuleInit {
       submit: doc.submit,
       settings: doc.settings,
       notifications: (doc.notifications ?? []).map((n) => ({ ...n, id: randomUUID() })),
+      style: doc.style,
+      footnote: doc.footnote,
+      // a copy is placed nowhere yet, so it is an ordinary form
+      system: false,
       updatedBy: by,
     });
     return { key: String(number) };
@@ -290,7 +324,10 @@ export class FormsAdminService implements OnModuleInit {
   /** Deletes a form made here, and every answer it has had. */
   async remove(key: string) {
     const doc = await this.forms.findOne({ key, builtin: false }).lean<Form>();
-    if (!doc) throw new BadRequestException("Only a form made here can be deleted.");
+    if (!doc) throw new NotFoundException(`No form called ${key}.`);
+    if (doc.system) {
+      throw new BadRequestException("A page of the site is built around this form, so it cannot be deleted — switch it off instead.");
+    }
     const { deletedCount } = await this.submissions.deleteMany({ form: key });
     await this.forms.deleteOne({ key });
     void this.publish.revalidate([PublishService.tagFor("forms")]);
@@ -545,6 +582,7 @@ function cleanNotifications(value: unknown): FormNotification[] {
 }
 
 const NAME = /^[A-Za-z][\w-]{0,39}$/;
+const CLASS = /^[A-Za-z_][\w -]{0,79}$/;
 
 /** A form's fields as the editor sent them, held to what the site can draw. */
 export function cleanFields(value: unknown): FieldDef[] {
@@ -554,10 +592,9 @@ export function cleanFields(value: unknown): FieldDef[] {
   value.slice(0, 200).forEach((raw, i) => {
     const f = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
     const kind = String(f.kind ?? "");
-    let name = typeof f.name === "string" && NAME.test(f.name) ? f.name : `field_${i + 1}`;
-    while (used.has(name)) name = `${name}_2`.slice(0, 40);
-    used.add(name);
+    const name = uniqueName(f.name, `field_${i + 1}`, used);
     const width = WIDTHS.includes(f.width as Width) && f.width !== "full" ? (f.width as Width) : undefined;
+    const className = typeof f.className === "string" && CLASS.test(f.className.trim()) ? f.className.trim() : undefined;
     if (kind === "section" || kind === "html") {
       out.push({
         kind,
@@ -565,37 +602,88 @@ export function cleanFields(value: unknown): FieldDef[] {
         label: kind === "section" ? cleanL(f.label, 300) : undefined,
         text: kind === "html" ? cleanHtml(f.text, 20_000) : cleanL(f.text, 2000),
         ...(width ? { width } : {}),
+        ...(className ? { className } : {}),
       });
       return;
     }
-    if (!(INPUT_KINDS as readonly string[]).includes(kind)) {
-      throw new BadRequestException(`Field ${i + 1} is of a kind the forms do not have (${kind}).`);
+    if (kind === "group" || kind === "rows") {
+      const inner = cleanInputs(kind === "group" ? f.fields : f.columns, name);
+      if (inner.length === 0) throw new BadRequestException(`“${cleanL(f.label, 300).ka || name}” needs at least one field inside it.`);
+      out.push(
+        kind === "group"
+          ? { kind, name, label: cleanL(f.label, 300), fields: inner, ...(className ? { className } : {}) }
+          : {
+              kind,
+              name,
+              label: cleanL(f.label, 300),
+              columns: inner,
+              addLabel: cleanL(f.addLabel, 120),
+              ...(f.required === true ? { required: true } : {}),
+              ...(className ? { className } : {}),
+            },
+      );
+      return;
     }
-    const field: Record<string, unknown> = { kind, name, label: cleanL(f.label, 300) };
-    if (f.required === true && kind !== "hidden") field.required = true;
-    if (width) field.width = width;
-    const placeholder = cleanL(f.placeholder, 300);
-    if (placeholder.ka || placeholder.en) field.placeholder = placeholder;
-    const help = cleanL(f.help, 500);
-    if (help.ka || help.en) field.help = help;
-    if (typeof f.default === "string" && f.default) field.default = f.default.slice(0, 300);
-    if (kind === "consent") field.text = cleanHtml(f.text, 2000);
-    if (kind === "file") field.accept = ".pdf,.doc,.docx";
-    if (kind === "select" || kind === "radio" || kind === "checkbox") {
-      const seen = new Set<string>();
-      const options: Option[] = [];
-      for (const [j, o] of (Array.isArray(f.options) ? f.options : []).slice(0, 300).entries()) {
-        const opt = (o && typeof o === "object" ? o : {}) as Record<string, unknown>;
-        const label = cleanL(opt.label, 300);
-        let v = str(opt.value, 200).trim() || label.ka.trim() || label.en.trim() || `option-${j + 1}`;
-        while (seen.has(v)) v = `${v}-2`;
-        seen.add(v);
-        options.push({ value: v, label });
-      }
-      if (options.length === 0) throw new BadRequestException(`“${(field.label as L).ka || (field.label as L).en || name}” needs at least one choice.`);
-      field.options = options;
-    }
-    out.push(field as unknown as FieldDef);
+    out.push(cleanInput(f, name, width, className, i));
   });
   return out;
+}
+
+/** The inputs inside a group or a repeat field: no further nesting, nothing merely shown. */
+function cleanInputs(value: unknown, parent: string): InputDef[] {
+  const list = Array.isArray(value) ? value.slice(0, 40) : [];
+  const used = new Set<string>();
+  return list.map((raw, i) => {
+    const f = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
+    const width = WIDTHS.includes(f.width as Width) && f.width !== "full" ? (f.width as Width) : undefined;
+    return cleanInput(f, uniqueName(f.name, `${parent}_${i + 1}`.slice(0, 40), used), width, undefined, i);
+  });
+}
+
+function uniqueName(raw: unknown, fallback: string, used: Set<string>): string {
+  let name = typeof raw === "string" && NAME.test(raw) ? raw : fallback;
+  while (used.has(name)) name = `${name}_2`.slice(0, 40);
+  used.add(name);
+  return name;
+}
+
+function cleanInput(f: Record<string, unknown>, name: string, width: Width | undefined, className: string | undefined, i: number): InputDef {
+  const kind = String(f.kind ?? "");
+  if (!(INPUT_KINDS as readonly string[]).includes(kind)) {
+    throw new BadRequestException(`Field ${i + 1} is of a kind the forms do not have (${kind}).`);
+  }
+  const field: Record<string, unknown> = { kind, name, label: cleanL(f.label, 300) };
+  if (f.required === true && kind !== "hidden") field.required = true;
+  if (width) field.width = width;
+  if (className) field.className = className;
+  const placeholder = cleanL(f.placeholder, 300);
+  if (placeholder.ka || placeholder.en) field.placeholder = placeholder;
+  const help = cleanL(f.help, 500);
+  if (help.ka || help.en) field.help = help;
+  if (typeof f.default === "string" && f.default) field.default = f.default.slice(0, 300);
+  if (kind === "consent") field.text = cleanHtml(f.text, 2000);
+  if (kind === "file") field.accept = ".pdf,.doc,.docx";
+  if (kind === "number" && Number.isInteger(Number(f.digits)) && Number(f.digits) > 0 && Number(f.digits) <= 30) {
+    field.digits = Number(f.digits);
+  }
+  if (kind === "select" || kind === "radio" || kind === "checkbox") {
+    const from = f.optionsFrom === "clubs" || f.optionsFrom === "schools" || f.optionsFrom === "page" ? f.optionsFrom : undefined;
+    if (kind !== "checkbox" && from) field.optionsFrom = from;
+    if ((kind === "radio" || kind === "checkbox") && (f.display === "pills" || f.display === "column")) field.display = f.display;
+    const seen = new Set<string>();
+    const options: Option[] = [];
+    for (const [j, o] of (Array.isArray(f.options) ? f.options : []).slice(0, 300).entries()) {
+      const opt = (o && typeof o === "object" ? o : {}) as Record<string, unknown>;
+      const label = cleanL(opt.label, 300);
+      let v = str(opt.value, 200).trim() || label.ka.trim() || label.en.trim() || `option-${j + 1}`;
+      while (seen.has(v)) v = `${v}-2`;
+      seen.add(v);
+      options.push({ value: v, label });
+    }
+    if (options.length === 0 && !field.optionsFrom) {
+      throw new BadRequestException(`“${(field.label as L).ka || (field.label as L).en || name}” needs at least one choice.`);
+    }
+    field.options = field.optionsFrom ? [] : options;
+  }
+  return field as unknown as InputDef;
 }

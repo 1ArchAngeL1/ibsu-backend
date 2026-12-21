@@ -20,7 +20,6 @@ import { Counter, type CounterDocument } from "../schemas/setting.schema";
 import { MailService } from "../mail/mail.service";
 import { PublishService } from "../publish/publish.service";
 import {
-  FORMS,
   SCHOOLS,
   isDisplay,
   type FieldDef,
@@ -31,6 +30,7 @@ import {
 } from "./definitions";
 import { renderNotification } from "./notify";
 import { DEFAULT_SETTINGS } from "./templates";
+import { withDefaults } from "./style";
 
 /** How long one value may be: a line, or a passage. */
 const MAX_LINE = 300;
@@ -119,39 +119,29 @@ export class FormsService implements OnModuleInit {
 
   /* ------------------------------------------------------------ reading */
 
-  /** A form in code, by id, or undefined. */
-  code(id: string): FormDef | undefined {
-    return FORMS.find((f) => f.id === id);
-  }
-
   /** Throws a 404 unless a form of this name takes answers at all. */
   async assertExists(id: string): Promise<void> {
-    if (this.code(id)) return;
-    const found = await this.forms.exists({ key: id, builtin: false, status: "active" });
+    const found = await this.forms.exists({ key: id, status: "active" });
     if (!found) throw new NotFoundException(`No form called ${id}.`);
   }
 
   /**
-   * A form as the website draws it: a code form with its read-at-request-
-   * time options filled in, or one made in the admin — but only while it is
-   * active, and with `closed` set when its schedule or its limit says it
-   * takes no answers now.
+   * A form as the website draws it — every form is the admin's now, the
+   * site's own ones included — with its read-at-request-time options filled
+   * in, only while it is active, and with `closed` set when its limit says
+   * it takes no more answers.
    */
   async resolved(id: string): Promise<FormDef> {
-    const code = this.code(id);
-    if (code) return this.fillOptions(code);
-    const doc = await this.forms.findOne({ key: id, builtin: false }).lean<Form>();
+    const doc = await this.forms.findOne({ key: id }).lean<Form>();
     if (!doc || doc.status !== "active") throw new NotFoundException(`No form called ${id}.`);
-    return this.toDef(doc, await this.closedFor(doc, false));
+    return this.fillOptions(this.toDef(doc, await this.closedFor(doc, false)));
   }
 
   /** A form for the admin to read answers against, active or not. */
   async forAdmin(id: string): Promise<FormDef> {
-    const code = this.code(id);
-    if (code) return this.fillOptions(code);
-    const doc = await this.forms.findOne({ key: id, builtin: false }).lean<Form>();
+    const doc = await this.forms.findOne({ key: id }).lean<Form>();
     if (!doc) throw new NotFoundException(`No form called ${id}.`);
-    return this.toDef(doc, null);
+    return this.fillOptions(this.toDef(doc, null));
   }
 
   toDef(doc: Form, closed: L | null): FormDef {
@@ -166,6 +156,8 @@ export class FormsService implements OnModuleInit {
       submit: doc.submit,
       thanks: confirmation.message,
       editable: true,
+      style: withDefaults(doc.style),
+      footnote: doc.footnote ?? { ka: "", en: "" },
       confirmation: { type: confirmation.type, url: confirmation.url, after: confirmation.after },
       closed,
       schedule: s?.enabled
@@ -295,7 +287,7 @@ export class FormsService implements OnModuleInit {
 
   async submit(id: string, input: unknown, locale: string, client: ClientInfo): Promise<{ ok: true }> {
     const form = await this.resolved(id);
-    const doc = form.editable ? await this.forms.findOne({ key: id }).lean<Form>() : null;
+    const doc = await this.forms.findOne({ key: id }).lean<Form>();
     const closed = doc ? await this.closedFor(doc) : null;
     if (closed) {
       throw new BadRequestException({ message: "closed", closed, errors: {} });
@@ -413,6 +405,8 @@ export class FormsService implements OnModuleInit {
       case "tel":
         return /^[+\d][\d\s()-]{4,24}$/.test(text) ? text : null;
       case "number":
+        // exactly so many digits: a personal ID
+        if (field.digits) return new RegExp(`^\\d{${field.digits}}$`).test(text) ? text : null;
         // a count, a personal number, a phone number typed into a number
         // field (the old site's forms did that): digits, perhaps a sign or
         // a decimal part
@@ -425,6 +419,8 @@ export class FormsService implements OnModuleInit {
         return /^\d{1,2}:\d{2}$/.test(text) ? text : null;
       case "select":
       case "radio":
+        // the page's own choices (a masterclass) are not known here
+        if (field.optionsFrom === "page") return text;
         return field.options?.some((o) => o.value === text) ? text : null;
       case "file":
         // only a file this API stored for this form (`upload`) — never an
