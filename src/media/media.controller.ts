@@ -26,11 +26,13 @@ export class MediaController {
     @Query("source") source?: string,
     @Query("limit") limit?: string,
     @Query("skip") skip?: string,
+    @Query("type") type?: string,
   ) {
     const { total, assets } = await this.media.browse({
       folder,
       search,
       source,
+      type: type === "image" || type === "video" || type === "document" ? type : undefined,
       limit: limit ? Number(limit) : undefined,
       skip: skip ? Number(skip) : undefined,
     });

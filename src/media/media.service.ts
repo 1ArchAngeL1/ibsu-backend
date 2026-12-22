@@ -19,6 +19,11 @@ const ALLOWED = new Map<string, string>([
   ["image/avif", ".avif"],
   ["image/svg+xml", ".svg"],
   ["application/pdf", ".pdf"],
+  // The home page's stories play a video each (22.12, client: stories
+  // managed from the admin). Stored as uploaded — no transcoding here — so
+  // the 25 MB limit is what keeps one from outweighing the page.
+  ["video/mp4", ".mp4"],
+  ["video/webm", ".webm"],
 ]);
 
 const RASTER = new Set(["image/jpeg", "image/png", "image/webp", "image/avif"]);
@@ -56,12 +61,17 @@ export class MediaService {
     folder?: string;
     search?: string;
     source?: string;
+    /** what kind of file a field wants: a picture field is offered pictures, a video field videos */
+    type?: "image" | "video" | "document";
     limit?: number;
     skip?: number;
   }): Promise<{ total: number; assets: MediaAssetDocument[] }> {
     const filter: Record<string, unknown> = {};
     if (options.folder) filter.folder = options.folder;
     if (options.source) filter.source = options.source;
+    if (options.type === "image") filter.mime = { $regex: "^image/" };
+    else if (options.type === "video") filter.mime = { $regex: "^video/" };
+    else if (options.type === "document") filter.mime = { $not: { $regex: "^(image|video)/" } };
     if (options.search) {
       const escaped = options.search.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
       filter.$or = [
@@ -113,7 +123,7 @@ export class MediaService {
   ): Promise<MediaAssetDocument> {
     if (!ALLOWED.has(file.mimetype)) {
       throw new BadRequestException(
-        `${file.mimetype} is not a kind of file the site uses. Images or PDFs, please.`,
+        `${file.mimetype} is not a kind of file the site uses. Images, PDFs, or MP4/WebM videos, please.`,
       );
     }
     if (file.size > this.app.uploads.maxBytes) {
@@ -328,6 +338,8 @@ const MIME_BY_EXTENSION: Record<string, string> = {
   ".svg": "image/svg+xml",
   ".pdf": "application/pdf",
   ".ico": "image/x-icon",
+  ".mp4": "video/mp4",
+  ".webm": "video/webm",
 };
 
 /** `My Photo (2).JPG` → `my-photo-2` */

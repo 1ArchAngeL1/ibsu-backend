@@ -43,6 +43,8 @@ export type FieldKind =
   | "image"
   /** a document in the media library, e.g. a PDF */
   | "file"
+  /** a video in the media library (MP4 or WebM); the admin shows a player */
+  | "video"
   | "url"
   | "email"
   | "tel"

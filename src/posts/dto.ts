@@ -7,7 +7,7 @@ type Localized = { ka: string; en: string };
  * Everything a post carries except the title, which is required on create and
  * optional on update. Localized fields are validated as objects and stored
  * whole, the same treatment content records get. `cover` is a media path or
- * "" to clear it; `publishedAt` is an ISO date (a future one schedules the
+ * "" to clear it; `gallery` the photographs under the text, in order; `publishedAt` is an ISO date (a future one schedules the
  * post, "" clears the schedule).
  */
 class PostFieldsDto {
@@ -26,6 +26,12 @@ class PostFieldsDto {
   @IsOptional()
   @IsString()
   cover?: string;
+
+  /** the gallery under the text; cleaned item by item in the service */
+  @IsOptional()
+  @IsArray()
+  @IsObject({ each: true })
+  gallery?: { image?: unknown; caption?: unknown }[];
 
   @IsOptional()
   @IsArray()

@@ -4,6 +4,7 @@ import { Model } from "mongoose";
 import slugify from "slugify";
 import {
   Post,
+  type GalleryImage,
   type PostDocument,
   type PostStatus,
   type PostVisibility,
@@ -33,6 +34,8 @@ export interface PostSummary {
 
 export interface PostFull extends PostSummary {
   excerpt: { ka: string; en: string };
+  /** the photographs under the text, in order */
+  gallery: GalleryImage[];
   body: { ka: string; en: string };
   password: string;
   allowComments: boolean;
@@ -133,6 +136,7 @@ export class PostsService {
       excerpt: input.excerpt ?? EMPTY,
       body: input.body ?? EMPTY,
       cover: input.cover ? input.cover : null,
+      gallery: cleanGallery(input.gallery),
       categories: input.categories ?? [],
       tags: input.tags ?? [],
       status: input.status === "published" ? "published" : "draft",
@@ -160,6 +164,7 @@ export class PostsService {
     if (input.excerpt) post.excerpt = input.excerpt;
     if (input.body) post.body = input.body;
     if (input.cover !== undefined) post.cover = input.cover ? input.cover : null;
+    if (input.gallery !== undefined) post.gallery = cleanGallery(input.gallery);
     if (input.categories) post.categories = input.categories;
     if (input.tags) post.tags = input.tags;
     if (input.status) post.status = input.status;
@@ -343,11 +348,31 @@ function full(doc: PostDocument): PostFull {
   return {
     ...summary(doc),
     excerpt: doc.excerpt,
+    gallery: cleanGallery(doc.gallery),
     body: doc.body,
     password: doc.password,
     allowComments: doc.allowComments,
     sourceData: doc.source?.data ?? null,
   };
+}
+
+/**
+ * A gallery as it may be stored: media paths, each with a caption per
+ * language. Anything else in the array — an item with no path, a caption
+ * that is not text — is dropped rather than trusted, and a post saved
+ * before galleries existed reads as having none.
+ */
+function cleanGallery(value: unknown): GalleryImage[] {
+  if (!Array.isArray(value)) return [];
+  const text = (v: unknown) => (typeof v === "string" ? v.slice(0, 500) : "");
+  return value.flatMap((item) => {
+    if (!item || typeof item !== "object") return [];
+    const row = item as { image?: unknown; caption?: unknown };
+    const image = typeof row.image === "string" ? row.image.trim() : "";
+    if (!image) return [];
+    const caption = (row.caption && typeof row.caption === "object" ? row.caption : {}) as Record<string, unknown>;
+    return [{ image, caption: { ka: text(caption.ka), en: text(caption.en) } }];
+  });
 }
 
 function escapeRegExp(value: string): string {

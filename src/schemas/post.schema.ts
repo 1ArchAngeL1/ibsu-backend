@@ -5,6 +5,12 @@ import type { Localized } from "./category.schema";
 export const POST_STATUSES = ["draft", "published"] as const;
 export type PostStatus = (typeof POST_STATUSES)[number];
 
+/** One photograph of a post's gallery: a media path and an optional caption. */
+export interface GalleryImage {
+  image: string;
+  caption: Localized;
+}
+
 export const POST_VISIBILITIES = ["public", "private", "password"] as const;
 export type PostVisibility = (typeof POST_VISIBILITIES)[number];
 
@@ -37,6 +43,15 @@ export class Post {
   /** a path into the media library, e.g. `/photos/hero.webp`; the cover */
   @Prop({ type: String, default: null })
   cover!: string | null;
+
+  /**
+   * Photographs from the media library, shown as a gallery under the text
+   * (22.12, client: "set images as a gallery in the post, chosen from our
+   * media"). The same shape as the page builder's gallery block. The old
+   * site's galleries are HTML inside `body` and stay there.
+   */
+  @Prop({ type: [SchemaTypes.Mixed], default: [] })
+  gallery!: GalleryImage[];
 
   /** category slugs this post is filed under — its placement on the site */
   @Prop({ type: [String], default: [], index: true })

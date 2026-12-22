@@ -191,6 +191,28 @@ GET  /api/revisions/... | /api/audit             GET/POST/PATCH /api/users
 
 One-time, automated, and repeatable. Nothing was transcribed by hand.
 
+### Home page content (22.12)
+
+The home page's stories were a constant in the website with their words in
+Page copy. They are records now (`homeStories`, `homeStoriesSection`,
+declared in `src/content-model/home-page.ts`) and have an admin screen of
+their own, Stories. Moving a database across is two steps, either side of
+deploying the website that reads the records:
+
+```bash
+npx tsx tools/copy-to-records.ts          # before: builds the records from that database's own copy
+# deploy the website
+npx tsx tools/prune-copy.ts $(npx tsx tools/copy-to-records.ts --paths)   # after: drops the copy keys
+```
+
+`copy-to-records` never overwrites a record that exists; `--dry` shows what
+it would add, `--seed` rewrites `seed/records` from `seed/copy`. Further
+home-page bands go in `tools/home-page-plans.ts` the same way.
+
+Uploads accept MP4 and WebM video as well as images and PDFs (25 MB). The
+website's server actions take up to 26 MB to match; a proxy in front of it
+needs the same allowance (`client_max_body_size 26m`).
+
 ```bash
 npm run extract                      # src/data/*.ts  -> seed/legacy + seed/copy
 npx tsx tools/infer-content-model.ts # seed/legacy    -> seed/records + the model

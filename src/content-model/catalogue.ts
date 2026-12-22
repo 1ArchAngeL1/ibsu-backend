@@ -10,6 +10,7 @@
  * the next time somebody regenerates.
  */
 import { GENERATED_COLLECTIONS } from "./collections.generated";
+import { HOME_PAGE_COLLECTIONS } from "./home-page";
 import type { CollectionDef, ContentModel, FieldDef } from "./types";
 import { LOCALES, walkFields } from "./types";
 
@@ -1808,6 +1809,7 @@ const RETIRED = new Set(["programmeDetails", "programmeTuition", "tuitionSchools
 export const COLLECTIONS: CollectionDef[] = [
   ...GENERATED_COLLECTIONS.filter((collection) => !RETIRED.has(collection.name)),
   ...EXTRA_COLLECTIONS,
+  ...HOME_PAGE_COLLECTIONS,
 ].map(patch);
 
 export const CONTENT_MODEL: ContentModel = {

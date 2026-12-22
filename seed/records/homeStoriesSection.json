@@ -1,0 +1,55 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "heading": {
+        "ka": "მეტი ჩვენ შესახებ",
+        "en": "More About Us"
+      },
+      "author": {
+        "ka": "IBSU",
+        "en": "IBSU"
+      },
+      "avatar": "/ibsu-logo-color.png",
+      "href": "/student",
+      "readMore": {
+        "ka": "სრული ისტორიის წაკითხვა",
+        "en": "Read the full story"
+      },
+      "seconds": 6,
+      "tone": "blue",
+      "columns": "4",
+      "labels": {
+        "label": {
+          "ka": "სტუდენტური ისტორიები",
+          "en": "Student stories"
+        },
+        "open": {
+          "ka": "ისტორიის გახსნა: {title}",
+          "en": "Open story: {title}"
+        },
+        "close": {
+          "ka": "დახურვა",
+          "en": "Close"
+        },
+        "prev": {
+          "ka": "წინა ისტორია",
+          "en": "Previous story"
+        },
+        "next": {
+          "ka": "შემდეგი ისტორია",
+          "en": "Next story"
+        },
+        "mute": {
+          "ka": "ხმის გამორთვა",
+          "en": "Mute"
+        },
+        "unmute": {
+          "ka": "ხმის ჩართვა",
+          "en": "Unmute"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "key": "story-one",
+    "order": 0,
+    "data": {
+      "title": {
+        "ka": "რა ხდება UNIQ-ის საზაფხულო სკოლაზე?",
+        "en": "What happens on a UNIQ Summer School?"
+      },
+      "image": "/photos/audience.webp",
+      "position": "center",
+      "video": null,
+      "seconds": null,
+      "href": null,
+      "linkLabel": null
+    }
+  },
+  {
+    "key": "story-two",
+    "order": 1,
+    "data": {
+      "title": {
+        "ka": "ასტროფიზიკის საბაზისო პროგრამის შესახებ — და მოპსების",
+        "en": "On the Astrophysics foundation programme — and pugs"
+      },
+      "image": "/photos/woman-green.webp",
+      "position": "center",
+      "video": null,
+      "seconds": null,
+      "href": null,
+      "linkLabel": null
+    }
+  },
+  {
+    "key": "story-three",
+    "order": 2,
+    "data": {
+      "title": {
+        "ka": "სემესტრი ევროპაში Erasmus+-ით",
+        "en": "A semester in Europe on Erasmus+"
+      },
+      "image": "/photos/woman-teal.webp",
+      "position": "center",
+      "video": null,
+      "seconds": null,
+      "href": null,
+      "linkLabel": null
+    }
+  },
+  {
+    "key": "story-four",
+    "order": 3,
+    "data": {
+      "title": {
+        "ka": "ეზოს ცხოვრება კომპიუტერული მეცნიერების სტუდენტის თვალით",
+        "en": "Life in the courtyard as a Computer Science student"
+      },
+      "image": "/photos/man-check.webp",
+      "position": "center",
+      "video": null,
+      "seconds": null,
+      "href": null,
+      "linkLabel": null
+    }
+  }
+]
