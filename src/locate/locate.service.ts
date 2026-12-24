@@ -52,6 +52,13 @@ export interface Located {
   records: RecordHit[];
 }
 
+/** Something on the page that came out of a record, by the record's name or by an address it holds. */
+export interface Ref {
+  collection: string;
+  key?: string;
+  address?: string;
+}
+
 /** The pages' own arrangements are what the builder is editing; it looks in those itself. */
 const NOT_SEARCHED = ["sitePages"];
 
@@ -66,17 +73,21 @@ export class LocateService {
     @InjectModel(Form.name) private readonly forms: Model<FormDocument>,
   ) {}
 
-  async locate(input: { texts: string[]; namespaces: string[]; locale: "ka" | "en"; post?: string }): Promise<Located> {
+  async locate(input: {
+    texts: string[];
+    namespaces: string[];
+    locale: "ka" | "en";
+    post?: string;
+    refs?: Ref[];
+  }): Promise<Located> {
     // as read, and without the dash or bullet the page may have put before it
     const texts = [...new Set(input.texts.map(plain).flatMap((t) => [t, t.replace(/^[\s–—•·|:,-]+|[\s–—•·|:,-]+$/g, "")]))]
       .filter((t) => /[\p{L}\p{N}]/u.test(t))
       .slice(0, 12);
 
-    // the link around it opens a post: the card is that post's
-    const own = input.post ? await this.posts.findOne({ slug: input.post }).select("title").lean().exec() : null;
-    const ownHit: RecordHit[] = own
-      ? [{ kind: "post", collection: "", label: "Posts", key: String(own._id), title: named(own.title) }]
-      : [];
+    // the picture or link pointed at is a record's: that record comes first
+    const refs = [...(input.refs ?? []), ...(input.post ? [{ collection: "posts", key: input.post }] : [])];
+    const ownHit = unique((await Promise.all(refs.map((ref) => this.holding(ref)))).flat()).slice(0, LIMIT);
     if (texts.length === 0) return { copy: [], records: ownHit };
 
     const copy = await this.inCopy(texts, input.namespaces, input.locale);
@@ -98,6 +109,39 @@ export class LocateService {
       copy: copy.parts.slice(0, LIMIT).map((h) => h.hit),
       records: copy.parts.length > 0 ? [] : records.parts.slice(0, LIMIT),
     };
+  }
+
+  /** The records a reference means: the one it names, or those that hold its address. */
+  private async holding(ref: Ref): Promise<RecordHit[]> {
+    if (ref.collection === "posts") {
+      const where = ref.key
+        ? { slug: ref.key }
+        : ref.address
+          ? { $or: [{ cover: ref.address }, { "gallery.image": ref.address }] }
+          : null;
+      if (!where) return [];
+      const posts = await this.posts.find(where).select("title").limit(3).lean().exec();
+      return posts.map((p) => ({ kind: "post" as const, collection: "", label: "Posts", key: String(p._id), title: named(p.title) }));
+    }
+    const collection = findCollection(ref.collection);
+    if (!collection) return [];
+    const records = await this.records
+      .find({ collectionName: collection.name, status: { $ne: "archived" } })
+      .select("key data draft")
+      .lean<{ key: string; data: unknown; draft: unknown }[]>()
+      .exec();
+    const hits = records.filter((record) => {
+      const content = (record.draft ?? record.data ?? {}) as Record<string, unknown>;
+      if (ref.key) return [record.key, content.id, content.slug].includes(ref.key);
+      return ref.address ? holds(content, ref.address) : false;
+    });
+    return hits.slice(0, 3).map((record) => ({
+      kind: "record" as const,
+      collection: collection.name,
+      label: collection.label,
+      key: record.key,
+      title: named(((record.draft ?? record.data) as Record<string, unknown> | null)?.[collection.titleField ?? ""]) || record.key,
+    }));
   }
 
   private async inCopy(texts: string[], namespaces: string[], locale: "ka" | "en") {
@@ -230,6 +274,24 @@ function plain(raw: string): string {
     .replace(/[​⁣]/g, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/** Whether a record holds an address, as it is kept rather than as the page writes it. */
+function holds(content: unknown, address: string): boolean {
+  const digits = /^tel:/i.test(address) ? address.replace(/\D/g, "") : "";
+  const bare = address.replace(/^(mailto|tel):/i, "");
+  // the newsroom's pictures: `assets/photos/media/8230.jpg` is shown as `/photos/media/8230.webp`
+  const stem = (path: string) => path.replace(/^(assets)?\//, "").replace(/\.\w+$/, "");
+  const photo = address.startsWith("/photos/") ? stem(address) : null;
+  let found = false;
+  eachText(content, (text) => {
+    if (found) return;
+    found =
+      text === address ||
+      (digits ? text.replace(/\D/g, "").includes(digits) : bare.length >= 6 && text.includes(bare)) ||
+      (photo !== null && text.startsWith("assets/") && stem(text) === photo);
+  });
+  return found;
 }
 
 /** A whole phrase of the line, and enough of one to be worth offering. */

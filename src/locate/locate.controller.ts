@@ -1,6 +1,27 @@
 import { Body, Controller, HttpCode, Post } from "@nestjs/common";
-import { ArrayMaxSize, IsArray, IsIn, IsOptional, IsString, MaxLength } from "class-validator";
+import { Type } from "class-transformer";
+import { ArrayMaxSize, IsArray, IsIn, IsOptional, IsString, MaxLength, ValidateNested } from "class-validator";
 import { LocateService } from "./locate.service";
+
+/** A picture or link that came out of a record: which collection, and what it is known by. */
+export class RefDto {
+  /** the collection's name, or `posts` */
+  @IsString()
+  @MaxLength(100)
+  collection!: string;
+
+  /** the record's key, or the post's slug, where the address says it */
+  @IsOptional()
+  @IsString()
+  @MaxLength(400)
+  key?: string;
+
+  /** the address itself, held somewhere in the record */
+  @IsOptional()
+  @IsString()
+  @MaxLength(3000)
+  address?: string;
+}
 
 export class LocateDto {
   /** the text pointed at, narrowest reading first */
@@ -25,6 +46,14 @@ export class LocateDto {
   @IsString()
   @MaxLength(400)
   post?: string;
+
+  /** what was pointed at, where it is a record's and not the page's */
+  @IsOptional()
+  @IsArray()
+  @ArrayMaxSize(4)
+  @ValidateNested({ each: true })
+  @Type(() => RefDto)
+  refs?: RefDto[];
 }
 
 /** POST /locate — what holds a text on the page. For the signed-in only; it reads drafts. */
