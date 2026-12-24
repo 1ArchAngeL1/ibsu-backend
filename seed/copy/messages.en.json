@@ -361,22 +361,11 @@
       "cta": "Book your seat"
     },
     "shorts": {
-      "heading": "Shorts",
+      "heading": "More about us",
       "pill": "Student news",
-      "lede": "Campus life in vertical, thirty seconds at a time. Tap any clip to open the full-screen player and swipe through.",
-      "views": "{count} views",
-      "clips": {
-        "studio": "A day in the design studio",
-        "why": "Why I chose IBSU",
-        "hacks": "3 exam-week study hacks",
-        "fair": "Campus club fair in 30s",
-        "lab": "Inside the IT lab",
-        "week": "First week, honestly",
-        "library": "Library at midnight",
-        "bag": "What's in my bag"
-      },
-      "prev": "Previous clips",
-      "next": "More clips"
+      "lede": "",
+      "prev": "Previous news",
+      "next": "More news"
     },
     "consent": {
       "data": "I agree that the International Black Sea University may use my personal information to contact me, on condition that it is not passed to third parties.",

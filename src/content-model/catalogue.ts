@@ -1697,7 +1697,7 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
     group: "Site",
     kind: "singleton",
     hidden: true,
-    description: "The main menu, the header links and the quick links.",
+    description: "The main menu, the header links, the quick links and the rows of buttons pages share.",
     titleField: "main",
     tags: [],
     routes: ["/"],
@@ -1705,6 +1705,9 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
       { name: "main", label: "Main menu", kind: "json", help: "Sections, each with links and groups of links." },
       { name: "header", label: "Header links", kind: "json" },
       { name: "quick", label: "Quick links", kind: "json" },
+      // the international office's, the clubs', the library's (24.12); a row
+      // nobody changed is not here, and is the site's own (chrome/pageRows.ts)
+      { name: "rows", label: "Rows of buttons that pages share", kind: "json" },
       // the footer was here until 24.12 and has a record of its own now
       // (`siteFooter`); still declared so that saving the menus does not take
       // it away from a version of the site that reads it here
