@@ -1,0 +1,38 @@
+[
+  {
+    "key": "academic",
+    "order": 0,
+    "data": {
+      "id": "academic",
+      "name": {
+        "ka": "აკადემიური",
+        "en": "Academic"
+      },
+      "color": "#00205c"
+    }
+  },
+  {
+    "key": "admin",
+    "order": 1,
+    "data": {
+      "id": "admin",
+      "name": {
+        "ka": "ადმინისტრაციული",
+        "en": "Administrative"
+      },
+      "color": "#f15f2e"
+    }
+  },
+  {
+    "key": "intern",
+    "order": 2,
+    "data": {
+      "id": "intern",
+      "name": {
+        "ka": "სტაჟირება",
+        "en": "Internship"
+      },
+      "color": "#e0357e"
+    }
+  }
+]

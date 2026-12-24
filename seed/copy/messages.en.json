@@ -156,7 +156,8 @@
   },
   "events": {
     "heading": "Events",
-    "all": "All events"
+    "all": "All events",
+    "ended": "Ended"
   },
   "visit": {
     "heading": "Your university is waiting for you",
@@ -3873,10 +3874,7 @@
         "filterLabel": "Show positions",
         "filters": {
           "all": "All",
-          "open": "Open now",
-          "academic": "Academic",
-          "admin": "Administrative",
-          "intern": "Internship"
+          "open": "Open now"
         },
         "count": "{count, plural, one {# position} other {# positions}}",
         "empty": "No position matches this search or filter.",

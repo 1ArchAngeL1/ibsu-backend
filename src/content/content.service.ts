@@ -12,6 +12,7 @@ import { RevisionsService } from "../revisions/revisions.service";
 import { AuditService } from "../revisions/audit.service";
 import { PublishService } from "../publish/publish.service";
 import type { AuthUser } from "../common/decorators/current-user.decorator";
+import { keyFor, named } from "./naming";
 
 export type Row = Record<string, unknown>;
 
@@ -121,6 +122,26 @@ export class ContentService {
 
   /* ------------------------------------------------------------- writing */
 
+  /**
+   * A new record, named after what it says unless a name is given. Never
+   * over one that is there: two events may well share a title, and the
+   * second is its own.
+   */
+  async create(name: string, data: Row, given?: string, actor?: AuthUser): Promise<ContentRecordDocument> {
+    const collection = this.definition(name);
+    const taken = (key: string) => this.records.exists({ collectionName: name, key }).exec();
+    const wanted = given?.trim();
+    if (wanted && (await taken(wanted))) {
+      throw new BadRequestException(`There is already one called “${wanted}”.`);
+    }
+    let key = wanted || keyFor(collection, data);
+    if (!wanted) {
+      const base = key;
+      for (let n = 2; await taken(key); n++) key = `${base}-${n}`;
+    }
+    return this.saveDraft(name, key, data, actor);
+  }
+
   async saveDraft(
     name: string,
     key: string,
@@ -128,7 +149,7 @@ export class ContentService {
     actor?: AuthUser,
   ): Promise<ContentRecordDocument> {
     const collection = this.definition(name);
-    const clean = validateRow(collection, data);
+    const clean = validateRow(collection, named(collection, data, key));
 
     const existing = await this.records.findOne({ collectionName: name, key }).exec();
     if (existing) {
@@ -446,6 +467,11 @@ function coerceFields(fields: FieldDef[], data: Row, trail: string, problems: st
     const where = `${trail}${field.name}`;
 
     if (value === undefined) continue;
+    // a date or a choice left empty is none, not a wrong one
+    if (value === "" && !field.required && ["date", "select", "number"].includes(field.kind)) {
+      out[field.name] = field.kind === "select" ? "" : null;
+      continue;
+    }
     if (value === null) {
       if (field.required && !field.nullable) problems.push(`${where} is needed`);
       out[field.name] = null;
@@ -497,7 +523,8 @@ function coerceField(field: FieldDef, value: unknown, where: string, problems: s
         problems.push(`${where} has to be text`);
         return value;
       }
-      if (field.options && !field.options.some((o) => o.value === value)) {
+      // choices that are records come and go; a value of one since removed is kept
+      if (field.options && !field.optionsFrom && !field.options.some((o) => o.value === value)) {
         problems.push(
           `${where} has to be one of ${field.options.map((o) => o.value).join(", ")}`,
         );

@@ -5,6 +5,7 @@ import { Model } from "mongoose";
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import slugify from "slugify";
 import { MediaAsset, type MediaAssetDocument } from "../schemas/media-asset.schema";
 import { AuditService } from "../revisions/audit.service";
 import { StorageService } from "../storage/storage.service";
@@ -19,12 +20,34 @@ const ALLOWED = new Map<string, string>([
   ["image/avif", ".avif"],
   ["image/svg+xml", ".svg"],
   ["application/pdf", ".pdf"],
+  // Word, for the files a vacancy or a notice asks people to fill in
+  // (24.12, client: "PDF and Word files … straight from the editor")
+  ["application/msword", ".doc"],
+  ["application/vnd.openxmlformats-officedocument.wordprocessingml.document", ".docx"],
   // The home page's stories play a video each (22.12, client: stories
   // managed from the admin). Stored as uploaded — no transcoding here — so
   // the 25 MB limit is what keeps one from outweighing the page.
   ["video/mp4", ".mp4"],
   ["video/webm", ".webm"],
 ]);
+
+/**
+ * What a document's first bytes have to be. A browser goes by the file's
+ * name for its type, and these are handed to the public to open.
+ */
+const SIGNATURE: Record<string, Buffer> = {
+  ".pdf": Buffer.from("%PDF"),
+  ".doc": Buffer.from([0xd0, 0xcf, 0x11, 0xe0]),
+  ".docx": Buffer.from([0x50, 0x4b, 0x03, 0x04]),
+};
+
+/** The kind of file it is. A browser without Office installed calls a Word file `octet-stream`. */
+function kindOf(file: UploadedFileLike): string {
+  if (ALLOWED.has(file.mimetype)) return file.mimetype;
+  if (file.mimetype && file.mimetype !== "application/octet-stream") return file.mimetype;
+  const extension = path.extname(file.originalname).toLowerCase();
+  return [...ALLOWED].find(([, ext]) => ext === extension && ext in SIGNATURE)?.[0] ?? file.mimetype;
+}
 
 const RASTER = new Set(["image/jpeg", "image/png", "image/webp", "image/avif"]);
 
@@ -121,9 +144,16 @@ export class MediaService {
     meta: { folder?: string; alt?: Record<string, string>; tags?: string[] },
     actor?: AuthUser,
   ): Promise<MediaAssetDocument> {
-    if (!ALLOWED.has(file.mimetype)) {
+    const kind = kindOf(file);
+    if (!ALLOWED.has(kind)) {
       throw new BadRequestException(
-        `${file.mimetype} is not a kind of file the site uses. Images, PDFs, or MP4/WebM videos, please.`,
+        "That is not a kind of file the site uses. Pictures, PDF or Word files, or MP4/WebM videos, please.",
+      );
+    }
+    const signature = SIGNATURE[ALLOWED.get(kind)!];
+    if (signature && !file.buffer.subarray(0, 1024).includes(signature)) {
+      throw new BadRequestException(
+        `That file is not really a ${ALLOWED.get(kind)!.slice(1).toUpperCase()}. Open it, save it again and upload that.`,
       );
     }
     if (file.size > this.app.uploads.maxBytes) {
@@ -138,9 +168,9 @@ export class MediaService {
     const folder = normalizeFolder(
       meta.folder ?? `${now.getFullYear()}/${String(now.getMonth() + 1).padStart(2, "0")}`,
     );
-    const raster = RASTER.has(file.mimetype);
+    const raster = RASTER.has(kind);
     const stem = safeStem(file.originalname);
-    const extension = raster ? ".webp" : ALLOWED.get(file.mimetype)!;
+    const extension = raster ? ".webp" : ALLOWED.get(kind)!;
     const base = await this.uniqueName(folder, stem, extension);
 
     const mainKey = `${folder}/${base}${extension}`;
@@ -173,7 +203,7 @@ export class MediaService {
         variants.push({ width: target, path: url, bytes: resized.length, key });
       }
     } else {
-      publicPath = await this.storage.put(mainKey, file.buffer, file.mimetype);
+      publicPath = await this.storage.put(mainKey, file.buffer, kind);
     }
 
     const asset = await this.media.create({
@@ -181,7 +211,7 @@ export class MediaService {
       key: mainKey,
       source: this.storage.usingR2 ? "r2" : "upload",
       originalName: file.originalname,
-      mime: raster ? "image/webp" : file.mimetype,
+      mime: raster ? "image/webp" : kind,
       bytes,
       width,
       height,
@@ -337,6 +367,8 @@ const MIME_BY_EXTENSION: Record<string, string> = {
   ".avif": "image/avif",
   ".svg": "image/svg+xml",
   ".pdf": "application/pdf",
+  ".doc": "application/msword",
+  ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   ".ico": "image/x-icon",
   ".mp4": "video/mp4",
   ".webm": "video/webm",
@@ -345,7 +377,8 @@ const MIME_BY_EXTENSION: Record<string, string> = {
 /** `My Photo (2).JPG` → `my-photo-2` */
 function safeStem(name: string): string {
   const withoutExtension = name.replace(/\.[^.]+$/, "");
-  const slug = withoutExtension
+  // Georgian letters spelled out rather than dropped: `განცხადება` used to be `file`
+  const slug = slugify(withoutExtension, { lower: true })
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")

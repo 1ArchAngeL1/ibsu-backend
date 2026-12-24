@@ -12,10 +12,11 @@ export class SaveRecordDto {
 }
 
 export class CreateRecordDto extends SaveRecordDto {
+  /** left out, and nearly always is: the record is named after its title (naming.ts) */
+  @IsOptional()
   @IsString()
-  @MinLength(1)
   @MaxLength(200)
-  key!: string;
+  key?: string;
 }
 
 export class ReorderDto {

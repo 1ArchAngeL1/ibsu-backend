@@ -12,6 +12,7 @@ import {
 } from "@nestjs/common";
 import { FileInterceptor } from "@nestjs/platform-express";
 import { MediaService, type UploadedFileLike } from "./media.service";
+import { fileName } from "../common/fileName";
 import { Roles } from "../common/decorators/roles.decorator";
 import { CurrentUser, type AuthUser } from "../common/decorators/current-user.decorator";
 
@@ -62,7 +63,7 @@ export class MediaController {
   ) {
     if (!file) throw new BadRequestException("No file arrived.");
     const asset = await this.media.upload(
-      file,
+      { ...file, originalname: fileName(file.originalname) },
       {
         folder,
         alt: { ka: altKa ?? "", en: altEn ?? "" },

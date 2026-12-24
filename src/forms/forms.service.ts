@@ -5,6 +5,7 @@ import {
   NotFoundException,
   type OnModuleInit,
 } from "@nestjs/common";
+import { fileName } from "../common/fileName";
 import { InjectModel } from "@nestjs/mongoose";
 import type { Model } from "mongoose";
 import { randomUUID } from "node:crypto";
@@ -267,13 +268,14 @@ export class FormsService implements OnModuleInit {
     if (!takesFiles) throw new BadRequestException("This form takes no files.");
     if (!file || !file.buffer?.length) throw new BadRequestException("No file was sent.");
     if (file.size > MAX_FILE_BYTES) throw new BadRequestException("too-large");
-    const lower = file.originalname.toLowerCase();
+    const original = fileName(file.originalname);
+    const lower = original.toLowerCase();
     const type = FILE_TYPES.find(
       (t) => lower.endsWith(t.ext) && t.magic.every((byte, i) => file.buffer[i] === byte),
     );
     if (!type) throw new BadRequestException("file-type");
     const safe =
-      file.originalname
+      original
         .normalize("NFKD")
         .replace(/[^\w.\-]+/g, "-")
         .replace(/-+/g, "-")
@@ -282,7 +284,7 @@ export class FormsService implements OnModuleInit {
     const now = new Date();
     const key = `forms/${id}/${now.getUTCFullYear()}/${String(now.getUTCMonth() + 1).padStart(2, "0")}/${randomUUID()}/${safe}`;
     const url = await this.storage.put(key, file.buffer, type.mime);
-    return { url, name: file.originalname, size: file.size };
+    return { url, name: original, size: file.size };
   }
 
   async submit(id: string, input: unknown, locale: string, client: ClientInfo): Promise<{ ok: true }> {

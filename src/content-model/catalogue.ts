@@ -12,7 +12,7 @@
 import { GENERATED_COLLECTIONS } from "./collections.generated";
 import { HOME_PAGE_COLLECTIONS } from "./home-page";
 import type { CollectionDef, ContentModel, FieldDef } from "./types";
-import { LOCALES, walkFields } from "./types";
+import { LOCALES, isSystemName, walkFields } from "./types";
 
 interface CollectionPatch {
   label?: string;
@@ -121,7 +121,14 @@ const PROGRAMME_VARIANTS: FieldDef = {
   ],
 };
 
+const NAMED_BY_TITLE = {
+  academicCalendar: { titleField: "title" },
+  grants: { titleField: "ka" },
+};
+
 const PATCHES: Record<string, CollectionPatch> = {
+  // called by their names, not by their ids, which the system gives them
+  ...(NAMED_BY_TITLE satisfies Record<string, CollectionPatch>),
   /**
    * A course's whole page, as ibsu.edu.ge/ibsu-academy published it (7.12,
    * client: "all the content should be copied"). The fields above it were a
@@ -934,7 +941,7 @@ const PATCHES: Record<string, CollectionPatch> = {
           label: "Full text",
           kind: "richtext",
           localized: true,
-          help: "The competition as the old site published it. Shown on the page whenever the summary below is empty.",
+          help: "The whole text of the vacancy. Select words and press the paperclip to attach a PDF or a Word file to them.",
         },
         {
           name: "cover",
@@ -951,13 +958,37 @@ const PATCHES: Record<string, CollectionPatch> = {
       ],
     },
     fields: {
+      // open first: it is what a new one starts as
+      status: {
+        options: [
+          { value: "open", label: "Open" },
+          { value: "closed", label: "Closed" },
+        ],
+        help: "A vacancy whose last date has passed shows as closed by itself.",
+      },
       deadline: {
         required: false,
-        help: "Left empty on the imported ones: 35 of the 36 name a date somewhere in the text, but not reliably the closing one.",
+        help: "The last day to apply. The day after, the site shows the vacancy as closed.",
       },
-      text: { label: "Structured text", required: false },
+      text: {
+        label: "The vacancy",
+        required: false,
+        help: "Only the title is needed. What else is filled in shows beside the full text.",
+      },
+      // editors add and remove these under Vacancies, Categories (24.12, client)
+      category: { optionsFrom: "vacancyCategories", options: undefined, help: "Add or remove categories under Vacancies, Categories." },
+      en: { required: false },
+      ka: { required: false },
+      // the prototype's finer labels: the page says the category instead, so
+      // these are kept where a record has them and not asked for
+      categoryLabel: { required: false, system: true },
+      type: { required: false, system: true },
+      unit: { required: false, label: "School or office", help: "Who is hiring." },
+      summary: { required: false },
+      requirements: { required: false },
+      documents: { required: false },
     },
-    order: ["id", "status", "category", "deadline", "body", "text", "cover"],
+    order: ["text", "category", "status", "deadline", "body", "cover"],
   },
 };
 
@@ -1554,6 +1585,24 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   ...OLD_SITE_PAGES,
   {
+    name: "vacancyCategories",
+    label: "Vacancy categories",
+    group: "University",
+    kind: "list",
+    description:
+      "The categories on /vacancies: the filter chips over the list, in this order, and what each vacancy says it is. Removing one leaves its vacancies on the page without a category.",
+    titleField: "name",
+    keyField: "id",
+    sortable: true,
+    tags: ["vacancies"],
+    routes: ["/vacancies"],
+    fields: [
+      { name: "id", label: "ID", kind: "text" },
+      { name: "name", label: "Name", kind: "text", localized: true, required: true, listColumn: true },
+      { name: "color", label: "Colour", kind: "color", help: "Of the dot beside the name." },
+    ],
+  },
+  {
     name: "navigatorTags",
     label: "Navigator tags",
     group: "Applicants",
@@ -1737,7 +1786,7 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
 
 function patch(collection: CollectionDef): CollectionDef {
   const p = PATCHES[collection.name];
-  if (!p) return collection;
+  if (!p) return systemNames({ ...collection, fields: [...collection.fields] });
 
   // A copy, so adding to it cannot append twice if this ever runs again.
   const fields = p.hide
@@ -1782,7 +1831,7 @@ function patch(collection: CollectionDef): CollectionDef {
     });
   }
 
-  return {
+  return systemNames({
     ...collection,
     label: p.label ?? collection.label,
     group: p.group ?? collection.group,
@@ -1791,7 +1840,23 @@ function patch(collection: CollectionDef): CollectionDef {
     titleField: p.titleField ?? collection.titleField,
     routes: p.routes ?? collection.routes,
     fields,
-  };
+  });
+}
+
+/**
+ * Marks what the system names for itself: a record's `id` or `slug`, the
+ * `id` of a section inside one, and the address an import came from. Not
+ * where that name is all the record has to be called by — an elective
+ * subject is its key.
+ */
+function systemNames(collection: CollectionDef): CollectionDef {
+  walkFields(collection.fields, (field, path) => {
+    const top = path.length === 1;
+    const name = field.kind === "text" && isSystemName(field.name) && !(top && field.name === collection.titleField);
+    const origin = top && field.kind === "text" && field.name === "source";
+    if (name || origin) Object.assign(field, { system: true, required: false });
+  });
+  return collection;
 }
 
 /**

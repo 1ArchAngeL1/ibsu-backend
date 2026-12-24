@@ -6,6 +6,7 @@ import { ContentRecord, type ContentRecordDocument } from "../schemas/content-re
 import { Form, type FormDocument } from "../schemas/form.schema";
 import { Post, type PostDocument } from "../schemas/post.schema";
 import { findCollection } from "../content-model/catalogue";
+import { titleIn } from "../content/naming";
 
 /**
  * Where a piece of the page is kept.
@@ -132,7 +133,8 @@ export class LocateService {
       .exec();
     const hits = records.filter((record) => {
       const content = (record.draft ?? record.data ?? {}) as Record<string, unknown>;
-      if (ref.key) return [record.key, content.id, content.slug].includes(ref.key);
+      // a Navigator address leaves out the `wp-` its imported records are keyed with
+      if (ref.key) return [ref.key, ref.key.replace(/^wp-/, "")].some((key) => [record.key, content.id, content.slug].includes(key));
       return ref.address ? holds(content, ref.address) : false;
     });
     return hits.slice(0, 3).map((record) => ({
@@ -140,7 +142,7 @@ export class LocateService {
       collection: collection.name,
       label: collection.label,
       key: record.key,
-      title: named(((record.draft ?? record.data) as Record<string, unknown> | null)?.[collection.titleField ?? ""]) || record.key,
+      title: titleIn(collection, (record.draft ?? record.data ?? {}) as Record<string, unknown>) || record.key,
     }));
   }
 
@@ -237,7 +239,7 @@ export class LocateService {
         collection: collection.name,
         label: collection.label,
         key: record.key,
-        title: named((content as Record<string, unknown> | null)?.[collection.titleField ?? ""]) || record.key,
+        title: titleIn(collection, (content ?? {}) as Record<string, unknown>) || record.key,
       }));
     }
 

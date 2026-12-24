@@ -8,6 +8,7 @@ import {
   Put,
   Query,
 } from "@nestjs/common";
+import { titleIn } from "./naming";
 import { ContentService, isUnpublished } from "./content.service";
 import { CreateRecordDto, ListQueryDto, ReorderDto, RestoreDto, SaveRecordDto } from "./dto";
 import { Roles } from "../common/decorators/roles.decorator";
@@ -76,7 +77,7 @@ export class ContentController {
     @Body() body: CreateRecordDto,
     @CurrentUser() actor?: AuthUser,
   ) {
-    return summarize(await this.content.saveDraft(name, body.key, body.data, actor), true);
+    return summarize(await this.content.create(name, body.data, body.key, actor), true);
   }
 
   @Post("record/:key/publish")
@@ -170,15 +171,12 @@ export class ContentController {
 function summarize(record: ContentRecordDocument, withData = false) {
   const collection = findCollection(record.collectionName);
   const live = record.draft ?? record.data ?? {};
-  const titleField = collection?.titleField;
-  const titleValue = titleField ? (live as Record<string, unknown>)[titleField] : undefined;
-
   return {
     key: record.key,
     order: record.order,
     status: record.status,
     /** the draft's title where there is one, so a list shows pending names */
-    title: readTitle(titleValue) ?? record.key,
+    title: titleIn(collection, live as Record<string, unknown>) || record.key,
     // what was taken off the site keeps its content as a draft; that is not an edit
     hasPendingEdits: record.draft !== null && record.status !== "archived" && !isUnpublished(record),
     publishedAt: record.publishedAt ?? null,

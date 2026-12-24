@@ -111,8 +111,21 @@ export interface FieldDef {
   nullable?: boolean;
   /** one line under the input, for whatever the field name does not say */
   help?: string;
+  /**
+   * The system's own: a name it gives the record (`id`, `slug`), or where
+   * an import came from. Filled in when the record is saved (see
+   * content/naming.ts), never asked for, and kept out of the way in the
+   * admin's form.
+   */
+  system?: boolean;
   /** `select` / `multiselect` */
   options?: FieldOption[];
+  /**
+   * `select` whose choices are the records of another collection, so that
+   * editors add and remove them. The API fills in `options` as it serves
+   * the model.
+   */
+  optionsFrom?: string;
   /** `object`, and `array` whose items are objects */
   fields?: FieldDef[];
   /** `array` whose items are scalars */
@@ -185,6 +198,10 @@ export interface ContentModel {
   locales: readonly Locale[];
   collections: CollectionDef[];
 }
+
+/** The names a record is given by the system rather than by a person. */
+const SYSTEM_NAMES = new Set(["id", "slug", "key", "journalId"]);
+export const isSystemName = (name: string): boolean => SYSTEM_NAMES.has(name);
 
 /** Every `FieldDef` in a collection, nested ones included, depth first. */
 export function walkFields(
