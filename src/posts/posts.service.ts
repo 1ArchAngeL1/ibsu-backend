@@ -1,4 +1,4 @@
-import { ConflictException, Injectable, NotFoundException } from "@nestjs/common";
+import { ConflictException, Injectable, NotFoundException, type OnModuleDestroy, type OnModuleInit } from "@nestjs/common";
 import { InjectModel } from "@nestjs/mongoose";
 import { Model } from "mongoose";
 import slugify from "slugify";
@@ -10,6 +10,7 @@ import {
   type PostVisibility,
 } from "../schemas/post.schema";
 import { AuditService } from "../revisions/audit.service";
+import { PublishService } from "../publish/publish.service";
 import type { AuthUser } from "../common/decorators/current-user.decorator";
 import type { CreatePostDto, UpdatePostDto } from "./dto";
 
@@ -53,13 +54,49 @@ const EMPTY = { ka: "", en: "" };
  * edit to a live page, so "draft" simply means the site does not show it
  * yet. Every write is noted in the audit trail so posts show up in the
  * admin's "Lately" beside everything else.
+ *
+ * A write that changes what the website shows tells it so. Posts did not
+ * until 24.12, alone among the content: the site keeps what it has read
+ * until it is told otherwise, so a post published here reached no list —
+ * and an edited one kept its old text — until the next deploy.
  */
 @Injectable()
-export class PostsService {
+export class PostsService implements OnModuleInit, OnModuleDestroy {
   constructor(
     @InjectModel(Post.name) private readonly posts: Model<PostDocument>,
     private readonly audit: AuditService,
+    private readonly publisher: PublishService,
   ) {}
+
+  private clock?: NodeJS.Timeout;
+  private lastLook = new Date();
+
+  /**
+   * A scheduled post goes live by the clock, with nobody pressing anything:
+   * once a minute, if one has come due since the last look, the site is
+   * told, as it is when somebody publishes by hand.
+   */
+  onModuleInit(): void {
+    this.clock = setInterval(() => void this.announceDue(), 60_000);
+    this.clock.unref();
+  }
+
+  onModuleDestroy(): void {
+    clearInterval(this.clock);
+  }
+
+  private async announceDue(): Promise<void> {
+    const now = new Date();
+    const due = await this.posts
+      .exists({ status: "published", publishedAt: { $gt: this.lastLook, $lte: now } })
+      .catch(() => null);
+    this.lastLook = now;
+    if (due) await this.tellSite();
+  }
+
+  private tellSite(): Promise<boolean> {
+    return this.publisher.revalidateCollection("posts");
+  }
 
   async list(options: {
     status?: string;
@@ -151,11 +188,13 @@ export class PostsService {
       slug,
       { title },
     );
+    if (post.status === "published") await this.tellSite();
     return full(post);
   }
 
   async update(id: string, input: UpdatePostDto, actor?: AuthUser): Promise<PostFull> {
     const post = await this.byId(id);
+    const wasLive = post.status === "published";
 
     if (input.slug && input.slug.trim() && input.slug.trim() !== post.slug) {
       post.slug = await this.uniqueSlug(input.slug.trim(), post.id);
@@ -172,6 +211,7 @@ export class PostsService {
 
     await post.save();
     await this.audit.record(actor, "post.update", post.slug, { title: post.title });
+    if (wasLive || post.status === "published") await this.tellSite();
     return full(post);
   }
 
@@ -218,6 +258,7 @@ export class PostsService {
     if (status === "published" && !post.publishedAt) post.publishedAt = new Date();
     await post.save();
     await this.audit.record(actor, `post.${status === "published" ? "publish" : "unpublish"}`, post.slug);
+    await this.tellSite();
     return full(post);
   }
 
@@ -225,6 +266,7 @@ export class PostsService {
     const post = await this.byId(id);
     await post.deleteOne();
     await this.audit.record(actor, "post.delete", post.slug);
+    if (post.status === "published") await this.tellSite();
   }
 
   /**

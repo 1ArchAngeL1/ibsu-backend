@@ -21,6 +21,7 @@ import { SiteModule } from "./site/site.module";
 import { FormsModule } from "./forms/forms.module";
 import { SearchModule } from "./search/search.module";
 import { MailModule } from "./mail/mail.module";
+import { LocateModule } from "./locate/locate.module";
 
 @Module({
   imports: [
@@ -53,6 +54,7 @@ import { MailModule } from "./mail/mail.module";
     FormsModule,
     SearchModule,
     MailModule,
+    LocateModule,
   ],
   providers: [
     { provide: APP_GUARD, useClass: SiteThrottlerGuard },

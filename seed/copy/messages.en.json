@@ -12,7 +12,9 @@
     "skipToContent": "Skip to main content",
     "international": "International Relations",
     "mit": "MIT × IBSU",
-    "close": "Close"
+    "close": "Close",
+    "switchLabel": "ქარ",
+    "switchHint": "ქართულად ნახვა"
   },
   "menu": {
     "backTo": "Back to {section}",
@@ -182,7 +184,15 @@
     "bilateral": "Bilateral exchange programs",
     "erasmus": "Erasmus+ exchange programs",
     "clubs": "Student clubs",
-    "languages": "Foreign languages taught"
+    "languages": "Foreign languages taught",
+    "figures": {
+      "years": "30+",
+      "programs": "45+",
+      "employment": "93%",
+      "bilateral": "253+",
+      "erasmus": "45+",
+      "clubs": "20+"
+    }
   },
   "quickLinks": {
     "heading": "Quick links",
@@ -214,7 +224,8 @@
     "contactUs": "Contact us",
     "connect": "Connect with us",
     "privacy": "Privacy Policy",
-    "cookies": "Cookie settings"
+    "cookies": "Cookie settings",
+    "name": "International Black Sea University"
   },
   "applicants": {
     "hero": {
@@ -1193,6 +1204,17 @@
       "cta": {
         "heading": "Your university is waiting for you",
         "label": "Apply"
+      },
+      "filter": {
+        "search": "Search programs by keyword…",
+        "allSchools": "All schools",
+        "allLanguages": "All languages",
+        "reset": "Reset",
+        "of": "of",
+        "programmes": "programs",
+        "empty": "No programs match these filters.",
+        "school": "Filter by school",
+        "language": "Filter by language"
       }
     },
     "studyBachelor": {
@@ -1255,6 +1277,13 @@
       "cta": {
         "heading": "Ready to start?",
         "label": "Talk to admissions"
+      },
+      "fees": {
+        "georgian": "Georgian-taught",
+        "english": "English-taught",
+        "international": "For international students",
+        "programmes": "Programs",
+        "price": "Price"
       }
     },
     "studyDoctorate": {
@@ -1306,7 +1335,10 @@
       "facts": {
         "years": "Years, one cycle",
         "language": "Taught fully in English",
-        "school": "School of Medicine"
+        "school": "School of Medicine",
+        "yearsFigure": "6",
+        "languageFigure": "100%",
+        "schoolFigure": "1"
       },
       "cta": {
         "heading": "Begin your path to medicine",
@@ -2226,7 +2258,8 @@
         "fields": "Fields of interest",
         "students": "Students taking part",
         "free": "Free",
-        "freeLabel": "To join, always"
+        "freeLabel": "To join, always",
+        "studentsFigure": "600+"
       },
       "clubs": {
         "heading": "Student clubs",
@@ -2344,7 +2377,8 @@
         "desks": "news desks",
         "shows": "radio and TV broadcasts",
         "films": "diploma films archived",
-        "since": "reporting since"
+        "since": "reporting since",
+        "sinceFigure": "1995"
       },
       "sections": {
         "heading": "More from the Media Centre",
@@ -2646,6 +2680,38 @@
         "time": "Time",
         "place": "Place",
         "date": "Date"
+      },
+      "calendar": {
+        "prev": "Previous month",
+        "next": "Next month",
+        "today": "Today",
+        "empty": "No events this month",
+        "close": "Close",
+        "month": "Month",
+        "year": "Year",
+        "months": {
+          "january": "January",
+          "february": "February",
+          "march": "March",
+          "april": "April",
+          "may": "May",
+          "june": "June",
+          "july": "July",
+          "august": "August",
+          "september": "September",
+          "october": "October",
+          "november": "November",
+          "december": "December"
+        },
+        "days": {
+          "mon": "Mon",
+          "tue": "Tue",
+          "wed": "Wed",
+          "thu": "Thu",
+          "fri": "Fri",
+          "sat": "Sat",
+          "sun": "Sun"
+        }
       }
     },
     "research": {
@@ -3334,7 +3400,10 @@
       "facts": {
         "companies": "Companies founded by MIT alumni",
         "jobs": "Jobs created",
-        "rank": "In the world"
+        "rank": "In the world",
+        "companiesFigure": "30k+",
+        "jobsFigure": "4.6M",
+        "rankFigure": "1st"
       },
       "institute": {
         "heading": "The institute we partner with",
@@ -4071,7 +4140,8 @@
       "facts": {
         "questions": "Questions",
         "minutes": "Minutes, roughly",
-        "schools": "Possible outcomes"
+        "schools": "Possible outcomes",
+        "minutesFigure": "5"
       },
       "start": {
         "start": "Start the quiz",
@@ -4783,5 +4853,11 @@
       "staff": "Staff",
       "story": "Media Centre"
     }
+  },
+  "common": {
+    "readMore": "Read more",
+    "backToTop": "Back to top",
+    "loading": "Loading…",
+    "programmePdf": "Program (PDF)"
   }
 }

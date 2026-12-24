@@ -1802,8 +1802,27 @@ function patch(collection: CollectionDef): CollectionDef {
  *   programmeDetails, programmeTuition, tuitionSchools → programmes (9.12):
  *   a programme's page, its fee and the join between them are fields of
  *   the programme now. See the `programmes` patch.
+ *
+ *   homeNews, scientificNews, deskStories, deskTags, schoolNews, iroNews →
+ *   the posts (24.12): every news list on the site is a post category now
+ *   (site: src/data/news.ts). These held the prototype's invented stories,
+ *   and iroNews a copy of 292 posts that are in Posts themselves.
+ *
+ *   schoolFacultyCards → schoolFacultyRoster (19.11): thirty invented
+ *   people, replaced by the schools' real lists.
  */
-const RETIRED = new Set(["programmeDetails", "programmeTuition", "tuitionSchools"]);
+const RETIRED = new Set([
+  "programmeDetails",
+  "programmeTuition",
+  "tuitionSchools",
+  "homeNews",
+  "scientificNews",
+  "deskStories",
+  "deskTags",
+  "schoolNews",
+  "iroNews",
+  "schoolFacultyCards",
+]);
 
 /** The model, patched, with the hand-declared collections after it. */
 export const COLLECTIONS: CollectionDef[] = [
