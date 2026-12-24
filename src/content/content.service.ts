@@ -111,9 +111,10 @@ export class ContentService {
     const records = await this.records
       .find(filter)
       .sort(sort)
-      .lean<{ data: Row | null; draft: Row | null }[]>()
+      .lean<{ data: Row | null; draft: Row | null; status: string }[]>()
       .exec();
     return records
+      .filter((r) => !(collection.unpublishedLeavesPreview && isUnpublished(r)))
       .map((r) => (includeDrafts ? (r.draft ?? r.data) : r.data))
       .filter((data): data is Row => data !== null && data !== undefined);
   }
@@ -240,6 +241,31 @@ export class ContentService {
   }
 
   /**
+   * Deletes a record for good. Only one already in the archive: taking it off
+   * the site and destroying it are two decisions, as they are in
+   * WordPress's trash. A copy stays in the revisions, so a mistake here is
+   * still something a developer can undo.
+   */
+  async destroy(name: string, key: string, actor?: AuthUser): Promise<void> {
+    const collection = this.definition(name);
+    const record = await this.get(name, key);
+    if (record.status !== "archived") {
+      throw new BadRequestException("Only something already deleted (in the archive) can be deleted for good.");
+    }
+    await this.revisions.snapshot({
+      subject: "records",
+      scope: name,
+      target: key,
+      snapshot: { data: record.data, draft: record.draft, status: record.status, order: record.order },
+      action: "destroy",
+      actor,
+    });
+    await record.deleteOne();
+    await this.audit.record(actor, "records.destroy", `${name}/${key}`);
+    await this.publisher.revalidateCollection(name, collection.tags);
+  }
+
+  /**
    * Drops what is waiting to be published: the record is what the site
    * shows again.
    *
@@ -324,7 +350,7 @@ export class ContentService {
   async publishAll(name: string, actor?: AuthUser): Promise<number> {
     const collection = this.definition(name);
     const pending = await this.records
-      .find({ collectionName: name, draft: { $ne: null } })
+      .find({ collectionName: name, ...WAITING })
       .select("key")
       .exec();
     for (const record of pending) {
@@ -338,7 +364,7 @@ export class ContentService {
     const [total, published, pending] = await Promise.all([
       this.records.countDocuments({ collectionName: name }).exec(),
       this.records.countDocuments({ collectionName: name, status: "published" }).exec(),
-      this.records.countDocuments({ collectionName: name, draft: { $ne: null } }).exec(),
+      this.records.countDocuments({ collectionName: name, ...WAITING }).exec(),
     ]);
     return { total, published, pending };
   }
@@ -351,6 +377,32 @@ export class ContentService {
       .exec();
     return (last?.order ?? -1) + 1;
   }
+}
+
+/**
+ * Records with something to publish: edits to a live one, or a new one.
+ *
+ * Unpublishing and archiving keep the content as the draft, so "has a
+ * draft" alone counted what had just been taken off the site — and Publish
+ * all put it back, deleted records included (24.12).
+ */
+const WAITING: Row = {
+  draft: { $ne: null },
+  status: { $ne: "archived" },
+  $expr: {
+    $not: [
+      { $and: [{ $eq: ["$status", "draft"] }, { $ne: ["$data", null] }, { $eq: ["$draft", "$data"] }] },
+    ],
+  },
+};
+
+/** Was on the site, was taken off it, and has not been worked on since. */
+export function isUnpublished(record: { data: Row | null; draft: Row | null; status: string }): boolean {
+  return (
+    record.status === "draft" &&
+    record.data !== null &&
+    (record.draft === null || JSON.stringify(record.draft) === JSON.stringify(record.data))
+  );
 }
 
 /* ---------------------------------------------------------- validation */

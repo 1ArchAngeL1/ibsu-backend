@@ -42,6 +42,10 @@ const LINK_HELP = "A page on this site (/student/life) or a full address (https:
  * swap its picture or point it anywhere. One record is one story now: a
  * picture for the card, a video if it has one, the caption, where its
  * button leads. The order here is the order on the page.
+ *
+ * A story can hold several pictures and videos (24.12, client), as on
+ * Instagram: its own first, then `items`. Opening it plays those and
+ * nothing of the next story.
  */
 const HOME_STORIES: CollectionDef = {
   name: "homeStories",
@@ -49,8 +53,9 @@ const HOME_STORIES: CollectionDef = {
   group: "Home page",
   kind: "list",
   hidden: true,
+  unpublishedLeavesPreview: true,
   description:
-    "The story cards on the home page, in this order, and what each opens: a picture or a video, its caption and its button. Only published stories show.",
+    "The story cards on the home page, in this order, and what each opens: one or several pictures and videos, each with its caption and button. Only published stories show.",
   titleField: "title",
   sortable: true,
   tags: [],
@@ -93,7 +98,7 @@ const HOME_STORIES: CollectionDef = {
       label: "Seconds on screen",
       kind: "number",
       nullable: true,
-      help: "How long a picture story stays up before the next one. Leave empty to use the section's setting. A video always plays to its end.",
+      help: "How long the picture stays up. Leave empty to use the section's setting. A video always plays to its end.",
     },
     {
       name: "href",
@@ -109,6 +114,65 @@ const HOME_STORIES: CollectionDef = {
       localized: true,
       nullable: true,
       help: "Leave empty to use the section's button text.",
+    },
+    {
+      name: "items",
+      label: "More in this story",
+      kind: "array",
+      itemLabel: "picture or video",
+      nullable: true,
+      listColumn: true,
+      help: "Pictures and videos that follow the one above when the story is opened, in this order. The viewer shows only this story's, then closes.",
+      fields: [
+        {
+          name: "image",
+          label: "Picture",
+          kind: "image",
+          help: "Upright pictures fit best (9:16). For a video this is its cover, and may be left empty.",
+        },
+        {
+          name: "video",
+          label: "Video",
+          kind: "video",
+          nullable: true,
+          help: "Optional. An upright MP4 or WebM, up to 25 MB.",
+        },
+        {
+          name: "title",
+          label: "Caption",
+          kind: "text",
+          localized: true,
+          help: "Optional. The line at the foot of this picture or video.",
+        },
+        {
+          name: "position",
+          label: "Picture focus",
+          kind: "select",
+          options: FOCUS_OPTIONS,
+        },
+        {
+          name: "seconds",
+          label: "Seconds on screen",
+          kind: "number",
+          nullable: true,
+          help: "For a picture. Leave empty to use the section's setting.",
+        },
+        {
+          name: "href",
+          label: "Button link",
+          kind: "text",
+          nullable: true,
+          help: "Leave empty to use the story's own link.",
+        },
+        {
+          name: "linkLabel",
+          label: "Button text",
+          kind: "text",
+          localized: true,
+          nullable: true,
+          help: "Leave empty to use the story's own button text.",
+        },
+      ],
     },
   ],
 };
@@ -197,7 +261,7 @@ const HOME_STORIES_SECTION: CollectionDef = {
       name: "columns",
       label: "Cards per row",
       kind: "select",
-      help: "On a wide screen. Phones always show two.",
+      help: "On a wide screen; phones show two. With more stories than this the row becomes a carousel.",
       // first is what a new record starts with: the design's four
       options: [
         { value: "4", label: "Four" },

@@ -8,7 +8,7 @@ import {
   Put,
   Query,
 } from "@nestjs/common";
-import { ContentService } from "./content.service";
+import { ContentService, isUnpublished } from "./content.service";
 import { CreateRecordDto, ListQueryDto, ReorderDto, RestoreDto, SaveRecordDto } from "./dto";
 import { Roles } from "../common/decorators/roles.decorator";
 import { CurrentUser, type AuthUser } from "../common/decorators/current-user.decorator";
@@ -110,6 +110,18 @@ export class ContentController {
     return summarize(await this.content.restore(name, key, body.revisionId, actor), true);
   }
 
+  /** Deletes for good what is already in the archive. */
+  @Delete("record/:key/forever")
+  @Roles("editor")
+  async destroy(
+    @Param("collection") name: string,
+    @Param("key") key: string,
+    @CurrentUser() actor?: AuthUser,
+  ) {
+    await this.content.destroy(name, key, actor);
+    return { ok: true };
+  }
+
   /** Drops the draft: the record goes back to what is published. */
   @Delete("record/:key/draft")
   @Roles("editor", "translator")
@@ -167,7 +179,8 @@ function summarize(record: ContentRecordDocument, withData = false) {
     status: record.status,
     /** the draft's title where there is one, so a list shows pending names */
     title: readTitle(titleValue) ?? record.key,
-    hasPendingEdits: record.draft !== null,
+    // what was taken off the site keeps its content as a draft; that is not an edit
+    hasPendingEdits: record.draft !== null && record.status !== "archived" && !isUnpublished(record),
     publishedAt: record.publishedAt ?? null,
     updatedAt: record.get("updatedAt") as Date,
     ...(withData ? { data: record.draft ?? record.data, published: record.data } : {}),

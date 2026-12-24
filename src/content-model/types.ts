@@ -117,6 +117,8 @@ export interface FieldDef {
   fields?: FieldDef[];
   /** `array` whose items are scalars */
   of?: FieldDef;
+  /** what one item of an `array` is called on its Add button: "picture or video" */
+  itemLabel?: string;
   /** show this field as a column in the collection's list screen */
   listColumn?: boolean;
   /** the admin's textarea starts this tall */
@@ -141,6 +143,14 @@ export interface CollectionDef {
    * like any other collection's.
    */
   hidden?: boolean;
+  /**
+   * A record taken off the site leaves the preview as well. For a list the
+   * page draws whole (the stories): there the preview is the page as it
+   * will be, and one still showing what was just unpublished reads as the
+   * button not working (24.12, client). Off for records with a page of
+   * their own, which has to open in preview while it is off the site.
+   */
+  unpublishedLeavesPreview?: boolean;
   kind: CollectionKind;
   /** one line in the admin explaining what this feeds */
   description?: string;
