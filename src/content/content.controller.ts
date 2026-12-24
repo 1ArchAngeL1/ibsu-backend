@@ -110,6 +110,17 @@ export class ContentController {
     return summarize(await this.content.restore(name, key, body.revisionId, actor), true);
   }
 
+  /** Drops the draft: the record goes back to what is published. */
+  @Delete("record/:key/draft")
+  @Roles("editor", "translator")
+  async discardDraft(
+    @Param("collection") name: string,
+    @Param("key") key: string,
+    @CurrentUser() actor?: AuthUser,
+  ) {
+    return summarize(await this.content.discardDraft(name, key, actor), true);
+  }
+
   @Delete("record/:key")
   @Roles("editor")
   async archive(

@@ -239,6 +239,38 @@ export class ContentService {
     await this.publisher.revalidateCollection(name, collection.tags);
   }
 
+  /**
+   * Drops what is waiting to be published: the record is what the site
+   * shows again.
+   *
+   * The page builder and Menus save a draft a second after every change, so
+   * an editor who deleted something by accident has it saved before they
+   * can blink (24.12, client: "it is still deleted after I refresh"). This
+   * is the way back. The draft is kept as a revision first, so discarding is
+   * itself something History can undo.
+   */
+  async discardDraft(name: string, key: string, actor?: AuthUser): Promise<ContentRecordDocument> {
+    this.definition(name);
+    const record = await this.get(name, key);
+    if (record.draft === null || record.draft === undefined) return record;
+
+    await this.revisions.snapshot({
+      subject: "records",
+      scope: name,
+      target: key,
+      snapshot: record.draft,
+      action: "discard",
+      actor,
+    });
+
+    record.draft = null;
+    record.updatedBy = actor?.id;
+    await record.save();
+
+    await this.audit.record(actor, "records.discard", `${name}/${key}`);
+    return record;
+  }
+
   async restore(
     name: string,
     key: string,
