@@ -47,6 +47,12 @@ export class LocateDto {
   @MaxLength(400)
   post?: string;
 
+  /** the last part of the page's address: on a page that shows one record, that record's key */
+  @IsOptional()
+  @IsString()
+  @MaxLength(400)
+  page?: string;
+
   /** what was pointed at, where it is a record's and not the page's */
   @IsOptional()
   @IsArray()

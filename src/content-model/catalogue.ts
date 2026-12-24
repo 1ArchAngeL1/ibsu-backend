@@ -1697,7 +1697,7 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
     group: "Site",
     kind: "singleton",
     hidden: true,
-    description: "The main menu, the header links, the quick links and the footer.",
+    description: "The main menu, the header links and the quick links.",
     titleField: "main",
     tags: [],
     routes: ["/"],
@@ -1705,7 +1705,37 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
       { name: "main", label: "Main menu", kind: "json", help: "Sections, each with links and groups of links." },
       { name: "header", label: "Header links", kind: "json" },
       { name: "quick", label: "Quick links", kind: "json" },
-      { name: "footer", label: "Footer", kind: "json" },
+      // the footer was here until 24.12 and has a record of its own now
+      // (`siteFooter`); still declared so that saving the menus does not take
+      // it away from a version of the site that reads it here
+      { name: "footer", label: "Footer (before it had its own screen)", kind: "json" },
+    ],
+  },
+  {
+    /*
+     * The footer, on a screen of its own (24.12, client: "fully manageable
+     * from the admin as a separate section — add new items, drag them").
+     * Apart from the menus so that publishing one never sends out the
+     * other's half-done draft. Its shape is the site's
+     * (src/components/chrome/footer.ts) and its editor is /admin/footer.
+     */
+    name: "siteFooter",
+    label: "Footer",
+    group: "Site",
+    kind: "singleton",
+    hidden: true,
+    description: "The foot of every page: its columns, social accounts and closing line.",
+    titleField: "name",
+    tags: [],
+    routes: ["/"],
+    fields: [
+      { name: "logo", label: "Logo", kind: "image", nullable: true },
+      { name: "name", label: "Name under the logo", kind: "json" },
+      { name: "columns", label: "Columns", kind: "json", help: "Each a heading over links, texts, phones and emails." },
+      { name: "connect", label: "Heading over the social accounts", kind: "json" },
+      { name: "socials", label: "Social accounts", kind: "json" },
+      { name: "closing", label: "Closing line", kind: "json" },
+      { name: "legal", label: "Links along the bottom", kind: "json" },
     ],
   },
   {

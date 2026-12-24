@@ -512,65 +512,7 @@
           "external": true,
           "icon": "brochure"
         }
-      ],
-      "footer": {
-        "explore": [
-          {
-            "label": "nav.about",
-            "href": "/about"
-          },
-          {
-            "label": "nav.study",
-            "href": "/study"
-          },
-          {
-            "label": "nav.student",
-            "href": "/student"
-          },
-          {
-            "label": "nav.news",
-            "href": "/news"
-          }
-        ],
-        "legal": [
-          {
-            "label": "footer.faq",
-            "href": "/faq"
-          },
-          {
-            "label": "footer.privacy",
-            "href": "/privacy"
-          },
-          {
-            "label": "footer.cookies",
-            "href": "/cookies"
-          }
-        ],
-        "socials": [
-          {
-            "network": "youtube",
-            "href": "https://www.youtube.com/user/IBSUniversity"
-          },
-          {
-            "network": "facebook",
-            "href": "https://www.facebook.com/ibsu1995/"
-          },
-          {
-            "network": "instagram",
-            "href": "https://www.instagram.com/ibsu1995/"
-          },
-          {
-            "network": "linkedin",
-            "href": "https://www.linkedin.com/company/internationalblackseauniversity"
-          },
-          {
-            "network": "tiktok",
-            "href": "https://www.tiktok.com/@ibsu1995"
-          }
-        ],
-        "phone": "+995322800064",
-        "email": "info@ibsu.edu.ge"
-      }
+      ]
     }
   }
 ]

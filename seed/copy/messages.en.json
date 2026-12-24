@@ -217,15 +217,7 @@
     "contact": "Contact us"
   },
   "footer": {
-    "rights": "All rights reserved",
     "address": "D. Aghmashenebeli Alley, 13th km, 2, Tbilisi",
-    "hours": "Mon-Fri 9:00-18:00",
-    "faq": "FAQ",
-    "explore": "Explore",
-    "contactUs": "Contact us",
-    "connect": "Connect with us",
-    "privacy": "Privacy Policy",
-    "cookies": "Cookie settings",
     "name": "International Black Sea University"
   },
   "applicants": {
@@ -238,6 +230,7 @@
       "catalog": "Browse the catalog",
       "admission": "A student is admitted to the International Black Sea University on the basis of the Unified National Examination results.",
       "codeLabel": "University code",
+      "code": "064",
       "codeNote": "Put IBSU first in your list of universities and receive a 20% internal grant.",
       "jumpLabel": "Applicant pages",
       "jump": {
@@ -2260,7 +2253,9 @@
         "students": "Students taking part",
         "free": "Free",
         "freeLabel": "To join, always",
-        "studentsFigure": "600+"
+        "studentsFigure": "600+",
+        "clubsFigure": "{count}",
+        "fieldsFigure": "{count}"
       },
       "clubs": {
         "heading": "Student clubs",
@@ -2379,7 +2374,10 @@
         "shows": "radio and TV broadcasts",
         "films": "diploma films archived",
         "since": "reporting since",
-        "sinceFigure": "1995"
+        "sinceFigure": "1995",
+        "desksFigure": "{count}",
+        "showsFigure": "{count}",
+        "filmsFigure": "{count}"
       },
       "sections": {
         "heading": "More from the Media Centre",
@@ -3203,7 +3201,9 @@
           "lede": "Every exchange rests on an agreement. IBSU partners with more than 240 universities in 53 countries.",
           "heading": "The full partner directory",
           "note": "Every country shown has at least one active agreement."
-        }
+        },
+        "countriesFigure": "{count}",
+        "universitiesFigure": "{count}"
       },
       "globe": {
         "caption": "53 countries · drag to spin",
@@ -4140,7 +4140,9 @@
         "questions": "Questions",
         "minutes": "Minutes, roughly",
         "schools": "Possible outcomes",
-        "minutesFigure": "5"
+        "minutesFigure": "5",
+        "questionsFigure": "{count}",
+        "schoolsFigure": "{count}"
       },
       "start": {
         "start": "Start the quiz",

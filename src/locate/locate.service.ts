@@ -80,6 +80,7 @@ export class LocateService {
     locale: "ka" | "en";
     post?: string;
     refs?: Ref[];
+    page?: string;
   }): Promise<Located> {
     // as read, and without the dash or bullet the page may have put before it
     const texts = [...new Set(input.texts.map(plain).flatMap((t) => [t, t.replace(/^[\s–—•·|:,-]+|[\s–—•·|:,-]+$/g, "")]))]
@@ -96,7 +97,7 @@ export class LocateService {
     if (copy.exact.length > 0 && copy.exact[0].near) {
       return { copy: copy.exact.slice(0, LIMIT).map((h) => h.hit), records: ownHit };
     }
-    const records = await this.inRecords(texts);
+    const records = await this.inRecords(texts, input.page);
     if (copy.exact.length > 0 || records.exact.length > 0 || ownHit.length > 0) {
       return {
         copy: copy.exact.slice(0, LIMIT).map((h) => h.hit),
@@ -153,6 +154,7 @@ export class LocateService {
     const within: { hit: CopyHit; rank: number; near: boolean }[] = [];
     const parts: { hit: CopyHit; rank: number; near: boolean }[] = [];
     const other = locale === "ka" ? "en" : "ka";
+    const byPath = new Map(entries.map((e) => [e.path, { ...e.values, ...(e.draft ?? {}) }]));
 
     for (const entry of entries) {
       const now = { ...entry.values, ...(entry.draft ?? {}) };
@@ -176,6 +178,16 @@ export class LocateService {
           }
         });
       }
+      // A figure — `600+`, or one the site counts, `{count}` — is known by the
+      // words kept beside it: `clubs` for `clubsFigure`. Several on a page may
+      // read the same, and any number fits a counted one; the nearest words
+      // tell them apart, the wider readings holding the neighbours' too.
+      if (near && isFigure(texts[0]) && (/Figure$/.test(entry.path) || isCount(now[locale] ?? ""))) {
+        const label = plain(byPath.get(entry.path.replace(/Figure$/, ""))?.[locale] ?? "");
+        const width = label ? texts.findIndex((text) => text.includes(label)) : -1;
+        if (width >= 0) best = width - 100;
+        else if (best < 0 && isCount(now[locale] ?? "")) best = 60;
+      }
       const hit: CopyHit = {
         path: entry.path,
         namespace: entry.namespace,
@@ -185,7 +197,7 @@ export class LocateService {
         placeholders: entry.placeholders ?? [],
         multiline: entry.multiline ?? false,
       };
-      if (best >= 0) exact.push({ hit, rank: best, near });
+      if (best !== -1) exact.push({ hit, rank: best, near });
       else if (inside >= 0) within.push({ hit, rank: inside, near });
       // the longest part first: the more of the line it is, the likelier it is meant
       else if (part > 0) parts.push({ hit, rank: -part, near });
@@ -199,12 +211,16 @@ export class LocateService {
    * Read through rather than queried: the words can sit at any depth of any
    * collection's shape. Three thousand records, once per click on a text
    * that is not page copy.
+   *
+   * `page` is the end of the page's address, which on a journal's page is the
+   * journal: that record's words come before a namesake's elsewhere, and its
+   * numbers count too, which anywhere else would match half the site.
    */
-  private async inRecords(texts: string[]): Promise<{ exact: RecordHit[]; within: RecordHit[]; parts: RecordHit[] }> {
+  private async inRecords(texts: string[], page?: string): Promise<{ exact: RecordHit[]; within: RecordHit[]; parts: RecordHit[] }> {
     const exact: { hit: RecordHit; rank: number }[] = [];
     const within: { hit: RecordHit; rank: number }[] = [];
     const parts: { hit: RecordHit; rank: number }[] = [];
-    const consider = (content: unknown, hit: () => RecordHit) => {
+    const consider = (content: unknown, hit: () => RecordHit, own = false) => {
       let best = -1;
       let inside = -1;
       let part = 0;
@@ -218,9 +234,10 @@ export class LocateService {
             part += value.length;
           }
         });
-      });
-      if (best >= 0) exact.push({ hit: hit(), rank: best });
-      else if (inside >= 0) within.push({ hit: hit(), rank: inside });
+      }, own);
+      const first = own ? 100 : 0;
+      if (best >= 0) exact.push({ hit: hit(), rank: best - first });
+      else if (inside >= 0) within.push({ hit: hit(), rank: inside - first });
       // a record holding several of the line's parts is the one it was made from
       else if (part > 0) parts.push({ hit: hit(), rank: -part });
     };
@@ -240,7 +257,7 @@ export class LocateService {
         label: collection.label,
         key: record.key,
         title: titleIn(collection, (content ?? {}) as Record<string, unknown>) || record.key,
-      }));
+      }), Boolean(page) && [record.key, (content as { id?: unknown })?.id, (content as { slug?: unknown })?.slug].includes(page));
     }
 
     const forms = await this.forms.find().lean<(Form & { key: string })[]>().exec();
@@ -296,6 +313,12 @@ function holds(content: unknown, address: string): boolean {
   return found;
 }
 
+/** A number as a figure shows it, with a sign or two round it. */
+const isFigure = (text: string): boolean => /^\D{0,4}\d[\d ,.]*\D{0,4}$/.test(text);
+
+/** A text that is a number put in by the page, and at most a sign or two. */
+const isCount = (raw: string): boolean => /^[^\w{]{0,3}\{\w+\}[^\w{]{0,3}$/.test(raw.trim());
+
 /** A whole phrase of the line, and enough of one to be worth offering. */
 function isPart(value: string, text: string): boolean {
   if (value.length < 3 || value.length >= text.length || value.length < text.length * 0.25) return false;
@@ -325,18 +348,19 @@ function asPatterns(raw: string): RegExp[] {
   return [new RegExp(`^${parts.map(literally).join(".{1,80}?")}$`)];
 }
 
-function eachText(value: unknown, visit: (text: string) => void, depth = 0): void {
+function eachText(value: unknown, visit: (text: string) => void, numbers = false, depth = 0): void {
   if (depth > 12) return;
+  if (numbers && typeof value === "number") return visit(String(value));
   if (typeof value === "string") {
     if (value) visit(value);
     return;
   }
   if (Array.isArray(value)) {
-    for (const item of value) eachText(item, visit, depth + 1);
+    for (const item of value) eachText(item, visit, numbers, depth + 1);
     return;
   }
   if (value && typeof value === "object" && !(value instanceof Date)) {
-    for (const item of Object.values(value)) eachText(item, visit, depth + 1);
+    for (const item of Object.values(value)) eachText(item, visit, numbers, depth + 1);
   }
 }
 

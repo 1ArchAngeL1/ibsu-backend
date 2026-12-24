@@ -307,8 +307,12 @@ export class CopyService {
      * A message carrying `{count}` has to keep it in every language —
      * next-intl throws at render time otherwise, which would mean a blank
      * page rather than an awkward sentence.
+     *
+     * Not so a figure (`…Figure`): there `{count}` is only the number the
+     * site worked out, and an editor may write their own in its place
+     * (24.12, client: every counting number managed from the admin).
      */
-    for (const placeholder of entry.placeholders ?? []) {
+    for (const placeholder of /Figure$/.test(path) ? [] : (entry.placeholders ?? [])) {
       for (const [locale, value] of Object.entries(next)) {
         if (!value.includes(`{${placeholder}}`)) {
           throw new BadRequestException(

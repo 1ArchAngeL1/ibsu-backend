@@ -1,0 +1,144 @@
+[
+  {
+    "key": "default",
+    "order": 0,
+    "data": {
+      "logo": "/ibsu-logo-white.png",
+      "name": "footer.name",
+      "columns": [
+        {
+          "key": "explore",
+          "title": {
+            "ka": "გაეცანი",
+            "en": "Explore"
+          },
+          "items": [
+            {
+              "key": "about",
+              "kind": "link",
+              "label": "nav.about",
+              "href": "/about"
+            },
+            {
+              "key": "study",
+              "kind": "link",
+              "label": "nav.study",
+              "href": "/study"
+            },
+            {
+              "key": "student",
+              "kind": "link",
+              "label": "nav.student",
+              "href": "/student"
+            },
+            {
+              "key": "news",
+              "kind": "link",
+              "label": "nav.news",
+              "href": "/news"
+            }
+          ]
+        },
+        {
+          "key": "contact",
+          "title": {
+            "ka": "დაგვიკავშირდი",
+            "en": "Contact us"
+          },
+          "items": [
+            {
+              "key": "address",
+              "kind": "text",
+              "label": "footer.address"
+            },
+            {
+              "key": "hours",
+              "kind": "text",
+              "label": {
+                "ka": "ორშ-პარ 9:00-18:00",
+                "en": "Mon-Fri 9:00-18:00"
+              }
+            },
+            {
+              "key": "phone",
+              "kind": "phone",
+              "value": "+995322800064"
+            },
+            {
+              "key": "email",
+              "kind": "email",
+              "value": "info@ibsu.edu.ge"
+            },
+            {
+              "key": "contact",
+              "kind": "link",
+              "label": "nav.contact",
+              "href": "/contact"
+            }
+          ]
+        }
+      ],
+      "connect": {
+        "ka": "დაგვიკავშირდით",
+        "en": "Connect with us"
+      },
+      "socials": [
+        {
+          "key": "youtube",
+          "network": "youtube",
+          "href": "https://www.youtube.com/user/IBSUniversity"
+        },
+        {
+          "key": "facebook",
+          "network": "facebook",
+          "href": "https://www.facebook.com/ibsu1995/"
+        },
+        {
+          "key": "instagram",
+          "network": "instagram",
+          "href": "https://www.instagram.com/ibsu1995/"
+        },
+        {
+          "key": "linkedin",
+          "network": "linkedin",
+          "href": "https://www.linkedin.com/company/internationalblackseauniversity"
+        },
+        {
+          "key": "tiktok",
+          "network": "tiktok",
+          "href": "https://www.tiktok.com/@ibsu1995"
+        }
+      ],
+      "closing": {
+        "ka": "© {year} IBSU · ყველა უფლება დაცულია.",
+        "en": "© {year} IBSU · All rights reserved."
+      },
+      "legal": [
+        {
+          "key": "faq",
+          "label": {
+            "ka": "ხშირად დასმული კითხვები",
+            "en": "FAQ"
+          },
+          "href": "/faq"
+        },
+        {
+          "key": "privacy",
+          "label": {
+            "ka": "კონფიდენციალურობის პოლიტიკა",
+            "en": "Privacy Policy"
+          },
+          "href": "/privacy"
+        },
+        {
+          "key": "cookies",
+          "label": {
+            "ka": "Cookie პარამეტრები",
+            "en": "Cookie settings"
+          },
+          "href": "/cookies"
+        }
+      ]
+    }
+  }
+]
