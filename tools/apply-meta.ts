@@ -39,7 +39,7 @@ function setting(key: string): string | undefined {
 }
 const safe = (uri: string) => uri.replace(/\/\/([^/@]*)@/, (_m, c: string) => `//${c.split(":")[0]}:***@`);
 
-type Entry = { id: string; native?: string; kind?: string; hidden?: boolean; meta?: unknown };
+type Entry = { id: string; native?: string; kind?: string; lang?: string; hidden?: boolean; meta?: unknown };
 interface Captured {
   routes: Record<string, { order?: string[]; sections?: Record<string, unknown | null>; error?: string }>;
 }
@@ -56,9 +56,13 @@ function arrange(codeIds: string[], saved: Entry[]): Entry[] {
   const known = new Set(codeIds);
   const out: Entry[] = [];
   const placed = new Set<string>();
+  // a section is there once per language: for both, or a version for each (26.12)
+  const shown = new Set<string>();
   for (const entry of saved) {
     if (typeof entry.native === "string") {
-      if (!known.has(entry.native) || placed.has(entry.native)) continue;
+      const langs = entry.lang === "ka" || entry.lang === "en" ? [entry.lang] : ["ka", "en"];
+      if (!known.has(entry.native) || langs.some((l) => shown.has(`${entry.native} ${l}`))) continue;
+      for (const l of langs) shown.add(`${entry.native} ${l}`);
       placed.add(entry.native);
     }
     out.push(entry);
@@ -67,7 +71,7 @@ function arrange(codeIds: string[], saved: Entry[]): Entry[] {
     if (placed.has(id)) return;
     let atIndex = 0;
     for (let j = i - 1; j >= 0; j--) {
-      const k = out.findIndex((e) => e.native === codeIds[j]);
+      const k = out.findLastIndex((e) => e.native === codeIds[j]);
       if (k >= 0) {
         atIndex = k + 1;
         break;

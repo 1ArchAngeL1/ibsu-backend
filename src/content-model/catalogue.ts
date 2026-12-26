@@ -1743,6 +1743,33 @@ const EXTRA_COLLECTIONS: CollectionDef[] = [
   },
   {
     /*
+     * The university's logo (26.12, client: "I want the website's logo to be
+     * editable from the admin"), on the admin's Logo screen. Two pictures,
+     * because it stands on dark blue in some places and on white in others;
+     * one left empty is the file the site ships with. The sizes are measured
+     * by the screen when a picture is chosen, so the header keeps the room it
+     * needs. How the site reads it: src/components/chrome/logo.ts there.
+     */
+    name: "siteLogo",
+    label: "Logo",
+    group: "Site",
+    kind: "singleton",
+    hidden: true,
+    description: "The logo in the header, the menus, the footer and the loading card.",
+    titleField: "light",
+    tags: [],
+    routes: ["/"],
+    fields: [
+      { name: "light", label: "Logo on dark blue", kind: "image", nullable: true },
+      { name: "lightWidth", label: "Its width", kind: "number", nullable: true },
+      { name: "lightHeight", label: "Its height", kind: "number", nullable: true },
+      { name: "color", label: "Logo on white", kind: "image", nullable: true },
+      { name: "colorWidth", label: "Its width", kind: "number", nullable: true },
+      { name: "colorHeight", label: "Its height", kind: "number", nullable: true },
+    ],
+  },
+  {
+    /*
      * The site's pages as an editor arranges them (16.12, client: "make the
      * whole website dynamic like WordPress").
      *
